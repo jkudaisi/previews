@@ -1,38 +1,1220 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>L&amp;M Bakery | homepage concept by Jed</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--bg:#fdf6ef;--ink:#3a2216;--acc:#2b6cb0;--acc2:#e08a3c;--soft:#f6e6d6;--on:#ffffff;--on2:#1b1b1b;--f1:"Playfair Display",serif;--f2:"DM Sans",sans-serif;--photo:url(../assets/cupcakes.jpg) center/cover}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:var(--f2),system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}ul{list-style:none}
-.tag{position:fixed;right:12px;bottom:12px;font:600 11px/1 system-ui,sans-serif;letter-spacing:.04em;background:rgba(255,255,255,.95);color:#444;padding:7px 11px;border-radius:99px;box-shadow:0 1px 8px rgba(0,0,0,.25);z-index:99}
-.note{font:12px/1.55 system-ui,sans-serif;color:var(--ink);opacity:.62;padding:26px clamp(18px,5vw,56px) 64px;text-align:center;max-width:860px;margin:0 auto}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;background:var(--acc);color:var(--on);padding:14px 26px;border-radius:99px;font-weight:700;font-size:15px;transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.2)}
-.btn.g{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
-.hrow{display:flex;justify-content:space-between;gap:14px;font-size:14.5px;padding:4px 0;border-bottom:1px solid rgba(128,128,128,.25)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,5vw,56px)}
-.ph{background:var(--photo)}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%2216%22 fill=%22%23214875%22/><text x=%2216%22 y=%2221%22 text-anchor=%22middle%22 fill=%22white%22 font-family=%22Georgia%22 font-size=%2213%22>LM</text></svg>">
+  <title>L&amp;M Bakery | Family-Owned Custom Cakes, Donuts &amp; Pastries in Delran, NJ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --flour: #fffbf4;
+      --butter: #f6ecd9;
+      --crust: #2a1e17;
+      --cocoa: #625045;
+      --caramel: #b85d2b;
+      --cobalt: #214875;
+      --cobalt-dark: #183659;
+      --line: #e7dac5;
+      --serif: 'Fraunces', Georgia, serif;
+      --sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --max: 1220px;
+      --r: 10px;
+    }
 
-header{display:flex;align-items:center;justify-content:space-between;gap:14px 24px;padding:24px 0;flex-wrap:wrap}
-.logo{font:700 clamp(22px,3vw,30px)/1.05 var(--f1);color:var(--acc)}
-nav{display:flex;gap:clamp(14px,2.5vw,32px);font-weight:500;flex-wrap:wrap}
-.hero{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,5vw,60px);align-items:center;padding:10px 0 56px}
-.eyebrow{display:inline-block;background:var(--soft);padding:8px 16px;border-radius:99px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-h1{font:700 clamp(34px,5.2vw,64px)/1.05 var(--f1);letter-spacing:-.02em;margin:20px 0 18px}
-.sub{font-size:clamp(16px,1.6vw,19px);max-width:540px;opacity:.85}
-.hero .btns{margin-top:26px}
-.vis{position:relative;min-height:440px}
-.arch{position:absolute;inset:0 0 34px 34px;border-radius:999px 999px 28px 28px;background:var(--photo)}
-.sun{position:absolute;left:0;top:56px;width:110px;height:110px;border-radius:50%;background:var(--acc2)}
-.sec{padding:20px 0 40px}
-.sec h2,.visit h2{font:700 13px var(--f2);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:18px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
-.cards li{border-top:2px solid var(--ink);padding-top:12px}
-.cards b{display:block;font:700 14px var(--f1);color:var(--acc);margin-bottom:4px}
-.cards span{font-weight:700;font-size:17px;line-height:1.3}
-.cards em{display:block;font-style:normal;font-size:14px;opacity:.72;margin-top:4px}
-.visit{background:var(--soft);border-radius:24px;padding:28px clamp(20px,4vw,40px);margin:10px 0 0;display:grid;gap:4px}
-.visit p{font-size:16.5px;font-weight:500}
-.visit .hrs{max-width:420px;margin-top:10px}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.vis{min-height:300px;order:-1}}
-</style></head><body><div class="wrap" id="top"><header><div class="logo">L&amp;M Bakery</div><nav><a href="#top">Cakes</a><a href="#services">Donuts</a><a href="#visit">Pastries</a><a href="#visit">Gallery</a></nav></header><section class="hero"><div><span class="eyebrow">Family bakery &middot; Delran, NJ</span><h1>Where our customers send their friends</h1><p class="sub">A family owned and operated bakery for more than 58 years, baking custom cakes, donuts, pastries and babka on St Mihiel Drive.</p><div class="btns"><a class="btn " href="#visit">Place an order</a><a class="btn g" href="#services">View our menu</a></div></div><div class="vis"><div class="sun"></div><div class="arch ph"></div></div></section><section class="sec" id="services"><h2>Fresh from the case</h2><ul class="cards"><li><b>01</b><span>Layer cakes</span></li><li><b>02</b><span>Whipped cream cakes</span></li><li><b>03</b><span>Specialty cakes</span></li><li><b>04</b><span>Donuts</span></li><li><b>05</b><span>Babka</span></li><li><b>06</b><span>Cupcakes</span></li></ul></section><div class="visit" id="visit"><h2>Visit</h2><p>11 St Mihiel Dr, Delran, NJ 08075</p><p>(856) 461-1660</p><div class="hrs"><div class="hrow"><span>Tue to Sat 6am to 6pm, Sun 6am to 1pm</span></div></div></div></div><p class="note">This is an unofficial homepage concept for L&amp;M Bakery, designed by Jed (Jedidiah Kudaisi) as a free idea. It is not their live website. Details come from their public site (lmbakery.com). Photos are placeholders. <a href="https://jkudaisi.github.io/jedidiah-kudaisi/" style="text-decoration:underline">About Jed</a>.</p><div class="tag">Concept by Jed</div><script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-l-m-bakery',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/l-m-bakery',{keepalive:true}).catch(function(){})}catch(e){}})();</script></body></html>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--sans);
+      background: var(--flour);
+      color: var(--crust);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+
+    .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 28px; }
+
+    /* Top Heritage Ribbon */
+    .ribbon {
+      background: var(--cobalt);
+      color: #eef4fb;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 9px 0;
+      text-align: center;
+      letter-spacing: 0.03em;
+    }
+    .ribbon strong { color: #fff; font-weight: 700; }
+
+    /* Navigation */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 251, 244, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-crest {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--cobalt);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: var(--serif);
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+    .brand-text strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 600;
+      line-height: 1.05;
+      color: var(--crust);
+    }
+    .brand-text span {
+      display: block;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--caramel);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--cocoa);
+    }
+    .nav-links a:hover { color: var(--cobalt); }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .nav-call {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--crust);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.22s ease;
+    }
+    .btn-cobalt {
+      background: var(--cobalt);
+      color: #fff;
+    }
+    .btn-cobalt:hover {
+      background: var(--cobalt-dark);
+      transform: translateY(-1px);
+    }
+    .btn-caramel {
+      background: var(--caramel);
+      color: #fff;
+    }
+    .btn-caramel:hover {
+      background: #9c4c20;
+      transform: translateY(-1px);
+    }
+    .btn-ghost {
+      border: 1.5px solid var(--crust);
+      color: var(--crust);
+    }
+    .btn-ghost:hover {
+      background: var(--crust);
+      color: var(--flour);
+    }
+    .nav-burger {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      align-items: center;
+      justify-content: center;
+    }
+    .nav-burger span {
+      display: block;
+      width: 18px;
+      height: 2px;
+      background: var(--crust);
+      position: relative;
+    }
+    .nav-burger span::before,
+    .nav-burger span::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 18px;
+      height: 2px;
+      background: var(--crust);
+    }
+    .nav-burger span::before { top: -6px; }
+    .nav-burger span::after { top: 6px; }
+
+    /* Mobile Drawer */
+    .mob-nav {
+      position: fixed;
+      inset: 0;
+      z-index: 220;
+      background: var(--flour);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 22px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+    .mob-nav.open { opacity: 1; pointer-events: auto; }
+    .mob-nav a {
+      font-family: var(--serif);
+      font-size: 32px;
+      color: var(--crust);
+    }
+    .mob-close {
+      position: absolute;
+      top: 20px;
+      right: 24px;
+      font-size: 30px;
+      color: var(--crust);
+    }
+
+    /* Sunlit Lookbook Grid Hero */
+    .hero {
+      padding: 56px 0 84px;
+      border-bottom: 1px solid var(--line);
+    }
+    .hero-top {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 40px;
+      align-items: end;
+      margin-bottom: 42px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--butter);
+      color: var(--caramel);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(44px, 5.6vw, 74px);
+      font-weight: 600;
+      line-height: 1.02;
+      letter-spacing: -0.025em;
+      color: var(--crust);
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--cobalt);
+      font-weight: 500;
+    }
+    .hero-intro p {
+      font-size: 16px;
+      color: var(--cocoa);
+      line-height: 1.75;
+      margin-bottom: 24px;
+    }
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Asymmetric 3-Photo Bakery Showcase */
+    .hero-collage {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr 0.85fr;
+      gap: 18px;
+      align-items: stretch;
+    }
+    .hero-shot {
+      position: relative;
+      border-radius: var(--r);
+      overflow: hidden;
+      background: var(--butter);
+      height: 340px;
+      min-width: 0;
+      box-shadow: 0 18px 40px rgba(42, 30, 23, 0.08);
+    }
+    .hero-shot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .hero-shot:hover img { transform: scale(1.04); }
+    .shot-tag {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      background: rgba(255, 251, 244, 0.94);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--crust);
+    }
+
+    /* Sections */
+    .section { padding: 96px 0; }
+    .section-butter { background: var(--butter); }
+    .section-cobalt { background: var(--cobalt); color: #fff; }
+
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+    }
+    .sec-head h2 {
+      font-family: var(--serif);
+      font-size: clamp(34px, 4vw, 52px);
+      font-weight: 600;
+      line-height: 1.06;
+      letter-spacing: -0.02em;
+    }
+    .sec-head p {
+      max-width: 460px;
+      font-size: 15px;
+      color: var(--cocoa);
+      line-height: 1.7;
+    }
+
+    /* Heritage Timeline */
+    .history-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 56px;
+      align-items: start;
+    }
+    .history-lead p {
+      font-size: 16px;
+      color: var(--cocoa);
+      line-height: 1.8;
+      margin-bottom: 18px;
+    }
+    .timeline {
+      display: grid;
+      gap: 16px;
+    }
+    .t-item {
+      background: var(--flour);
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      padding: 22px 24px;
+      display: grid;
+      grid-template-columns: 82px 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+    .t-year {
+      font-family: var(--serif);
+      font-size: 26px;
+      font-weight: 600;
+      color: var(--cobalt);
+      line-height: 1.1;
+    }
+    .t-item h3 {
+      font-family: var(--serif);
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .t-item p {
+      font-size: 14px;
+      color: var(--cocoa);
+      line-height: 1.65;
+    }
+
+    /* Interactive Bake Case Menu */
+    .case-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 34px;
+    }
+    .case-tab {
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: 1.5px solid var(--line);
+      background: #fff;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--cocoa);
+      transition: all 0.2s ease;
+    }
+    .case-tab:hover { border-color: var(--cobalt); color: var(--cobalt); }
+    .case-tab.active {
+      background: var(--cobalt);
+      border-color: var(--cobalt);
+      color: #fff;
+    }
+    .case-panel { display: none; }
+    .case-panel.active {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .bake-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      padding: 24px 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .bake-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 16px;
+    }
+    .bake-top h3 {
+      font-family: var(--serif);
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--crust);
+    }
+    .bake-price {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--caramel);
+      white-space: nowrap;
+    }
+    .bake-card p {
+      font-size: 14px;
+      color: var(--cocoa);
+      line-height: 1.65;
+    }
+    .bake-note {
+      grid-column: 1 / -1;
+      background: var(--butter);
+      border-radius: var(--r);
+      padding: 16px 20px;
+      font-size: 13px;
+      color: var(--crust);
+    }
+
+    /* Morning Ovens Gallery */
+    .ovens-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .oven-card {
+      border-radius: var(--r);
+      overflow: hidden;
+      background: #fff;
+      border: 1px solid var(--line);
+    }
+    .oven-card img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      transition: transform 0.55s ease;
+    }
+    .oven-card:hover img { transform: scale(1.05); }
+    .oven-cap {
+      padding: 14px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--crust);
+    }
+
+    /* Cobalt Custom Cake Banner */
+    .cake-banner {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .cake-banner h2 {
+      font-family: var(--serif);
+      font-size: clamp(34px, 4vw, 50px);
+      font-weight: 600;
+      line-height: 1.08;
+      margin-bottom: 16px;
+    }
+    .cake-banner p {
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.86);
+      line-height: 1.75;
+      margin-bottom: 26px;
+      max-width: 540px;
+    }
+    .cake-types {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .cake-chip {
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .cake-photo {
+      border-radius: var(--r);
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+    }
+    .cake-photo img { width: 100%; height: 100%; object-fit: cover; }
+
+    /* Visit & Hours */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+    .visit-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: var(--r);
+      padding: 36px;
+    }
+    .visit-card h3 {
+      font-family: var(--serif);
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .v-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 15px;
+    }
+    .v-row:last-child { border-bottom: none; }
+    .v-row strong { color: var(--cobalt); }
+    .v-alert {
+      margin-top: 20px;
+      padding: 14px 16px;
+      background: var(--butter);
+      border-radius: 8px;
+      font-size: 13px;
+      color: var(--crust);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--crust);
+      color: #cbbba9;
+      padding: 60px 0 34px;
+      font-size: 13px;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 36px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid rgba(255, 251, 244, 0.14);
+    }
+    .footer-col h4 {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #f0c99e;
+      margin-bottom: 14px;
+    }
+    .footer-col ul { list-style: none; display: grid; gap: 8px; }
+    .footer-col a:hover { color: #fff; }
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12px;
+      color: #9e8d7d;
+    }
+    .footer-bottom a { color: #f0c99e; text-decoration: underline; }
+
+    /* Order / Custom Cake Inquiry Modal */
+    .modal-bg {
+      position: fixed;
+      inset: 0;
+      z-index: 300;
+      background: rgba(42, 30, 23, 0.65);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+    .modal-bg.open { opacity: 1; pointer-events: auto; }
+    .modal-box {
+      width: 100%;
+      max-width: 520px;
+      background: var(--flour);
+      border-radius: 14px;
+      padding: 36px;
+      position: relative;
+      max-height: 92svh;
+      overflow-y: auto;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
+    }
+    .modal-x {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--line);
+      font-size: 18px;
+      color: var(--crust);
+    }
+    .modal-box h3 {
+      font-family: var(--serif);
+      font-size: 30px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .modal-sub {
+      font-size: 13px;
+      color: var(--cocoa);
+      margin-bottom: 20px;
+    }
+    .f-grid { display: grid; gap: 14px; }
+    .f-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .f-field label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--cobalt);
+      margin-bottom: 5px;
+    }
+    .f-field input,
+    .f-field select,
+    .f-field textarea {
+      width: 100%;
+      background: #fff;
+      border: 1.5px solid var(--line);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-family: var(--sans);
+      font-size: 14px;
+      color: var(--crust);
+      outline: none;
+    }
+    .f-field input:focus,
+    .f-field select:focus,
+    .f-field textarea:focus { border-color: var(--cobalt); }
+    .ok-state {
+      display: none;
+      text-align: center;
+      padding: 18px 8px;
+    }
+    .ok-state.show { display: block; }
+    .ok-state h4 {
+      font-family: var(--serif);
+      font-size: 30px;
+      margin: 12px 0 8px;
+    }
+    .ok-state p {
+      font-size: 14px;
+      color: var(--cocoa);
+      margin-bottom: 18px;
+      line-height: 1.65;
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .js-ready .reveal:not(.in-view) {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+
+    @media (max-width: 980px) {
+      .nav-links, .nav-call { display: none; }
+      .nav-burger { display: inline-flex; }
+      .hero-top, .history-grid, .cake-banner, .visit-grid { grid-template-columns: 1fr; }
+      .hero-collage { grid-template-columns: 1fr 1fr; }
+      .hero-shot.main { grid-column: 1 / -1; }
+      .case-panel.active { grid-template-columns: 1fr; }
+      .ovens-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 600px) {
+      .container { padding: 0 20px; }
+      .nav-actions .btn { display: none; }
+      .hero-shot { height: 260px; }
+      .hero { padding: 36px 0 60px; }
+      .hero-collage { grid-template-columns: 1fr; }
+      .section { padding: 68px 0; }
+      .t-item { grid-template-columns: 1fr; gap: 6px; }
+      .ovens-grid { grid-template-columns: 1fr; }
+      .f-row { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="ribbon">
+    <strong>Family-Owned in Delran Since 1964</strong> &middot; Tue to Sat 6 AM to 6 PM &middot; Sun 6 AM to 1 PM &middot; (856) 461-1660
+  </div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-crest">L&amp;M</span>
+        <span class="brand-text">
+          <strong>L&amp;M Bakery</strong>
+          <span>Delran, NJ &middot; Est. 1964</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#history">Our Story</a>
+        <a href="#menu">Bake Case</a>
+        <a href="#ovens">Gallery</a>
+        <a href="#cakes">Custom Cakes</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="tel:18564611660" class="nav-call">(856) 461-1660</a>
+        <button class="btn btn-cobalt" data-open-cake="">Custom Order</button>
+        <button class="nav-burger" id="openMob" aria-label="Open menu"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mob-nav" id="mobNav" aria-hidden="true">
+    <button class="mob-close" id="closeMob" aria-label="Close menu">&times;</button>
+    <a href="#history" class="mob-link">Our Story</a>
+    <a href="#menu" class="mob-link">Bake Case</a>
+    <a href="#ovens" class="mob-link">Gallery</a>
+    <a href="#cakes" class="mob-link">Custom Cakes</a>
+    <a href="#visit" class="mob-link">Visit</a>
+    <button class="btn btn-cobalt" data-open-cake="">Custom Cake Inquiry</button>
+    <a href="tel:18564611660" style="font-family:var(--sans);font-size:15px;color:var(--cobalt);">(856) 461-1660</a>
+  </div>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <div>
+            <div class="pill">Over 60 Years on St. Mihiel Drive</div>
+            <h1>Where Our Customers <em>Send Their Friends.</em></h1>
+          </div>
+          <div class="hero-intro">
+            <p>Three generations of the Kahl family baking custom celebration cakes, generously filled cream donuts, moist swirled babka, butter cookies, and classic pies using Richard Kahl Sr.&rsquo;s 1964 recipes.</p>
+            <div class="hero-ctas">
+              <a href="#menu" class="btn btn-cobalt">Explore the Bake Case</a>
+              <a href="https://www.opendining.net/menu/5aa0358a4f5ee9ca3719e9fd" target="_blank" rel="noopener" class="btn btn-ghost">Place An Order</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-collage">
+          <figure class="hero-shot main">
+            <img src="../assets/l-m-bakery/hero-real.jpg" alt="Freshly baked treats inside L&M Bakery in Delran, NJ">
+            <figcaption class="shot-tag">Fresh at 6:00 AM Daily (Tue to Sun)</figcaption>
+          </figure>
+          <figure class="hero-shot">
+            <img src="../assets/l-m-bakery/donuts-real.jpg" alt="L&M Bakery famous donut board">
+            <figcaption class="shot-tag">Signature Cream Donuts</figcaption>
+          </figure>
+          <figure class="hero-shot">
+            <img src="../assets/l-m-bakery/u-cake.jpg" alt="Custom celebration cake">
+            <figcaption class="shot-tag">Custom Occasion Cakes</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-butter" id="history">
+      <div class="container history-grid">
+        <div class="history-lead reveal">
+          <div class="pill" style="background:#fff;">Our Family History</div>
+          <h2 style="font-family:var(--serif);font-size:clamp(34px,4vw,50px);font-weight:600;line-height:1.08;margin-bottom:20px;">Same recipes, same care, since 1964.</h2>
+          <p>L&amp;M Bakery has been a fixture of Delran mornings and South Jersey celebrations for more than six decades. Every loaf of babka, cream-filled donut, and birthday cake still follows the quality ingredients and recipes Carole and Richard Kahl Sr. established in 1964.</p>
+          <p>Today, John and his wife Carol lead the bakery alongside their three children, Katie, Kristie, and Kevin, keeping the neighborhood tradition alive one box at a time.</p>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="t-item">
+            <div class="t-year">1928</div>
+            <div>
+              <h3>The Building on St. Mihiel Drive</h3>
+              <p>Originally built as a Sunoco station and later home to Delran Ford before becoming a beloved neighborhood bakery.</p>
+            </div>
+          </article>
+          <article class="t-item">
+            <div class="t-year">1964</div>
+            <div>
+              <h3>Carole &amp; Richard Kahl Sr.</h3>
+              <p>Purchased the bakery from father and son-in-law duo Loschiavo and McCain, keeping the L&amp;M name to honor family bonds.</p>
+            </div>
+          </article>
+          <article class="t-item">
+            <div class="t-year">1998</div>
+            <div>
+              <h3>The Second Generation</h3>
+              <p>Upon Richard Sr.&rsquo;s retirement, his sons Richard Jr. and John took the helm, carrying the bakery&rsquo;s craft into a new era.</p>
+            </div>
+          </article>
+          <article class="t-item">
+            <div class="t-year">Today</div>
+            <div>
+              <h3>Three Generations Strong</h3>
+              <p>Run by John, Carol, and their children Katie, Kristie, and Kevin, still baking with the original 1964 recipes.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="pill">Fresh From Delran</div>
+            <h2>The Bake Case Menu</h2>
+          </div>
+          <p>Browse our daily donuts, babka, pies, cookie trays, and custom cakes with real bakery favorites and transparent pricing.</p>
+        </div>
+
+        <div class="case-tabs" role="tablist">
+          <button class="case-tab active" data-case="donuts">Donuts</button>
+          <button class="case-tab" data-case="babka">Babka &amp; Pies</button>
+          <button class="case-tab" data-case="cookies">Cookies &amp; Trays</button>
+          <button class="case-tab" data-case="cakes">Custom Cakes</button>
+          <button class="case-tab" data-case="pastries">Pastries</button>
+        </div>
+
+        <div class="case-panel active" id="case-donuts">
+          <article class="bake-card">
+            <div class="bake-top"><h3>Individual &amp; Box Pricing</h3><span class="bake-price">$1.40 / $16.80 dz</span></div>
+            <p>Individual Donut $1.40 &middot; Half Dozen $8.40 &middot; Full Dozen $16.80 &middot; Large Donut $8.40.</p>
+          </article>
+          <article class="bake-card">
+            <div class="bake-top"><h3>Cream-Filled Favorites</h3><span class="bake-price">House Icon</span></div>
+            <p>Generously filled Powdered Cream, Sugar Cream, Peanut Butter Cup Cream with Chocolate Icing, and seasonal Apple Cinnamon Cream with Caramel Topping.</p>
+          </article>
+          <article class="bake-card">
+            <div class="bake-top"><h3>Cruellers</h3><span class="bake-price">Baked Fresh</span></div>
+            <p>Plain Crueller, Glazed Crueller, Chocolate-Iced Crueller, Glazed Chocolate Crueller, and Chocolate-Iced Chocolate Crueller.</p>
+          </article>
+          <article class="bake-card">
+            <div class="bake-top"><h3>Rings &amp; Cinnamon</h3><span class="bake-price">Daily Selection</span></div>
+            <p>Chocolate Ring with Jimmies, Chocolate Ring with Coconut, Powder Ring, Sugar Ring, plus Cinnamon with Chocolate, Vanilla, or Glazed Icing.</p>
+          </article>
+        </div>
+
+        <div class="case-panel" id="case-babka">
+          <article class="bake-card">
+            <div class="bake-top"><h3>One-Filling Babka</h3><span class="bake-price">$19.10</span></div>
+            <p>Moist, fluffy swirled loaves filled with your choice of Cheese, Chocolate, Poppy Seed, Prune, or Cinnamon Crumb.</p>
+          </article>
+          <article class="bake-card">
+            <div class="bake-top"><h3>Two-Filling Babka</h3><span class="bake-price">$20.45</span></div>
+            <p>Double-swirled family favorites in Raspberry Cheese, Chocolate Cheese, or Apricot Cheese.</p>
+          </article>
+          <article class="bake-card">
+            <div class="bake-top"><h3>8&quot; &amp; 10&quot; Regular Pies</h3><span class="bake-price">$10.90 to $18.40</span></div>
+            <p>Egg Custard ($10.90 / $14.40), Strawberry or Key Lime with Whipped Cream ($13.60 / $18.15, pickup after 10 AM), and Apple or Apple Crumb ($15.50 / $18.40).</p>
+          </article>
+          <article class="bake-card">
+            <div class="bake-top"><h3>Lunch Pies</h3><span class="bake-price">$3.35</span></div>
+            <p>Individual Covered Pie, Crumb-Topping Pie, Plain Cheesecake, Pineapple Cheesecake, or Cherry Cheesecake.</p>
+          </article>
+        </div>
+
+        <div class="case-panel" id="case-cookies">
+          <article class="bake-card">
+            <div class="bake-top"><h3>Assorted Butter Cookies</h3><span class="bake-price">$4.95 to $19.80</span></div>
+            <p>Classic bakery butter cookies sold by weight: 1/4 lb ($4.95), 1/2 lb ($9.90), or 1 lb ($19.80).</p>
+          </article>
+          <article class="bake-card">
+            <div class="bake-top"><h3>Chocolate Chip Cookies</h3><span class="bake-price">$3.35 to $13.40</span></div>
+            <p>Soft, bakery-style chocolate chip cookies: 1/4 lb ($3.35), 1/2 lb ($6.70), or 1 lb ($13.40).</p>
+          </article>
+          <article class="bake-card">
+            <div class="bake-top"><h3>Bakery Classics</h3><span class="bake-price">$3.30 to $9.35</span></div>
+            <p>Smiley Face Cookies ($3.30), Black and White Cookies ($3.80), Custom Photo Cookies ($3.85), and crisp Pizzelles ($9.35).</p>
+          </article>
+          <article class="bake-card">
+            <div class="bake-top"><h3>Party Cookie Trays</h3><span class="bake-price">$26.90 to $105.00</span></div>
+            <p>Ready for showers, holidays, and gatherings: 1 lb ($26.90), 2 lb ($52.20), 3 lb ($69.80), 4 lb ($87.40), and 5 lb ($105.00).</p>
+          </article>
+        </div>
+
+        <div class="case-panel" id="case-cakes">
+          <article class="bake-card">
+            <div class="bake-top"><h3>Layer &amp; Whipped Cream Cakes</h3><span class="bake-price">Custom Made</span></div>
+            <p>Soft sponge layers finished in rich buttercream or light fresh whipped cream for birthdays, showers, and anniversaries.</p>
+          </article>
+          <article class="bake-card">
+            <div class="bake-top"><h3>Pound Cakes</h3><span class="bake-price">Classic &amp; Whipped</span></div>
+            <p>Rich, tender pound cake served traditional or layered with fresh whipped cream and custom decorations.</p>
+          </article>
+          <article class="bake-card">
+            <div class="bake-top"><h3>Pastry &amp; Specialty Cakes</h3><span class="bake-price">Made to Order</span></div>
+            <p>Custom artistry cakes, tiered wedding cakes, and signature pastry cakes tailored to your celebration theme.</p>
+          </article>
+          <article class="bake-card">
+            <div class="bake-top"><h3>Cupcakes &amp; Seasonal</h3><span class="bake-price">Order Ahead</span></div>
+            <p>Matching custom cupcakes and rotating seasonal holiday specialties baked fresh in our Delran kitchen.</p>
+          </article>
+          <div class="bake-note">
+            Please note: L&amp;M Bakery does not accept orders via email. Place orders online via OpenDining or call (856) 461-1660.
+          </div>
+        </div>
+
+        <div class="case-panel" id="case-pastries">
+          <article class="bake-card">
+            <div class="bake-top"><h3>Cinnamon Buns &amp; Danish</h3><span class="bake-price">Morning Favorite</span></div>
+            <p>Warm glazed cinnamon buns and flaky fruit or cheese Danish baked early for morning coffee.</p>
+          </article>
+          <article class="bake-card">
+            <div class="bake-top"><h3>Cannoli &amp; Cream Puffs</h3><span class="bake-price">Filled Fresh</span></div>
+            <p>Crisp shells filled with sweet ricotta cannoli cream and airy choux pastry puffs overflowing with bakery cream.</p>
+          </article>
+          <article class="bake-card">
+            <div class="bake-top"><h3>Eclairs</h3><span class="bake-price">Classic Pastry</span></div>
+            <p>Light pastry shells filled with smooth custard cream and finished with glossy chocolate icing.</p>
+          </article>
+          <article class="bake-card">
+            <div class="bake-top"><h3>Assorted Pastry Trays</h3><span class="bake-price">Events &amp; Offices</span></div>
+            <p>Curated pastry trays combining miniature cannoli, eclairs, cream puffs, and bakery favorites for effortless hosting.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-butter" id="ovens">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="pill" style="background:#fff;">From the Ovens at 6 AM</div>
+            <h2>Inside the Bakery Case</h2>
+          </div>
+          <p>Fresh trays come out early Tuesday through Sunday. Stop in before work or pick up dessert for Sunday dinner.</p>
+        </div>
+        <div class="ovens-grid reveal">
+          <figure class="oven-card">
+            <img src="../assets/l-m-bakery/u-donuts.jpg" alt="Glazed and iced donuts">
+            <figcaption class="oven-cap">Hand-Iced &amp; Filled Donuts</figcaption>
+          </figure>
+          <figure class="oven-card">
+            <img src="../assets/l-m-bakery/u-croissant.jpg" alt="Flaky morning pastries and buns">
+            <figcaption class="oven-cap">Flaky Danish &amp; Morning Buns</figcaption>
+          </figure>
+          <figure class="oven-card">
+            <img src="../assets/l-m-bakery/u-bread.jpg" alt="Freshly baked loaves and babka">
+            <figcaption class="oven-cap">Fresh Bread &amp; Swirled Babka</figcaption>
+          </figure>
+          <figure class="oven-card">
+            <img src="../assets/l-m-bakery/u-pastry.jpg" alt="Assorted bakery counter treats">
+            <figcaption class="oven-cap">Pastries &amp; Cookie Trays</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-cobalt" id="cakes">
+      <div class="container cake-banner reveal">
+        <div>
+          <div class="pill" style="background:rgba(255,255,255,0.14);color:#fff;">Celebrations Made Sweet</div>
+          <h2>Custom cakes for birthdays, anniversaries &amp; weddings.</h2>
+          <p>Whether it is a surprise 50th birthday, a bridal shower, or a Sunday family milestone, our decorators craft custom cakes and matching cupcakes that taste just as memorable as they look.</p>
+          <div class="cake-types">
+            <span class="cake-chip">Layer Cakes</span>
+            <span class="cake-chip">Whipped Cream Cakes</span>
+            <span class="cake-chip">Pound Cakes</span>
+            <span class="cake-chip">Pastry Cakes</span>
+            <span class="cake-chip">Cookie Trays</span>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <button class="btn btn-caramel" data-open-cake="">Preview Custom Cake Builder</button>
+            <a href="https://www.opendining.net/menu/5aa0358a4f5ee9ca3719e9fd" target="_blank" rel="noopener" class="btn" style="background:#fff;color:var(--cobalt);">Order Online Now</a>
+          </div>
+        </div>
+        <div class="cake-photo">
+          <img src="../assets/l-m-bakery/u-cake.jpg" alt="Handcrafted custom celebration cake">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="visit">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <div class="pill">Visit Us in Delran</div>
+            <h2>Stop By for Something Warm</h2>
+          </div>
+          <p>Find us on St. Mihiel Drive in Delran, New Jersey. Walk-ins are always welcome, and online ordering is available for pickup.</p>
+        </div>
+        <div class="visit-grid reveal">
+          <div class="visit-card">
+            <h3>Location &amp; Ordering</h3>
+            <div class="v-row"><span>Address</span><strong>11 St. Mihiel Drive, Delran, NJ 08075</strong></div>
+            <div class="v-row"><span>Phone</span><strong><a href="tel:18564611660">(856) 461-1660</a></strong></div>
+            <div class="v-row"><span>General Inquiries</span><strong><a href="mailto:sales@lmbakery.com">sales@lmbakery.com</a></strong></div>
+            <div class="v-alert">
+              <strong>Order Notice:</strong> L&amp;M Bakery does not accept bakery orders via email. Please order online through OpenDining or call (856) 461-1660.
+            </div>
+          </div>
+          <div class="visit-card">
+            <h3>Bakery Hours</h3>
+            <div class="v-row"><span>Monday</span><span>Closed</span></div>
+            <div class="v-row"><span>Tuesday to Saturday</span><strong>6:00 AM to 6:00 PM</strong></div>
+            <div class="v-row"><span>Sunday</span><strong>6:00 AM to 1:00 PM</strong></div>
+            <div style="margin-top:24px;display:flex;flex-wrap:wrap;gap:12px;">
+              <a href="https://www.opendining.net/menu/5aa0358a4f5ee9ca3719e9fd" target="_blank" rel="noopener" class="btn btn-cobalt">Place An Order</a>
+              <a href="tel:18564611660" class="btn btn-ghost">Call Bakery</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div style="font-family:var(--serif);font-size:24px;color:#fff;font-weight:600;margin-bottom:10px;">L&amp;M Bakery</div>
+          <p style="max-width:290px;line-height:1.7;">Family-owned and operated in Delran, NJ since 1964. Custom cakes, cream-filled donuts, babka, pies, cookies, and classic pastries.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="#menu">Donuts</a></li>
+            <li><a href="#menu">Babka &amp; Pies</a></li>
+            <li><a href="#menu">Cookies &amp; Trays</a></li>
+            <li><a href="#cakes">Custom Cakes</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Bakery</h4>
+          <ul>
+            <li><a href="#history">Our 1964 Story</a></li>
+            <li><a href="#ovens">Photo Gallery</a></li>
+            <li><a href="https://www.opendining.net/menu/5aa0358a4f5ee9ca3719e9fd" target="_blank" rel="noopener">Order Online</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Delran Shop</h4>
+          <ul>
+            <li>11 St. Mihiel Drive</li>
+            <li>Delran, NJ 08075</li>
+            <li><a href="tel:18564611660">(856) 461-1660</a></li>
+            <li>Tue to Sat 6 AM to 6 PM &middot; Sun 6 AM to 1 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Unofficial homepage concept designed by Jed (Jedidiah Kudaisi). Not the live website of L&amp;M Bakery.</span>
+        <span>Details sourced from lmbakery.com. <a href="https://jkudaisi.github.io/jedidiah-kudaisi/" target="_blank" rel="noopener">About Jed</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Custom Cake & Order Request Modal -->
+  <div class="modal-bg" id="cakeModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="cakeTitle">
+      <button class="modal-x" id="cakeClose" aria-label="Close modal">&times;</button>
+      <div id="cakeFormWrap">
+        <h3 id="cakeTitle">Custom Cake &amp; Tray Inquiry</h3>
+        <p class="modal-sub">Interactive concept preview. Configure an order to preview the confirmation experience.</p>
+        <form id="cakeForm" class="f-grid">
+          <div class="f-row">
+            <div class="f-field">
+              <label for="cName">Your Name</label>
+              <input id="cName" type="text" required placeholder="Jordan Taylor">
+            </div>
+            <div class="f-field">
+              <label for="cPhone">Phone</label>
+              <input id="cPhone" type="tel" required placeholder="(856) 555-0184">
+            </div>
+          </div>
+          <div class="f-row">
+            <div class="f-field">
+              <label for="cType">Item Type</label>
+              <select id="cType">
+                <option value="Custom Layer Cake">Custom Layer Cake</option>
+                <option value="Whipped Cream Cake">Whipped Cream Cake</option>
+                <option value="Pound Cake">Pound Cake</option>
+                <option value="Party Cookie Tray (1 to 5 lb)">Party Cookie Tray (1 to 5 lb)</option>
+                <option value="Morning Donut Box (Dozen+)">Morning Donut Box (Dozen+)</option>
+              </select>
+            </div>
+            <div class="f-field">
+              <label for="cDate">Pickup Date</label>
+              <input id="cDate" type="date" required>
+            </div>
+          </div>
+          <div class="f-field">
+            <label for="cNotes">Flavor, Inscription &amp; Servings</label>
+            <textarea id="cNotes" rows="3" placeholder="Example: 10 inch round chocolate cake with whipped cream, Happy 50th Mom..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-cobalt" style="width:100%;">Preview Order Summary</button>
+        </form>
+      </div>
+      <div class="ok-state" id="cakeOk">
+        <div class="pill">Concept Preview Confirmed</div>
+        <h4>Ready for the bakers.</h4>
+        <p id="cakeSummary"></p>
+        <p style="font-size:12px;">Note: This is an interactive homepage concept by Jed and does not place a live bakery order. To order directly from L&amp;M Bakery, use their OpenDining page or call (856) 461-1660.</p>
+        <button type="button" class="btn btn-ghost" id="cakeDone">Back to Bakery</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      document.documentElement.classList.add('js-ready');
+
+      // Mobile nav
+      var mob = document.getElementById('mobNav');
+      document.getElementById('openMob').addEventListener('click', function() {
+        mob.classList.add('open');
+        mob.setAttribute('aria-hidden', 'false');
+      });
+      function closeMob() {
+        mob.classList.remove('open');
+        mob.setAttribute('aria-hidden', 'true');
+      }
+      document.getElementById('closeMob').addEventListener('click', closeMob);
+      document.querySelectorAll('.mob-link').forEach(function(a) {
+        a.addEventListener('click', closeMob);
+      });
+
+      // Bake case tabs
+      document.querySelectorAll('.case-tab').forEach(function(tab) {
+        tab.addEventListener('click', function() {
+          var key = tab.getAttribute('data-case');
+          document.querySelectorAll('.case-tab').forEach(function(t) { t.classList.remove('active'); });
+          document.querySelectorAll('.case-panel').forEach(function(p) { p.classList.remove('active'); });
+          tab.classList.add('active');
+          var panel = document.getElementById('case-' + key);
+          if (panel) panel.classList.add('active');
+        });
+      });
+
+      // Default pickup date 3 days ahead
+      var d = new Date();
+      d.setDate(d.getDate() + 3);
+      var cDate = document.getElementById('cDate');
+      if (cDate) cDate.value = d.toISOString().split('T')[0];
+
+      // Modal
+      var modal = document.getElementById('cakeModal');
+      var formWrap = document.getElementById('cakeFormWrap');
+      var okBox = document.getElementById('cakeOk');
+
+      function openModal() {
+        closeMob();
+        formWrap.style.display = 'block';
+        okBox.classList.remove('show');
+        modal.classList.add('open');
+        modal.setAttribute('aria-hidden', 'false');
+      }
+      function closeModal() {
+        modal.classList.remove('open');
+        modal.setAttribute('aria-hidden', 'true');
+      }
+      document.querySelectorAll('[data-open-cake]').forEach(function(b) {
+        b.addEventListener('click', openModal);
+      });
+      document.getElementById('cakeClose').addEventListener('click', closeModal);
+      document.getElementById('cakeDone').addEventListener('click', closeModal);
+      modal.addEventListener('click', function(e) { if (e.target === modal) closeModal(); });
+
+      document.getElementById('cakeForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        var name = document.getElementById('cName').value.trim() || 'Guest';
+        var item = document.getElementById('cType').value;
+        var dt = document.getElementById('cDate').value;
+        document.getElementById('cakeSummary').textContent =
+          'Thank you, ' + name + '. Your concept inquiry for ' + item + (dt ? ' (pickup ' + dt + ')' : '') + ' has been previewed.';
+        formWrap.style.display = 'none';
+        okBox.classList.add('show');
+      });
+
+      // Scroll reveal
+      var els = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function(entries) {
+          entries.forEach(function(entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('in-view');
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.05 });
+        els.forEach(function(el) { io.observe(el); });
+      } else {
+        els.forEach(function(el) { el.classList.add('in-view'); });
+      }
+    })();
+  </script>
+  <script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-l-m-bakery',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/l-m-bakery',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>
