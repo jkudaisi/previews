@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>La Faccia Bella | Boutique Spa and Italian Skincare in Medford, NJ</title>
+<meta name="description" content="Unofficial homepage concept for La Faccia Bella, Medford NJ, designed by Jed (Jedidiah Kudaisi).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Mulish:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#f8f3ec;--blush:#ecd9cf;--rose:#c99a8a;--olive:#3f4a3a;--olive2:#2d362a;--terra:#a8624f;--ink:#2a2522;--muted:#6d625b;--line:#e3d6ca}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:'Mulish',system-ui,sans-serif;font-weight:400;font-size:17px;line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.serif{font-family:'Italiana',Georgia,serif;font-weight:400;line-height:1.08;margin:0;letter-spacing:.01em}
+.wrap{width:min(1200px,90%);margin:0 auto}
+.eyebrow{display:block;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--terra);font-weight:700;margin-bottom:12px}
+
+.announce{background:var(--olive);color:#f3ebe2;text-align:center;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:8px 12px}
+header.site{border-bottom:1px solid var(--line);background:var(--ivory);position:sticky;top:0;z-index:40}
+header.site .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:16px 0;gap:16px}
+nav.l,nav.r{display:flex;gap:24px;align-items:center}
+nav.r{justify-content:flex-end}
+nav a{text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+nav a:hover{color:var(--terra)}
+.wordmark{text-align:center;text-decoration:none}
+.wordmark b{display:block;font-family:'Italiana',serif;font-size:30px;letter-spacing:.06em}
+.wordmark small{display:block;font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--olive);background:var(--olive);color:#fff;padding:13px 26px;text-decoration:none;cursor:pointer;font:600 13px 'Mulish',sans-serif;letter-spacing:.18em;text-transform:uppercase;transition:background .2s}
+.btn:hover{background:var(--olive2)}
+.btn.outline{background:transparent;color:var(--olive)}
+.btn.light{background:var(--ivory);color:var(--olive);border-color:var(--ivory)}
+.mobilenav{display:none}
+.menu-toggle{display:none;border:1px solid var(--olive);background:transparent;padding:8px 12px;font:600 12px 'Mulish';letter-spacing:.16em;text-transform:uppercase}
+
+/* HERO: editorial three column */
+.hero{padding:64px 0 0}
+.hero .grid{display:grid;grid-template-columns:1fr 1.05fr 1fr;gap:28px;align-items:stretch}
+.hero .col-img{position:relative;overflow:hidden}
+.hero .col-img img{width:100%;height:600px;object-fit:cover}
+.hero .col-img.left img{border-radius:220px 220px 0 0}
+.hero .col-img.right img{height:480px;margin-top:120px}
+.hero .mid{display:flex;flex-direction:column;justify-content:center;text-align:center;padding:20px 10px}
+.hero h1{font-size:clamp(44px,5.6vw,78px)}
+.hero h1 em{font-style:italic;font-family:'Italiana',serif;color:var(--terra)}
+.hero p{color:var(--muted);font-size:18px;max-width:420px;margin:22px auto 30px}
+.hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.hero .vert{position:absolute;left:14px;bottom:18px;writing-mode:vertical-rl;transform:rotate(180deg);color:#fff;font-size:12px;letter-spacing:.3em;text-transform:uppercase;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.ribbon{margin-top:56px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ribbon .wrap{display:flex;justify-content:space-around;gap:18px;flex-wrap:wrap;padding:18px 0;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--olive);font-weight:600}
+
+section{padding:96px 0}
+.sec-head{max-width:680px;margin-bottom:40px}
+.sec-head h2{font-size:clamp(34px,4.4vw,56px)}
+.sec-head p{color:var(--muted);margin:16px 0 0;font-size:18px}
+.center{margin-left:auto;margin-right:auto;text-align:center}
+
+/* PHILOSOPHY */
+.philo .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+.philo .portrait{position:relative}
+.philo .portrait img{width:100%;height:600px;object-fit:cover;border-radius:0 0 260px 260px}
+.philo .portrait .cap{position:absolute;right:-18px;top:40px;background:var(--blush);padding:14px 18px;font-family:'Italiana',serif;font-size:20px}
+.philo blockquote{margin:28px 0 0;font-family:'Italiana',serif;font-size:28px;line-height:1.3;color:var(--olive)}
+
+/* SERVICES: tabs as underlined text */
+.services{background:#fff}
+.tabs{display:flex;gap:6px 28px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:34px}
+.tab{border:0;background:none;padding:12px 0;font:600 13px 'Mulish',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab[aria-selected=true]{color:var(--olive);border-bottom-color:var(--terra)}
+.panel{display:none}
+.panel.active{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.panel .intro{grid-column:1/3;color:var(--muted);margin:0 0 18px}
+.svc{display:grid;grid-template-columns:1fr auto;gap:18px;padding:20px 0;border-bottom:1px solid var(--line)}
+.svc h3{font-size:24px;margin-bottom:6px}
+.svc p{margin:0;color:var(--muted);font-size:15px}
+.svc .meta{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--terra);font-weight:700}
+.svc .price{font-family:'Italiana',serif;font-size:28px;white-space:nowrap;color:var(--olive)}
+.svc .book{display:block;margin-top:8px;background:none;border:0;padding:0;color:var(--terra);font:700 12px 'Mulish';letter-spacing:.16em;text-transform:uppercase;cursor:pointer;text-align:right}
+
+/* PACKAGES */
+.packages{background:var(--blush)}
+.packages .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pkg{background:var(--ivory);padding:32px 28px;display:flex;flex-direction:column;gap:10px}
+.pkg h3{font-size:28px}
+.pkg .amt{font-family:'Italiana',serif;font-size:40px;color:var(--terra)}
+.pkg ul{margin:6px 0 14px;padding-left:18px;color:var(--muted);font-size:15px}
+.pkg .btn{margin-top:auto;align-self:flex-start}
+
+/* BOUTIQUE */
+.boutique .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.boutique .imgs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.boutique .imgs img{width:100%;height:260px;object-fit:cover}
+.boutique .imgs img:first-child{grid-column:1/3;height:340px}
+.brands{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 28px}
+.brands span{border:1px solid var(--olive);padding:6px 14px;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+
+/* POLICIES */
+.faq{background:var(--olive);color:#f3ebe2}
+.faq .eyebrow{color:#e6b9aa}
+.faq details{border-bottom:1px solid rgba(255,255,255,.2);padding:18px 0}
+.faq summary{cursor:pointer;font-family:'Italiana',serif;font-size:24px;list-style:none;display:flex;justify-content:between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';margin-left:auto;color:#e6b9aa}
+.faq details[open] summary::after{content:'\2212'}
+.faq details p{color:#dcd2c7;margin:12px 0 0;max-width:820px}
+
+/* VISIT */
+.visit .grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px}
+.vtile{border:1px solid var(--line);padding:30px;background:#fff}
+.vtile h3{font-size:26px;margin-bottom:14px}
+.vtile p{margin:6px 0}
+.hours{width:100%;border-collapse:collapse;font-size:15px}
+.hours td{padding:6px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right}
+.visit img.front{width:100%;height:100%;min-height:300px;object-fit:cover}
+
+footer{background:var(--olive2);color:#e6ddd2;padding:44px 0 26px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer a{color:#fff}
+footer .concept{width:100%;border-top:1px solid rgba(255,255,255,.15);margin-top:18px;padding-top:16px;font-size:14px;color:#bfb5a8}
+
+/* booking drawer */
+.overlay{position:fixed;inset:0;background:rgba(30,26,22,.5);display:none;z-index:90}
+.overlay.open{display:block}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(480px,100%);background:var(--ivory);z-index:100;transform:translateX(105%);transition:transform .35s ease;overflow-y:auto;padding:34px 32px 40px;border-left:1px solid var(--line)}
+.drawer.open{transform:translateX(0)}
+.drawer h2{font-size:36px;margin-bottom:8px}
+.drawer .x{position:absolute;top:18px;right:18px;border:1px solid var(--olive);background:transparent;border-radius:50%;width:38px;height:38px;font-size:20px;cursor:pointer;color:var(--olive)}
+label{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin:16px 0 6px;color:var(--olive)}
+input,select,textarea{width:100%;border:1px solid #cdbfb2;padding:12px;font:inherit;background:#fff;border-radius:0}
+textarea{min-height:84px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.err{color:var(--terra);font-size:14px;margin-top:10px;display:none}
+.done{display:none;text-align:center;padding:40px 4px}
+.done .tick{width:72px;height:72px;border-radius:50%;border:1px solid var(--olive);color:var(--olive);display:grid;place-items:center;font-size:34px;margin:0 auto 18px}
+.done dl{text-align:left;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0;margin:20px 0}
+.done dt{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.done dd{margin:0 0 10px}
+
+@media (max-width:1000px){
+  .hero .grid{grid-template-columns:1fr 1fr}
+  .hero .mid{grid-column:1/3;order:-1;padding:10px 0 30px}
+  .hero .col-img img,.hero .col-img.right img{height:420px;margin-top:0}
+  .philo .grid,.boutique .grid{grid-template-columns:1fr}
+  .panel.active{grid-template-columns:1fr}
+  .panel .intro{grid-column:1}
+  .packages .grid{grid-template-columns:1fr}
+  .visit .grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  header.site .wrap{grid-template-columns:1fr auto}
+  .wordmark{text-align:left}
+  nav.l,nav.r{display:none}
+  .menu-toggle{display:inline-block;justify-self:end}
+  .mobilenav{display:none;flex-direction:column;gap:14px;padding:10px 5% 18px;border-top:1px solid var(--line)}
+  .mobilenav.open{display:flex}
+  .mobilenav a{text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600}
+  .hero .grid{grid-template-columns:1fr}
+  .hero .mid{grid-column:1}
+  .hero .col-img.right{display:none}
+  .hero .col-img img{height:380px}
+  section{padding:64px 0}
+  .philo .portrait img{height:460px}
+  .philo .portrait .cap{right:8px}
+  .row2{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="announce">Spa by appointment only &nbsp;&middot;&nbsp; Call or text <a href="tel:6097440660">609-744-0660</a> &nbsp;&middot;&nbsp; Upcoming closure: December 24 to January 2</div>
+<header class="site">
+  <div class="wrap">
+    <nav class="l" aria-label="Primary left"><a href="#philosophy">About Dani</a><a href="#services">Treatments</a><a href="#packages">Packages</a></nav>
+    <a class="wordmark" href="#top"><b>La Faccia Bella</b><small>Boutique Spa &middot; Medford, NJ</small></a>
+    <nav class="r" aria-label="Primary right"><a href="#boutique">Boutique</a><a href="#visit">Visit</a><button class="btn" data-open="book">Book</button></nav>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="mnav">Menu</button>
+  </div>
+  <nav class="mobilenav" id="mnav" aria-label="Mobile"><a href="#philosophy">About Dani</a><a href="#services">Treatments</a><a href="#packages">Packages</a><a href="#boutique">Boutique</a><a href="#visit">Visit</a><button class="btn" data-open="book">Book</button></nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap grid">
+    <div class="col-img left"><img src="../assets/la-faccia-bella/boutique-front.jpg" alt="Front of the La Faccia Bella boutique on South Main Street, Medford"><span class="vert">22 South Main Street</span></div>
+    <div class="mid">
+      <span class="eyebrow">La bella figura</span>
+      <h1>Beautiful skin, <em>inside</em> and out</h1>
+      <p>Professional and medical grade treatments customized for beautiful skin, with premium Italian skin care in the heart of Medford.</p>
+      <div class="cta"><button class="btn" data-open="book">Request an appointment</button><a class="btn outline" href="#services">Explore treatments</a></div>
+    </div>
+    <div class="col-img right"><img src="../assets/la-faccia-bella/boutique-interior.jpg" alt="Inside the La Faccia Bella boutique spa with treatment chair"></div>
+  </div>
+  <div class="ribbon"><div class="wrap"><span>Facials</span><span>Chemical Peels</span><span>MelanoPro</span><span>Microcurrent</span><span>Waxing and Henna</span><span>Italian Skincare</span></div></div>
+</section>
+
+<section class="philo" id="philosophy"><div class="wrap grid">
+  <div>
+    <span class="eyebrow">About Dani</span>
+    <h2 style="font-size:clamp(34px,4.4vw,56px)">The philosophy behind La Faccia Bella</h2>
+    <p>Dani Durante has always loved all things elegant, beautiful, and Italian. Her beauty philosophy is based on the Italian concept of "la bella figura," which literally means, "the beautiful figure." But Italians believe that true beauty emanates from your social grace, kindness, empathy and love.</p>
+    <p>In pursuit of her true passion, Dani attended the Rizzieri Aveda School to become an esthetician. Dani brings her enthusiastic spirit, passion for healthy, beautiful skin, and the highest quality Italian skin care to her hometown.</p>
+    <p>Bioline-Jato, the #1 skin care line in Italy for over 40 years, is now offered exclusively to her clients at La Faccia Bella.</p>
+    <blockquote>"True beauty emanates from your social grace, kindness, empathy and love."</blockquote>
+  </div>
+  <div class="portrait"><img src="../assets/la-faccia-bella/dani.jpg" alt="Portrait from the La Faccia Bella About Dani page" loading="lazy"><div class="cap">Dani Durante, Esthetician</div></div>
+</div></section>
+
+<section class="services" id="services"><div class="wrap">
+  <div class="sec-head center"><span class="eyebrow">Services and treatments</span><h2>Find your customized treatment</h2><p>Every treatment is thoughtfully customized, which begins with a personal conversation about your skin and wellness needs.</p></div>
+  <div class="tabs" role="tablist" aria-label="Treatment categories">
+    <button class="tab" role="tab" aria-selected="true" data-tab="facials">Facials</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="alvolo">Al Volo, 30 min</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="peels">Chemical Peels</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="melano">MelanoPro</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="micro">Microcurrent</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="wax">Waxing and Henna</button>
+  </div>
+
+  <div class="panel active" id="p-facials" role="tabpanel">
+    <p class="intro">Facial treatments using Italy's #1 professional skincare line, Bioline Jato, alongside PCA medical grade products.</p>
+    <div class="svc"><div><span class="meta">60 min</span><h3>LFB Ultimate Facial</h3><p>Our signature facial using Italy's #1 professional skincare line, Bioline Jato.</p></div><div><div class="price">$115</div><button class="book" data-open="book" data-svc="LFB Ultimate Facial">Request</button></div></div>
+    <div class="svc"><div><span class="meta">60 min</span><h3>PCA Targeted Treatment</h3><p>Utilizes a combination of PCA's and Bioline Jato's medical grade products to treat and correct more advanced skincare issues: anti-aging / revitalizing, brightening / retexturizing, sensitive / hydrating, clarifying / acne, detoxifying / oily.</p></div><div><div class="price">$135</div><button class="book" data-open="book" data-svc="PCA Targeted Treatment">Request</button></div></div>
+    <div class="svc"><div><span class="meta">60 min &middot; New</span><h3>Dermaplaning with Facial</h3><p>A meticulous, blade-fine exfoliation paired with a chemical/enzymatic exfoliation to further refine texture and clarity, for a smoother, more even complexion with enhanced product absorption.</p></div><div><div class="price">$175</div><button class="book" data-open="book" data-svc="Dermaplaning with Facial">Request</button></div></div>
+    <div class="svc"><div><span class="meta">60 min</span><h3>Microdermabrasion with Facial</h3><p>The MegaPeel EX microdermabrasion reveals a brighter, younger, healthier-looking, and clearer complexion. Improves the appearance of sun damage, wrinkles, fine lines, age spots, mild acne scarring, and melasma when done in a series.</p></div><div><div class="price">$175</div><button class="book" data-open="book" data-svc="Microdermabrasion with Facial">Request</button></div></div>
+    <div class="svc"><div><span class="meta">60 min</span><h3>PRO Nano Infusion Facial</h3><p>A specialized skin rejuvenating treatment using the FDA-cleared Dermalogica Pro Pen that helps induce cellular turnover, boosts circulation and hydration. Add a Dermalogica Plump Peel or PCA NoPeel Peel for an additional $40.</p></div><div><div class="price">$175</div><button class="book" data-open="book" data-svc="PRO Nano Infusion Facial">Request</button></div></div>
+    <div class="svc"><div><span class="meta">45 min</span><h3>LFB Back Facial</h3><p>Deep cleanse, exfoliation, extractions, massage, customized mask and appropriate hydration.</p></div><div><div class="price">$130</div><button class="book" data-open="book" data-svc="LFB Back Facial">Request</button></div></div>
+  </div>
+
+  <div class="panel" id="p-alvolo" role="tabpanel">
+    <p class="intro">Al Volo at LFB: 30 minute treatments for when you are short on time.</p>
+    <div class="svc"><div><span class="meta">30 min</span><h3>LFB al volo</h3><p>Short on time? This mini variation of our Ultimate Facial will exfoliate and brighten, quickly restoring your radiant glow.</p></div><div><div class="price">$65</div><button class="book" data-open="book" data-svc="LFB al volo">Request</button></div></div>
+    <div class="svc"><div><span class="meta">30 min</span><h3>Micro al volo</h3><p>An express version of our micro that includes a double cleanse, microdermabrasion, post cleanse and moisture repair.</p></div><div><div class="price">$90</div><button class="book" data-open="book" data-svc="Micro al volo">Request</button></div></div>
+    <div class="svc"><div><span class="meta">30 min</span><h3>Peel al volo</h3><p>A quick, no frills peel that includes proper skin preparation, chemical peel application (appropriate to skin type/concern) and moisture repair.</p></div><div><div class="price">$90</div><button class="book" data-open="book" data-svc="Peel al volo">Request</button></div></div>
+    <div class="svc"><div><span class="meta">30 min</span><h3>Dermaplaning al volo</h3><p>A swift yet effective polish that instantly smooths and brightens for a refreshed, luminous finish.</p></div><div><div class="price">$90</div><button class="book" data-open="book" data-svc="Dermaplaning al volo">Request</button></div></div>
+  </div>
+
+  <div class="panel" id="p-peels" role="tabpanel">
+    <p class="intro">La Faccia Bella only uses the expertly formulated chemical peels from PCA SKIN.</p>
+    <div class="svc"><div><span class="meta">Peel</span><h3>Acne Peel Plus</h3><p>(14% Lactic Acid, 14% Salicylic Acid, 3% Kojic Acid, 2% Hydroquinone, 14% Resorcinol) Improves skin tone, enlarged pores and pigmentation. Excellent for those with active or cystic acne.</p></div><div><div class="price">$175</div><button class="book" data-open="book" data-svc="Acne Peel Plus">Request</button></div></div>
+    <div class="svc"><div><span class="meta">60 min</span><h3>Bright &amp; Even Peel</h3><p>(20% Mandelic, 10% Lactic Acid) Excellent for all skin types that have a dull, dry, lackluster complexion.</p></div><div><div class="price">$175</div><button class="book" data-open="book" data-svc="Bright and Even Peel">Request</button></div></div>
+    <div class="svc"><div><span class="meta">Peel</span><h3>NoPeel Peel</h3><p>(15% Lactic Acid, 10% Gluconolactone, 2% Salicylic Acid) The perfect "entry-level" or "in-between" peel treatment, without irritation, inflammation and post-treatment redness.</p></div><div><div class="price">$150</div><button class="book" data-open="book" data-svc="NoPeel Peel">Request</button></div></div>
+    <div class="svc"><div><span class="meta">60 min</span><h3>Pigment Correct Peel</h3><p>(16% Lactic Acid, 8% Mandelic, 4% Pyruvic, 1% TXA) Corrects all types of visible hyperpigmentation on all skin types, with little to no downtime.</p></div><div><div class="price">$175</div><button class="book" data-open="book" data-svc="Pigment Correct Peel">Request</button></div></div>
+    <div class="svc"><div><span class="meta">60 min</span><h3>Sensitive TCA Peel</h3><p>(6% TCA, 12% Lactic Acid) Great for highly sensitive skin, including rosacea. Improves surface texture, brightens, and evens skin tone.</p></div><div><div class="price">$175</div><button class="book" data-open="book" data-svc="Sensitive TCA Peel">Request</button></div></div>
+    <div class="svc"><div><span class="meta">60 min</span><h3>Ultra Anti-Aging TCA Peel</h3><p>(10% TCA, 24% Lactic Acid) Treats aging skin while promoting even skin tone and a clear complexion.</p></div><div><div class="price">$175</div><button class="book" data-open="book" data-svc="Ultra Anti-Aging TCA Peel">Request</button></div></div>
+    <div class="svc"><div><span class="meta">Peel</span><h3>Ultimate Retinol Peel</h3><p>Customized selection of PCA SKIN peel formula + 4% Pure Retinol Peel.</p></div><div><div class="price">$285</div><button class="book" data-open="book" data-svc="Ultimate Retinol Peel">Request</button></div></div>
+    <div class="svc"><div><span class="meta">Upgrades</span><h3>Peel upgrades</h3><p>Hand or Neck Peel $40. Chest &amp; Neck Peel $55. Microdermabrasion $65. Oxygenating Trio $30. Nano Infusion with Enzymatic Boost $60.</p></div><div><div class="price">from $30</div></div></div>
+  </div>
+
+  <div class="panel" id="p-melano" role="tabpanel">
+    <p class="intro">The Ultimate 6-Week Hyperpigmentation Solution: Dermalogica's MelanoPro Peel System.</p>
+    <div class="svc"><div><span class="meta">60 min + 6-week regimen</span><h3>MelanoPro Skin Resurfacing Program</h3><p>A clinical-strength peel program that delivers visible results in less than 6 weeks. This transformative 2-phase regimen works to visibly counteract environmental skin damage, fading dark spots, reducing the appearance of hyperpigmentation, and smoothing skin's texture. 6-Week Complete Kit Included.</p></div><div><div class="price">$325</div><button class="book" data-open="book" data-svc="MelanoPro Skin Resurfacing Program">Request</button></div></div>
+    <div class="svc"><div><span class="meta">Who it's for</span><h3>Hyperpigmentation concerns</h3><p>Sun spots, acne scars, melasma, dull skin, rough texture. It has been tested on a wide range of skin tones.</p></div><div></div></div>
+  </div>
+
+  <div class="panel" id="p-micro" role="tabpanel">
+    <p class="intro">Lift. Sculpt. Glow. A refined, non-invasive treatment designed to lift, tone, and rejuvenate the skin.</p>
+    <div class="svc"><div><span class="meta">60 min</span><h3>Microcurrent &amp; Facial</h3><p>Uses gentle, low-level electrical currents to stimulate facial muscles, enhance circulation, improve tone, and support collagen and elastin production for a firmer, more refined complexion.</p></div><div><div class="price">$185</div><button class="book" data-open="book" data-svc="Microcurrent and Facial">Request</button></div></div>
+    <div class="svc"><div><span class="meta">75 min</span><h3>Microcurrent &amp; Nano Infusion</h3><p>An elevated microcurrent lifting treatment enhanced with nano infusion to deeply hydrate, stimulate collagen production, refine skin tone.</p></div><div><div class="price">$225</div><button class="book" data-open="book" data-svc="Microcurrent and Nano Infusion">Request</button></div></div>
+    <div class="svc"><div><span class="meta">75 min</span><h3>Microcurrent &amp; Microdermabrasion</h3><p>A luxurious firming microcurrent facial enhanced with precision microdermabrasion using fine corundum crystals.</p></div><div><div class="price">$225</div><button class="book" data-open="book" data-svc="Microcurrent and Microdermabrasion">Request</button></div></div>
+  </div>
+
+  <div class="panel" id="p-wax" role="tabpanel">
+    <p class="intro">Nufree Nudesse is a natural, self-preserving antibacterial/antimicrobial, anhydrous botanical formula.</p>
+    <div class="svc"><div><span class="meta">Henna</span><h3>Henna Brow Tint</h3><p>Natural, vegan plant based eyebrow tint lasts on brows for 6-8 weeks. Add a brow wax for $15.</p></div><div><div class="price">$46</div><button class="book" data-open="book" data-svc="Henna Brow Tint">Request</button></div></div>
+    <div class="svc"><div><span class="meta">Waxing</span><h3>Eyebrow Design</h3></div><div><div class="price">$24</div><button class="book" data-open="book" data-svc="Eyebrow Design">Request</button></div></div>
+    <div class="svc"><div><span class="meta">Waxing</span><h3>Lip or Chin</h3></div><div><div class="price">$18</div></div></div>
+    <div class="svc"><div><span class="meta">Waxing</span><h3>Sideburns or Ears</h3></div><div><div class="price">$18</div></div></div>
+    <div class="svc"><div><span class="meta">Waxing</span><h3>Cheeks</h3></div><div><div class="price">$30</div></div></div>
+    <div class="svc"><div><span class="meta">Waxing</span><h3>Underarm</h3></div><div><div class="price">$35</div></div></div>
+    <div class="svc"><div><span class="meta">Waxing</span><h3>Half Leg / Full Leg</h3></div><div><div class="price">$60 / $90</div></div></div>
+    <div class="svc"><div><span class="meta">Waxing</span><h3>Half Arm / Full Arm</h3></div><div><div class="price">$45 / $65</div></div></div>
+  </div>
+</div></section>
+
+<section class="packages" id="packages"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Series and packages</span><h2>Results that build over time</h2><p>Consistency is key. Packages from the 2026/27 peel season and the Sculpt &amp; Lift microcurrent series.</p></div>
+  <div class="grid">
+    <div class="pkg"><span class="eyebrow">Peel packages</span><h3>LFB Peel &amp; Glow Package</h3><div class="amt">$500</div><ul><li>Signature Peel Series</li><li>2nd and 3rd services must be booked within 90 days of 1st service</li></ul><button class="btn outline" data-open="book" data-svc="LFB Peel and Glow Package">Ask about this package</button></div>
+    <div class="pkg"><span class="eyebrow">Peel packages</span><h3>LFB Radiance Peel+ Package</h3><div class="amt">$600</div><ul><li>Signature Peel Series + Retinol Treatment</li><li>PCA Skin Post-Peel Kit and Triple Exfoliation Peel Pads</li></ul><button class="btn outline" data-open="book" data-svc="LFB Radiance Peel+ Package">Ask about this package</button></div>
+    <div class="pkg"><span class="eyebrow">Sculpt &amp; Lift</span><h3>Microcurrent series</h3><div class="amt">from $495</div><ul><li>Essenza $495</li><li>Firma $645</li><li>Prestigio $775</li><li>Bellissima $910</li><li>Divino $1045</li><li>First and last sessions are Microcurrent &amp; Facial</li></ul><button class="btn outline" data-open="book" data-svc="Sculpt and Lift series">Ask about this series</button></div>
+  </div>
+</div></section>
+
+<section class="boutique" id="boutique"><div class="wrap grid">
+  <div class="imgs">
+    <img src="../assets/la-faccia-bella/boutique-interior.jpg" alt="Boutique interior with skincare shelves" loading="lazy">
+    <img src="../assets/la-faccia-bella/bioline.jpg" alt="Bioline skincare products" loading="lazy">
+    <img src="../assets/la-faccia-bella/pca-peel.jpg" alt="PCA Skin peel products" loading="lazy">
+  </div>
+  <div>
+    <span class="eyebrow">Online boutique and gifts</span>
+    <h2 style="font-size:clamp(34px,4.4vw,56px)">La Faccia Bella &amp; Bellezza</h2>
+    <p>Find your skincare and style needs from the comfort of your home. Gift cards are the gift that always fits, available in any amount, and redeemable for skincare treatments or boutique retail merchandise.</p>
+    <div class="brands"><span>Bioline Jato</span><span>PCA Skin</span><span>Bellezza</span></div>
+    <a class="btn outline" href="https://lafacciabella.square.site/" target="_blank" rel="noopener">Browse the boutique</a>
+  </div>
+</div></section>
+
+<section class="faq" id="faq"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Good to know</span><h2>Before your visit</h2></div>
+  <details open><summary>Why can't I book my treatment online?</summary><p>I don't offer online booking by design, every treatment is thoughtfully customized, which begins with a personal conversation about your skin and wellness needs. I'd love to speak with you directly to arrange your visit. Please call 609-744-0660.</p></details>
+  <details><summary>What is your cancellation policy?</summary><p>We respectfully request at least 24 hours notice prior to your scheduled appointment time for cancellations or rescheduling, by calling or texting 609-744-0660. Appointments cancelled or rescheduled less than 24 hours prior are subject to a charge of 50% of the reserved service amount.</p></details>
+  <details><summary>When should I arrive?</summary><p>It is best to arrive 5 to 10 minutes before your scheduled start time. Please note, we allow up to ten minutes for a late arrival.</p></details>
+  <details><summary>Do you offer group bookings?</summary><p>La Faccia Bella is an intimate, boutique spa experience. Our master esthetician devotes her full attention to one client at a time. For this reason, we're unable to accommodate group bookings, but we'd be delighted to arrange individual appointments for you and your party.</p></details>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Visit</span><h2>Find the boutique spa</h2></div>
+  <div class="grid">
+    <img class="front" src="../assets/la-faccia-bella/boutique-front.jpg" alt="La Faccia Bella storefront" loading="lazy">
+    <div class="vtile"><h3>La Faccia Bella</h3><p>22 South Main Street<br>Medford, NJ 08055</p><p>Phone: <a href="tel:6097440660">609.744.0660</a></p><p>Email: <a href="mailto:lfbskincare@gmail.com">lfbskincare@gmail.com</a></p><p>Instagram: <a href="https://www.instagram.com/lfbskincare" target="_blank" rel="noopener">@lfbskincare</a></p><p>All major credit cards accepted</p><button class="btn" data-open="book" style="margin-top:12px">Request an appointment</button></div>
+    <div class="vtile"><h3>Spa hours</h3><p style="color:var(--muted);margin-top:-8px">By appointment only</p><table class="hours"><tr><td>Monday</td><td>Closed</td></tr><tr><td>Tuesday</td><td>10:00 am to 6:00 pm</td></tr><tr><td>Wednesday</td><td>10:00 am to 6:00 pm</td></tr><tr><td>Thursday</td><td>10:00 am to 6:00 pm</td></tr><tr><td>Friday</td><td>10:00 am to 6:00 pm</td></tr><tr><td>Saturday</td><td>10:00 am to 4:00 pm</td></tr><tr><td>Sunday</td><td>Closed</td></tr></table><p style="margin-top:12px;font-size:15px"><b>Boutique hours:</b> Saturdays 10am to 4pm</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span><b style="font-family:'Italiana',serif;font-size:24px">La Faccia Bella</b><br>22 South Main Street, Medford, NJ 08055</span>
+  <span><a href="https://www.instagram.com/lfbskincare" target="_blank" rel="noopener">Instagram</a> &nbsp; <a href="https://www.facebook.com/lafacciabella/" target="_blank" rel="noopener">Facebook</a> &nbsp; <a href="tel:6097440660">609.744.0660</a></span>
+  <div class="concept">Unofficial homepage concept designed by Jed (Jedidiah Kudaisi). Not the live website of La Faccia Bella. Treatment details and prices come from their public site. <a href="https://jkudaisi.github.io/jedidiah-kudaisi/">About Jed</a></div>
+</div></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle" aria-hidden="true">
+  <button class="x" id="closeDrawer" aria-label="Close">&times;</button>
+  <form id="bForm" novalidate>
+    <span class="eyebrow">By appointment</span>
+    <h2 id="dTitle">Request an appointment</h2>
+    <p style="color:var(--muted);margin:0">Share what you are interested in and Dani will follow up to arrange your visit.</p>
+    <label for="bSvc">Treatment</label>
+    <select id="bSvc"><option>LFB Ultimate Facial</option><option>PCA Targeted Treatment</option><option>Dermaplaning with Facial</option><option>Microdermabrasion with Facial</option><option>PRO Nano Infusion Facial</option><option>LFB Back Facial</option><option>LFB al volo</option><option>Micro al volo</option><option>Peel al volo</option><option>Dermaplaning al volo</option><option>Acne Peel Plus</option><option>Bright and Even Peel</option><option>NoPeel Peel</option><option>Pigment Correct Peel</option><option>Sensitive TCA Peel</option><option>Ultra Anti-Aging TCA Peel</option><option>Ultimate Retinol Peel</option><option>MelanoPro Skin Resurfacing Program</option><option>Microcurrent and Facial</option><option>Microcurrent and Nano Infusion</option><option>Microcurrent and Microdermabrasion</option><option>Henna Brow Tint</option><option>Eyebrow Design</option><option>LFB Peel and Glow Package</option><option>LFB Radiance Peel+ Package</option><option>Sculpt and Lift series</option><option>Not sure, help me choose</option></select>
+    <label for="bName">Your name</label><input id="bName" autocomplete="name">
+    <div class="row2"><div><label for="bPhone">Phone</label><input id="bPhone" type="tel" autocomplete="tel"></div><div><label for="bDay">Preferred day</label><select id="bDay"><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Any day</option></select></div></div>
+    <label for="bNotes">Anything we should know?</label><textarea id="bNotes" placeholder="Skin goals, sensitivities, timing"></textarea>
+    <p class="err" id="bErr">Please add your name and phone number.</p>
+    <button class="btn" type="submit" style="margin-top:20px;width:100%">Send request</button>
+    <p style="font-size:12px;color:var(--muted)">Note: this is an interactive homepage concept by Jed and does not send a live booking. To book with La Faccia Bella, call or text 609-744-0660.</p>
+  </form>
+  <div class="done" id="bDone" role="status">
+    <div class="tick">&#10003;</div>
+    <h2>Thank you, <span id="cName"></span></h2>
+    <p>Your concept appointment request has been previewed.</p>
+    <dl><dt>Treatment</dt><dd id="cSvc"></dd><dt>Preferred day</dt><dd id="cDay"></dd><dt>Contact</dt><dd id="cPhone"></dd></dl>
+    <button class="btn outline" id="doneClose">Close</button>
+  </div>
+</aside>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.setAttribute('aria-selected','false')});
+    t.setAttribute('aria-selected','true');
+    document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('active')});
+    document.getElementById('p-'+t.dataset.tab).classList.add('active');
+  })});
+  var mt=document.querySelector('.menu-toggle'),mn=document.getElementById('mnav');
+  mt.addEventListener('click',function(){var o=mn.classList.toggle('open');mt.setAttribute('aria-expanded',o?'true':'false')});
+  var drawer=document.getElementById('drawer'),overlay=document.getElementById('overlay'),form=document.getElementById('bForm'),done=document.getElementById('bDone'),last=null;
+  function open(svc){
+    last=document.activeElement;
+    if(svc){var s=document.getElementById('bSvc');for(var i=0;i<s.options.length;i++){if(s.options[i].text===svc){s.selectedIndex=i;break}}}
+    form.style.display='block';done.style.display='none';
+    drawer.classList.add('open');overlay.classList.add('open');drawer.setAttribute('aria-hidden','false');
+    mn.classList.remove('open');
+    setTimeout(function(){document.getElementById('bName').focus()},360);
+  }
+  function close(){drawer.classList.remove('open');overlay.classList.remove('open');drawer.setAttribute('aria-hidden','true');if(last&&last.focus)last.focus()}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){open(b.dataset.svc)})});
+  mn.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mn.classList.remove('open')})});
+  document.getElementById('closeDrawer').addEventListener('click',close);
+  document.getElementById('doneClose').addEventListener('click',close);
+  overlay.addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&drawer.classList.contains('open'))close()});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=document.getElementById('bName').value.trim(),p=document.getElementById('bPhone').value.trim();
+    if(!n||!p){document.getElementById('bErr').style.display='block';return}
+    document.getElementById('bErr').style.display='none';
+    document.getElementById('cName').textContent=n.split(' ')[0];
+    document.getElementById('cSvc').textContent=document.getElementById('bSvc').value;
+    document.getElementById('cDay').textContent=document.getElementById('bDay').value;
+    document.getElementById('cPhone').textContent=p;
+    form.style.display='none';done.style.display='block';
+  });
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-la-faccia-bella',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/la-faccia-bella',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>

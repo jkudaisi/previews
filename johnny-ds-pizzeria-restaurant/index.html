@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Johnny D's Pizzeria and Restaurant | Home of the Largest Pizza Slice in South Jersey | Pleasantville, NJ</title>
+<meta name="description" content="Unofficial homepage concept for Johnny D's Pizzeria and Restaurant, Pleasantville NJ, designed by Jed (Jedidiah Kudaisi).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bevan&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--dough:#f4ead7;--cream:#fbf6ec;--sauce:#b3261e;--sauce2:#7e1712;--basil:#2f5d3a;--char:#221a16;--gold:#e3a72f;--line:#e2d3b8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--char);font-family:'Nunito Sans',system-ui,sans-serif;font-size:17px;line-height:1.55;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:'Bevan',Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+.wrap{width:min(1160px,92%);margin:0 auto}
+
+.late{background:var(--char);color:var(--dough);font-size:14px;font-weight:700;letter-spacing:.04em}
+.late .wrap{display:flex;justify-content:space-between;gap:10px;padding:7px 0;flex-wrap:wrap}
+.late a{text-decoration:none;color:var(--gold)}
+header.site{background:var(--dough);border-bottom:4px solid var(--sauce);position:sticky;top:0;z-index:40}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{text-decoration:none;display:flex;align-items:baseline;gap:8px}
+.logo b{font-family:'Bevan',serif;font-size:26px;color:var(--sauce)}
+.logo span{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+nav.main{display:flex;gap:20px;align-items:center}
+nav.main a{text-decoration:none;font-weight:800;font-size:15px}
+nav.main a:hover{color:var(--sauce)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;background:var(--sauce);color:#fff;font-weight:800;padding:13px 22px;border-radius:10px;text-decoration:none;cursor:pointer;font-family:inherit;font-size:16px;box-shadow:0 4px 0 var(--sauce2)}
+.btn.alt{background:var(--basil);box-shadow:0 4px 0 #1d3d26}
+.btn.light{background:var(--cream);color:var(--char);box-shadow:0 4px 0 #cbb994}
+.menu-toggle{display:none;border:2px solid var(--char);background:transparent;border-radius:8px;padding:7px 10px;font-weight:800}
+
+/* HERO: centered stacked, arch photo */
+.hero{background:var(--dough);padding:56px 0 0;text-align:center;position:relative}
+.hero .tag{display:inline-block;background:var(--basil);color:#fff;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:13px;padding:6px 14px;border-radius:999px}
+.hero h1{font-size:clamp(38px,6.6vw,84px);margin:18px auto 14px;max-width:16ch;color:var(--char)}
+.hero h1 span{color:var(--sauce)}
+.hero p{max-width:620px;margin:0 auto 24px;font-size:19px}
+.hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.arch{margin:44px auto 0;width:min(760px,88%);position:relative}
+.arch img{width:100%;height:440px;object-fit:cover;border-radius:380px 380px 18px 18px;border:8px solid var(--cream);box-shadow:0 0 0 4px var(--sauce)}
+.badge{position:absolute;background:var(--gold);color:var(--char);border:3px solid var(--char);border-radius:50%;width:140px;height:140px;display:grid;place-items:center;text-align:center;font-family:'Bevan',serif;font-size:17px;line-height:1.15;padding:12px;transform:rotate(-8deg)}
+.badge.l{left:-40px;top:30px}
+.badge.r{right:-40px;bottom:30px;background:var(--sauce);color:#fff;border-color:#fff;transform:rotate(8deg)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--sauce);color:#fff;margin-top:0;border-top:6px solid var(--dough)}
+.stats div{padding:22px 12px;text-align:center;border-right:1px solid rgba(255,255,255,.25)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-family:'Bevan',serif;font-size:30px}
+.stats span{font-size:14px;font-weight:700;letter-spacing:.04em}
+
+section{padding:80px 0}
+.eyebrow{display:block;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--sauce);font-size:13px;margin-bottom:8px}
+.sec-head{max-width:720px;margin-bottom:32px}
+.sec-head h2{font-size:clamp(28px,4.2vw,46px)}
+.sec-head p{margin:12px 0 0;font-size:18px}
+.center{margin-left:auto;margin-right:auto;text-align:center}
+
+/* BIG SLICE feature: diagonal band */
+.bigslice{background:var(--char);color:var(--dough);position:relative}
+.bigslice .grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.bigslice .eyebrow{color:var(--gold)}
+.bigslice h2{font-size:clamp(30px,4.4vw,52px)}
+.bigslice .pic{position:relative}
+.bigslice .pic img{width:100%;height:420px;object-fit:cover;border-radius:18px;border:6px solid var(--dough)}
+.pricetiles{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}
+.pt{border:2px solid var(--gold);border-radius:14px;padding:16px}
+.pt b{display:block;font-family:'Bevan',serif;font-size:22px;color:var(--gold)}
+.pt small{display:block;opacity:.85}
+
+/* STORY */
+.story .grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center}
+.story img{width:100%;height:460px;object-fit:cover;border-radius:18px}
+.story blockquote{margin:22px 0 0;padding:16px 20px;border-left:5px solid var(--sauce);background:var(--dough);font-size:18px;font-style:italic}
+
+/* MENU */
+.menu{background:var(--dough)}
+.menu-layout{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+.tabs{display:flex;flex-direction:column;gap:8px;position:sticky;top:90px}
+.tab{text-align:left;border:2px solid var(--char);background:var(--cream);color:var(--char);border-radius:10px;padding:11px 14px;font:800 15px 'Nunito Sans',sans-serif;cursor:pointer}
+.tab[aria-selected=true]{background:var(--sauce);border-color:var(--sauce);color:#fff}
+.panel{display:none;background:var(--cream);border-radius:18px;padding:30px;border:2px solid var(--line)}
+.panel.active{display:block}
+.panel h3{font-size:26px;margin-bottom:4px}
+.panel .note{font-size:15px;color:#5e514a;margin:0 0 16px}
+.mgrid{display:grid;grid-template-columns:1fr 1fr;gap:4px 36px}
+.item{display:grid;grid-template-columns:1fr auto;gap:12px;padding:11px 0;border-bottom:1px dotted #c9b89a;align-items:baseline}
+.item b{font-size:17px}
+.item small{display:block;color:#5e514a;font-size:14px;line-height:1.4}
+.item .pr{font-weight:800;white-space:nowrap;color:var(--sauce);font-variant-numeric:tabular-nums}
+.sizes{display:flex;gap:8px;margin:0 0 14px;flex-wrap:wrap}
+.sizes button{border:2px solid var(--char);background:transparent;border-radius:999px;padding:6px 14px;font:800 14px 'Nunito Sans',sans-serif;cursor:pointer}
+.sizes button[aria-pressed=true]{background:var(--char);color:#fff}
+
+/* CATERING */
+.catering .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}
+.catering img{width:100%;height:300px;object-fit:cover;border-radius:18px;margin-bottom:18px}
+.ctable{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;border:2px solid var(--line)}
+.ctable th,.ctable td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+.ctable th{background:var(--basil);color:#fff;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+.ctable td:not(:first-child),.ctable th:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0}
+.chips span{background:var(--dough);border-radius:999px;padding:6px 12px;font-weight:700;font-size:14px}
+
+/* ORDER */
+.order{background:var(--basil);color:#fff}
+.order .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ocard{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:22px}
+.ocard b{font-family:'Bevan',serif;font-size:22px;display:block;margin-bottom:6px}
+.order .eyebrow{color:var(--gold)}
+
+/* VISIT */
+.visit .grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
+.visit img{width:100%;height:100%;min-height:320px;object-fit:cover;border-radius:18px}
+.vcard{background:var(--dough);border-radius:18px;padding:28px}
+.vcard h3{font-size:24px;margin-bottom:12px}
+.vcard p{margin:6px 0}
+.big-hours{font-family:'Bevan',serif;font-size:30px;color:var(--sauce);margin:8px 0}
+
+footer{background:var(--char);color:#e6dccb;padding:40px 0 26px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer a{color:#fff}
+footer .concept{width:100%;border-top:1px solid #4a3c34;margin-top:18px;padding-top:16px;font-size:14px;color:#bfb3a3}
+
+.overlay{position:fixed;inset:0;background:rgba(20,14,10,.62);display:none;z-index:90}
+.overlay.open{display:block}
+.modal{position:fixed;left:50%;top:50%;transform:translate(-50%,-46%) scale(.98);opacity:0;pointer-events:none;transition:.25s;width:min(560px,94%);max-height:92vh;overflow-y:auto;background:var(--cream);border-radius:18px;z-index:100;padding:28px 28px 30px;border-top:8px solid var(--sauce)}
+.modal.open{transform:translate(-50%,-50%) scale(1);opacity:1;pointer-events:auto}
+.modal h2{font-size:28px}
+.modal .x{position:absolute;top:14px;right:14px;border:2px solid var(--char);background:var(--dough);border-radius:50%;width:38px;height:38px;font-size:20px;cursor:pointer}
+label{display:block;font-weight:800;font-size:14px;margin:14px 0 6px}
+input,select,textarea{width:100%;border:2px solid #b9a98b;border-radius:10px;padding:11px 12px;font:inherit;background:#fff}
+textarea{min-height:80px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg button{flex:1;border:2px solid var(--char);background:#fff;border-radius:10px;padding:10px;font:800 14px 'Nunito Sans',sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--sauce);color:#fff;border-color:var(--sauce)}
+.err{color:var(--sauce);font-size:14px;margin-top:10px;display:none}
+.done{display:none;text-align:center;padding:20px 4px}
+.done .tick{width:70px;height:70px;border-radius:50%;background:var(--basil);color:#fff;display:grid;place-items:center;font-size:36px;margin:0 auto 16px}
+.ticket{text-align:left;background:#fff;border:2px dashed #b9a98b;border-radius:12px;padding:14px 16px;margin:18px 0}
+.ticket div{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dotted #d8c8aa}
+.ticket div:last-child{border-bottom:0}
+
+@media (max-width:960px){
+  .bigslice .grid,.story .grid,.catering .grid,.visit .grid{grid-template-columns:1fr}
+  .menu-layout{grid-template-columns:1fr}
+  .tabs{flex-direction:row;flex-wrap:wrap;position:static}
+  .mgrid{grid-template-columns:1fr}
+  .badge.l{left:-6px}.badge.r{right:-6px}
+  .order .grid{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:var(--dough);border-bottom:4px solid var(--sauce);flex-direction:column;padding:14px 4%;gap:14px;align-items:flex-start}
+  nav.main.open{display:flex}
+  .menu-toggle{display:inline-block}
+  header.site .wrap{position:relative}
+  .arch img{height:320px;border-radius:200px 200px 14px 14px}
+  .badge{width:104px;height:104px;font-size:13px}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats div:nth-child(2){border-right:0}
+  .stats div{border-bottom:1px solid rgba(255,255,255,.25)}
+  section{padding:56px 0}
+  .panel{padding:20px 16px}
+  .row2{grid-template-columns:1fr}
+  .story img{height:340px}
+}
+</style>
+</head>
+<body>
+<div class="late"><div class="wrap"><span>Open 7 days, 11 AM to 3 AM</span><span>44 N. Main Street, Downtown Pleasantville, NJ &nbsp; <a href="tel:6093836969">609.383.6969</a></span></div></div>
+<header class="site"><div class="wrap">
+  <a class="logo" href="#top"><b>Johnny D's</b><span>Pizzeria &amp; Restaurant</span></a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="main" id="nav" aria-label="Main">
+    <a href="#bigslice">Big Slice</a><a href="#story">Our Story</a><a href="#menu">Menu</a><a href="#catering">Catering</a><a href="#visit">Find Us</a>
+    <button class="btn" data-open="order">Start an order</button>
+  </nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <span class="tag">Downtown Pleasantville, NJ</span>
+    <h1>Home of the <span>largest pizza slice</span> in South Jersey</h1>
+    <p>Italian American pizzeria and restaurant with the same location since 1996. Eat in, take out or fast delivery, open daily until 3 AM.</p>
+    <div class="cta"><a class="btn" href="#menu">Browse the menu</a><button class="btn light" data-open="catering">Catering inquiry</button></div>
+    <div class="arch">
+      <img src="../assets/johnny-ds-pizzeria-restaurant/owner-pizzas.jpg" alt="Johnny D's pizzas held up in front of the restaurant">
+      <div class="badge l">18"<br>Big Slice</div>
+      <div class="badge r">36"<br>Big Johnny</div>
+    </div>
+  </div>
+</section>
+<div class="stats">
+  <div><b>1996</b><span>Same location since</span></div>
+  <div><b>100 yrs</b><span>Family history as restaurateurs</span></div>
+  <div><b>3 AM</b><span>Open late, 7 days</span></div>
+  <div><b>18+</b><span>Extra value meals</span></div>
+</div>
+
+<section class="bigslice" id="bigslice"><div class="wrap grid">
+  <div>
+    <span class="eyebrow">The Big Slice</span>
+    <h2>Craving something bigger?</h2>
+    <p>Johnny D's Pizza offers the Big Slice, the largest slice in South Jersey! This massive 18" slice is perfect for those who want more. Add your favorite toppings like pepperoni, sausage, or extra cheese and experience pizza like never before.</p>
+    <div class="pricetiles">
+      <div class="pt"><b>Big Slice, 18"</b><small>Largest slice in South Jersey</small><span>Dining menu 6.75</span></div>
+      <div class="pt"><b>The Big Johnny, 36"</b><small>Largest pizza in South Jersey. Cut in 8, 16 or 24 slices.</small><span>Dining menu 41.25</span></div>
+    </div>
+    <p><b>Big Slice Hall of Fame:</b> Get your big slice photo featured! Tag #johnnydsbigslice on Instagram.</p>
+  </div>
+  <div class="pic"><img src="../assets/johnny-ds-pizzeria-restaurant/pizza.jpg" alt="Fresh pizza with toppings on a wooden board" loading="lazy"></div>
+</div></section>
+
+<section class="story" id="story"><div class="wrap grid">
+  <img src="../assets/johnny-ds-pizzeria-restaurant/dining-room.jpg" alt="Casual restaurant dining room" loading="lazy">
+  <div>
+    <span class="eyebrow">Our story</span>
+    <h2 style="font-size:clamp(28px,4.2vw,46px)">No cutting corners, just delicious quality food</h2>
+    <p>Come visit my Italian American Restaurant and Pizzeria with the same location since 1996. Our food is made to order for that fresh robust taste of Italy. With a 100 year family history as restaurateurs, our recipes are proven and authentic!</p>
+    <p>Freshly made pastas, soups, salads and pizza and desserts with the consistency you'd expect from a restaurateur that has 100 years of family experience.</p>
+    <blockquote>Johnny D's knows that it's a privilege to receive your business no matter what you order.</blockquote>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="sec-head">
+    <span class="eyebrow">Dining menu</span>
+    <h2>Pizza, subs, pasta and more</h2>
+    <p>Choose a category. Prices are from the dining menu on johnnydspizza.com.</p>
+  </div>
+  <div class="menu-layout">
+    <div class="tabs" role="tablist" aria-label="Menu categories">
+      <button class="tab" role="tab" aria-selected="true" data-tab="pizza">Pizza</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="gourmet">Gourmet Pizzas</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="subs">Specialty Subs</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="grill">From the Grill and Hot Subs</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="pasta">Pasta Dinners</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="salads">Salads and Sides</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="turnovers">Turnovers and Platters</button>
+    </div>
+    <div>
+      <div class="panel active" id="p-pizza" role="tabpanel">
+        <h3>Pizza</h3>
+        <p class="note">Toppings: extra cheese, pepperoni, meatball, ham, beef sausage, salami, green peppers, olives, spinach, broccoli, sweet peppers, anchovies, mushrooms, tomatoes, onions, eggplant, pineapple, banana hot peppers, jalapeno peppers, steak, chicken, bacon.</p>
+        <div class="sizes" role="group" aria-label="Pizza size"><button aria-pressed="true" data-size="s">Small</button><button aria-pressed="false" data-size="m">Medium</button><button aria-pressed="false" data-size="l">Large</button></div>
+        <div class="mgrid">
+          <div class="item"><div><b>Plain Pizza</b></div><span class="pr" data-s="14.85" data-m="16.50" data-l="17.99">14.85</span></div>
+          <div class="item"><div><b>Big Slice</b><small>Largest in South Jersey, 18"</small></div><span class="pr">6.75</span></div>
+          <div class="item"><div><b>The Big Johnny</b><small>Largest pizza in South Jersey, 36". Cut in 8, 16 or 24 slices.</small></div><span class="pr">41.25</span></div>
+        </div>
+      </div>
+      <div class="panel" id="p-gourmet" role="tabpanel">
+        <h3>Gourmet pizzas</h3>
+        <p class="note">Johnny D's famous gourmet pizza selection.</p>
+        <div class="sizes" role="group" aria-label="Gourmet pizza size"><button aria-pressed="true" data-size="s">Small</button><button aria-pressed="false" data-size="m">Medium</button><button aria-pressed="false" data-size="l">Large</button></div>
+        <div class="mgrid">
+          <div class="item"><div><b>Chicken Caesar</b><small>Crispy Chicken, Romaine Lettuce, Mozzarella, Caesar Dressing, Parmigiana</small></div><span class="pr" data-s="19.25" data-m="21.75" data-l="24.25">19.25</span></div>
+          <div class="item"><div><b>Hawaiian</b><small>Ham, Pineapple, Mozzarella, Sauce</small></div><span class="pr" data-s="17.50" data-m="20.50" data-l="23.50">17.50</span></div>
+          <div class="item"><div><b>Florentinian</b><small>Eggplant, Spinach, Tomato, Ricotta, Garlic, Sauce, Mozzarella</small></div><span class="pr" data-s="17.50" data-m="20.50" data-l="23.50">17.50</span></div>
+          <div class="item"><div><b>Buffalo</b><small>Fresh Grilled Chicken, Buffalo Sauce, Mozzarella, Tomato Sauce</small></div><span class="pr" data-s="18.25" data-m="20.75" data-l="24.25">18.25</span></div>
+          <div class="item"><div><b>Mexican</b><small>Monterey Jack Cheese, Mozzarella, Ground Beef, Onions, Jalapeño Peppers, Lettuce, Tomatoes</small></div><span class="pr" data-s="18.25" data-m="20.75" data-l="24.25">18.25</span></div>
+          <div class="item"><div><b>Pittsburgh Pizza</b><small>Steak, French Fries, Ranch Dressing, Mozzarella</small></div><span class="pr" data-s="19.25" data-m="22.25" data-l="24.75">19.25</span></div>
+          <div class="item"><div><b>Sicilian 16"x16" Deep Dish</b></div><span class="pr">22.50</span></div>
+          <div class="item"><div><b>White Plain</b><small>Garlic, Oil, Mozzarella</small></div><span class="pr" data-s="15.25" data-m="17.50" data-l="19.50">15.25</span></div>
+          <div class="item"><div><b>Johnny D White Pie</b><small>Mozzarella, Ricotta, Tomatoes, Garlic &amp; Oil</small></div><span class="pr" data-s="18.75" data-m="21.75" data-l="24.25">18.75</span></div>
+          <div class="item"><div><b>Buffalo Bacon Ranch</b><small>Buffalo Chicken, Mozzarella, Bacon, Ranch Dressing (Mild, not Spicy)</small></div><span class="pr" data-s="20.00" data-m="22.85" data-l="26.00">20.00</span></div>
+        </div>
+      </div>
+      <div class="panel" id="p-subs" role="tabpanel">
+        <h3>Johnny D's Specialty Subs &amp; Sandwiches</h3>
+        <p class="note">Only the best at Johnny D's!</p>
+        <div class="mgrid">
+          <div class="item"><div><b>Tommy Gun</b><small>Sausage, American Cheese, Mayo, Peppers, Onions</small></div><span class="pr">11.00</span></div>
+          <div class="item"><div><b>Tony</b><small>Chicken Cutlet, Broccoli Rabe, Provolone, Garlic Mayo, on 1/2 Sub Roll</small></div><span class="pr">11.00</span></div>
+          <div class="item"><div><b>Capone</b><small>Grilled Chicken, Spinach, Roasted Peppers, Mozzarella on a Fresh Bun w/Chips &amp; Pickle</small></div><span class="pr">10.25</span></div>
+          <div class="item"><div><b>Hitman Sub</b><small>Grilled Chicken, Buffalo Sauce, Blue Cheese, on 1/2 Sub Roll</small></div><span class="pr">10.50</span></div>
+          <div class="item"><div><b>Bomb</b><small>Chicken Fingers, Mozzarella Sticks, French Fries, Hot Sauce, Blue Cheese &amp; Provolone on Fresh Baked Italian Bread</small></div><span class="pr">12.25</span></div>
+          <div class="item"><div><b>Fat Darell</b><small>Chicken Fingers, Mozzarella Sticks, French Fries, Marinara Sauce, Lettuce, Tomato, Onion on Fresh Baked Italian Bread</small></div><span class="pr">12.25</span></div>
+          <div class="item"><div><b>Soprano</b><small>Ham, Turkey Breast, Bacon, Lettuce, Tomato, Brown Mustard on 1/2 Sub Roll</small></div><span class="pr">10.25</span></div>
+          <div class="item"><div><b>Johnny Dog</b><small>Oversized Hot Dog Stuffed w/Monterey Jack Cheese &amp; Jalapeño Peppers</small></div><span class="pr">6.75</span></div>
+          <div class="item"><div><b>Dirty Dog</b><small>Johnny Dog Smothered in Peppers &amp; Onions</small></div><span class="pr">7.50</span></div>
+          <div class="item"><div><b>Sonoma Dog</b><small>Beef Hot Dog, Bacon, Jalapeños, Onions, Tomatoes, Mayo, Ketchup &amp; Mustard on a Roll</small></div><span class="pr">4.95</span></div>
+        </div>
+      </div>
+      <div class="panel" id="p-grill" role="tabpanel">
+        <h3>From the grill</h3>
+        <p class="note">7oz. Steaks, NOBODY DOES IT BETTER!! Served with Chips.</p>
+        <div class="mgrid">
+          <div class="item"><div><b>Cheese Steak</b></div><span class="pr">10.75</span></div>
+          <div class="item"><div><b>Chicken Cheese Steak</b></div><span class="pr">10.75</span></div>
+          <div class="item"><div><b>Mushroom Cheese Steak</b></div><span class="pr">11.25</span></div>
+          <div class="item"><div><b>Pizza Steak</b></div><span class="pr">10.75</span></div>
+          <div class="item"><div><b>Bacon Cheese Steak</b></div><span class="pr">11.75</span></div>
+          <div class="item"><div><b>Grilled Chicken Deluxe</b><small>Served on a bun</small></div><span class="pr">11.50</span></div>
+        </div>
+        <h3 style="margin-top:24px;font-size:22px">Hot subs</h3>
+        <p class="note">Bigger Than You're Used To!! Served With Chips.</p>
+        <div class="mgrid">
+          <div class="item"><div><b>Gyro Sub</b></div><span class="pr">12.75</span></div>
+          <div class="item"><div><b>Chicken Caesar Sub</b></div><span class="pr">13.50</span></div>
+          <div class="item"><div><b>Meatball Parmigiana</b></div><span class="pr">11.50</span></div>
+          <div class="item"><div><b>Chicken Parmigiana</b></div><span class="pr">11.00</span></div>
+          <div class="item"><div><b>Eggplant Parmigiana</b></div><span class="pr">10.75</span></div>
+          <div class="item"><div><b>Veal Parmigiana</b></div><span class="pr">13.25</span></div>
+        </div>
+      </div>
+      <div class="panel" id="p-pasta" role="tabpanel">
+        <h3>Pasta dinners</h3>
+        <p class="note">Served with bread, butter &amp; salad.</p>
+        <div class="mgrid">
+          <div class="item"><div><b>Chicken Parmigiana</b><small>Parmigiana dinners served over spaghetti, linguine, or ziti</small></div><span class="pr">17.25</span></div>
+          <div class="item"><div><b>Veal Parmigiana</b></div><span class="pr">19.75</span></div>
+          <div class="item"><div><b>Eggplant Parmigiana</b></div><span class="pr">17.00</span></div>
+          <div class="item"><div><b>Shrimp Parmigiana</b></div><span class="pr">19.25</span></div>
+          <div class="item"><div><b>Chicken Cacciatore</b></div><span class="pr">17.50</span></div>
+          <div class="item"><div><b>Baked Ziti</b></div><span class="pr">15.65</span></div>
+          <div class="item"><div><b>Lasagna</b></div><span class="pr">14.25</span></div>
+          <div class="item"><div><b>Stuffed Shells</b></div><span class="pr">13.50</span></div>
+          <div class="item"><div><b>Fettuccini Alfredo</b></div><span class="pr">18.75</span></div>
+          <div class="item"><div><b>Chicken Alfredo</b></div><span class="pr">21.25</span></div>
+        </div>
+      </div>
+      <div class="panel" id="p-salads" role="tabpanel">
+        <h3>Salads</h3>
+        <p class="note">Salads come with one dressing packet and bread &amp; butter.</p>
+        <div class="mgrid">
+          <div class="item"><div><b>Garden Salad</b><small>Lettuce, Tomatoes, Green Peppers, Onions &amp; Cucumbers</small></div><span class="pr">9.65</span></div>
+          <div class="item"><div><b>Antipasto</b><small>Garden Salad w/Ham, Capicola, Salami, Provolone &amp; Hard Boiled Egg</small></div><span class="pr">12.65</span></div>
+          <div class="item"><div><b>Chef Salad</b><small>Garden Salad w/Ham, Turkey, Provolone &amp; Hard Boiled Egg</small></div><span class="pr">12.65</span></div>
+          <div class="item"><div><b>Caesar Salad</b><small>Romaine Lettuce, Onions, Tomatoes, Grated Cheese &amp; Croutons</small></div><span class="pr">12.65</span></div>
+          <div class="item"><div><b>Grilled Chicken Caesar Salad</b></div><span class="pr">14.25</span></div>
+          <div class="item"><div><b>Greek Salad</b><small>Romaine Lettuce, Onions, Tomatoes, Green Peppers, Hard Boiled Egg, Olives &amp; Feta Cheese</small></div><span class="pr">13.75</span></div>
+        </div>
+        <h3 style="margin-top:24px;font-size:22px">Side orders &amp; soups</h3>
+        <div class="mgrid">
+          <div class="item"><div><b>Garlic Knots (3pc)</b></div><span class="pr">3.00</span></div>
+          <div class="item"><div><b>Mozzarella Sticks</b></div><span class="pr">7.25</span></div>
+          <div class="item"><div><b>Jalapeño Poppers</b></div><span class="pr">7.75</span></div>
+          <div class="item"><div><b>New England Clam Chowder</b></div><span class="pr">6.75</span></div>
+          <div class="item"><div><b>Johnny's Famous Chili</b><small>Served w/Roll or Crackers</small></div><span class="pr">7.75</span></div>
+          <div class="item"><div><b>Pasta Fagioli</b></div><span class="pr">7.15</span></div>
+        </div>
+      </div>
+      <div class="panel" id="p-turnovers" role="tabpanel">
+        <h3>Pizza turnovers</h3>
+        <p class="note">Offered in Medium and Large sizes.</p>
+        <div class="mgrid">
+          <div class="item"><div><b>Calzone</b><small>Ham, Ricotta, Mozzarella</small></div><span class="pr">13.50 med / 20.50 lg</span></div>
+          <div class="item"><div><b>Panzarotti</b><small>Mozzarella &amp; Sauce</small></div><span class="pr">12.99 med / 20.00 lg</span></div>
+          <div class="item"><div><b>Vegetarian Calzone</b><small>Spinach, Broccoli, Mushrooms, Ricotta, Mozzarella</small></div><span class="pr">12.25 med / 21.50 lg</span></div>
+          <div class="item"><div><b>Stromboli</b><small>Pepperoni, Sausage, Mozzarella, Sauce</small></div><span class="pr">15.00 med / 23.99 lg</span></div>
+          <div class="item"><div><b>Steak Stromboli</b><small>Steak, Mozzarella, Sauce</small></div><span class="pr">15.25 med / 25.25 lg</span></div>
+          <div class="item"><div><b>Italian Stromboli</b><small>Salami, Capicola, Ham, Provolone, Mozzarella</small></div><span class="pr">14.50 med / 23.00 lg</span></div>
+        </div>
+        <h3 style="margin-top:24px;font-size:22px">Platters and BBQ</h3>
+        <p class="note">Served with french fries, cole slaw, bread &amp; butter.</p>
+        <div class="mgrid">
+          <div class="item"><div><b>Fried Shrimp (6 Lg.)</b></div><span class="pr">18.00</span></div>
+          <div class="item"><div><b>Wings (10 pcs.)</b></div><span class="pr">18.00</span></div>
+          <div class="item"><div><b>Chicken Tenders (5 pcs.)</b></div><span class="pr">18.00</span></div>
+          <div class="item"><div><b>Whole BBQ Chicken</b></div><span class="pr">19.25</span></div>
+          <div class="item"><div><b>Half BBQ Chicken</b></div><span class="pr">12.95</span></div>
+          <div class="item"><div><b>Pork Ribs</b></div><span class="pr">17.85</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="catering" id="catering"><div class="wrap grid">
+  <div>
+    <span class="eyebrow">Catering</span>
+    <h2 style="font-size:clamp(28px,4.2vw,46px)">Catering for all occasions</h2>
+    <p>From baked ziti and chicken parmigiana to subs, wraps, and famous cakes, we have the perfect menu for your gathering. Full and half pans available. Call today to cater your next occasion!</p>
+    <img src="../assets/johnny-ds-pizzeria-restaurant/catering.jpg" alt="Catering buffet with trays of food" loading="lazy">
+    <div class="chips"><span>Entrees, full and half pans</span><span>Sub, wrap and sandwich trays</span><span>Salads</span><span>Famous cakes</span></div>
+  </div>
+  <div>
+    <table class="ctable">
+      <thead><tr><th>Entree</th><th>1/2 pan</th><th>Full pan</th></tr></thead>
+      <tbody>
+        <tr><td>Baked Ziti</td><td>$42.50</td><td>$76.99</td></tr>
+        <tr><td>Cheese Lasagna</td><td>$48.50</td><td>$83.50</td></tr>
+        <tr><td>Lasagna w/Ground Beef</td><td>$52.99</td><td>$98.99</td></tr>
+        <tr><td>Stuffed Shells</td><td>$60.99</td><td>$110.00</td></tr>
+        <tr><td>Chicken Parmesan</td><td>$60.50</td><td>$115.00</td></tr>
+        <tr><td>Eggplant Parmesan</td><td>$60.50</td><td>$110.00</td></tr>
+        <tr><td>Chicken Marsala</td><td>$49.99</td><td>$95.00</td></tr>
+        <tr><td>Wings (Hot or BBQ)</td><td>$60.50</td><td>$115.00</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:14px;color:#5e514a">Prices are subject to change without notice. Please ask for current prices before ordering.</p>
+    <p><b>Famous cakes and desserts:</b> Cheesecake, Oreo Cookie Cheesecake, Chocolate Reese's Torte, Carrot Cake, Triple Chocolate, Flan.</p>
+    <button class="btn alt" data-open="catering">Plan catering</button>
+  </div>
+</div></section>
+
+<section class="order" id="order"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Eat in, take out or fast delivery</span><h2>Getting your order is easy</h2></div>
+  <div class="grid">
+    <div class="ocard"><b>Dine in</b>Come visit us at 44 N Main St in Downtown Pleasantville. Open daily 11 AM to 3 AM.</div>
+    <div class="ocard"><b>Delivery</b>Delivering to Pleasantville, West Atlantic City and parts of Northfield, Absecon &amp; Egg Harbor Township. $10 minimum, $2 deliveries.</div>
+    <div class="ocard"><b>Order online</b>Order ahead for pickup or delivery.<br><a class="btn light" style="margin-top:12px" href="https://webordering.rmwservices.com/v19.0.WebUI/restaurants.aspx?wci=johnnyd" target="_blank" rel="noopener">Order now</a></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap grid">
+  <img src="../assets/johnny-ds-pizzeria-restaurant/pasta-plate.jpg" alt="Plated pasta dish with garnish" loading="lazy">
+  <div class="vcard">
+    <span class="eyebrow">Find us</span>
+    <h3>Johnny D's Pizzeria &amp; Restaurant</h3>
+    <p>44 N Main St<br>Pleasantville, NJ 08232</p>
+    <div class="big-hours">Open Daily<br>11 AM to 3 AM</div>
+    <p>Monday to Sunday</p>
+    <p>Phone: <a href="tel:6093836969">(609) 383-6969</a></p>
+    <p>Email: <a href="mailto:info@johnnydspizza.com">info@johnnydspizza.com</a></p>
+    <p><a href="https://maps.app.goo.gl/ptg17zZnWTV9Cv947" target="_blank" rel="noopener"><b>Get directions</b></a></p>
+    <button class="btn" data-open="order" style="margin-top:12px">Start an order</button>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span><b style="font-family:'Bevan',serif">Johnny D's</b><br>Pizzeria &amp; Restaurant, Pleasantville, NJ</span>
+  <span><a href="https://www.facebook.com/JohnnyDsNJ/" target="_blank" rel="noopener">Facebook</a> &nbsp; <a href="tel:6093836969">(609) 383-6969</a></span>
+  <div class="concept">Unofficial homepage concept designed by Jed (Jedidiah Kudaisi). Not the live website of Johnny D's Pizzeria &amp; Restaurant. Menu details come from their public site. Some photos are illustrative placeholders. <a href="https://jkudaisi.github.io/jedidiah-kudaisi/">About Jed</a></div>
+</div></footer>
+
+<div class="overlay" id="overlay"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" aria-hidden="true">
+  <button class="x" id="closeModal" aria-label="Close">&times;</button>
+  <form id="oForm" novalidate>
+    <span class="eyebrow" id="mKicker">Order</span>
+    <h2 id="mTitle">Start an order</h2>
+    <p style="margin:6px 0 0;color:#5e514a">Build a quick order request to see how it could work on the new site.</p>
+    <label>How would you like it?</label>
+    <div class="seg" id="seg"><button type="button" aria-pressed="true">Pickup</button><button type="button" aria-pressed="false">Delivery</button><button type="button" aria-pressed="false">Dine in</button><button type="button" aria-pressed="false">Catering</button></div>
+    <label for="oItem">What are you craving?</label>
+    <select id="oItem"><option>Big Slice, 18"</option><option>The Big Johnny, 36"</option><option>Gourmet pizza</option><option>Specialty sub</option><option>Pasta dinner</option><option>Catering trays</option></select>
+    <div class="row2"><div><label for="oName">Your name</label><input id="oName" autocomplete="name"></div><div><label for="oPhone">Phone</label><input id="oPhone" type="tel" autocomplete="tel"></div></div>
+    <label for="oTime">Preferred time</label><input id="oTime" type="time">
+    <label for="oNotes">Notes</label><textarea id="oNotes" placeholder="Toppings, size, headcount for catering"></textarea>
+    <p class="err" id="oErr">Please add your name and phone number.</p>
+    <button class="btn" type="submit" style="margin-top:18px;width:100%">Preview my request</button>
+    <p style="font-size:12px;color:#5e514a">Note: this is an interactive homepage concept by Jed and does not place a live order. To order from Johnny D's, call (609) 383-6969 or use their online ordering.</p>
+  </form>
+  <div class="done" id="oDone" role="status">
+    <div class="tick">&#10003;</div>
+    <h2>Got it, <span id="dName"></span>!</h2>
+    <p>Your concept request has been previewed.</p>
+    <div class="ticket"><div><span>Type</span><b id="dType"></b></div><div><span>Item</span><b id="dItem"></b></div><div><span>Time</span><b id="dTime"></b></div></div>
+    <button class="btn alt" id="doneClose">Close</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.setAttribute('aria-selected','false')});
+    t.setAttribute('aria-selected','true');
+    document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('active')});
+    document.getElementById('p-'+t.dataset.tab).classList.add('active');
+  })});
+  document.querySelectorAll('.sizes').forEach(function(g){
+    var bs=[].slice.call(g.querySelectorAll('button'));
+    bs.forEach(function(b){b.addEventListener('click',function(){
+      bs.forEach(function(x){x.setAttribute('aria-pressed','false')});
+      b.setAttribute('aria-pressed','true');
+      g.parentNode.querySelectorAll('.pr[data-s]').forEach(function(p){p.textContent=p.dataset[b.dataset.size]});
+    })});
+  });
+  var mt=document.querySelector('.menu-toggle'),nav=document.getElementById('nav');
+  mt.addEventListener('click',function(){var o=nav.classList.toggle('open');mt.setAttribute('aria-expanded',o?'true':'false')});
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open')})});
+  var modal=document.getElementById('modal'),overlay=document.getElementById('overlay'),form=document.getElementById('oForm'),done=document.getElementById('oDone'),last=null;
+  var segs=[].slice.call(document.querySelectorAll('#seg button'));
+  segs.forEach(function(b){b.addEventListener('click',function(){segs.forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true')})});
+  function open(kind){
+    last=document.activeElement;
+    var cat=kind==='catering';
+    document.getElementById('mTitle').textContent=cat?'Plan catering':'Start an order';
+    document.getElementById('mKicker').textContent=cat?'Catering':'Order';
+    segs.forEach(function(x){x.setAttribute('aria-pressed','false')});
+    segs[cat?3:0].setAttribute('aria-pressed','true');
+    if(cat)document.getElementById('oItem').value='Catering trays';
+    form.style.display='block';done.style.display='none';
+    modal.classList.add('open');overlay.classList.add('open');modal.setAttribute('aria-hidden','false');
+    nav.classList.remove('open');
+    setTimeout(function(){document.getElementById('oName').focus()},280);
+  }
+  function close(){modal.classList.remove('open');overlay.classList.remove('open');modal.setAttribute('aria-hidden','true');if(last)last.focus()}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){open(b.dataset.open)})});
+  document.getElementById('closeModal').addEventListener('click',close);
+  document.getElementById('doneClose').addEventListener('click',close);
+  overlay.addEventListener('click',close);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=document.getElementById('oName').value.trim(),p=document.getElementById('oPhone').value.trim();
+    if(!n||!p){document.getElementById('oErr').style.display='block';return}
+    document.getElementById('oErr').style.display='none';
+    var t=segs.filter(function(x){return x.getAttribute('aria-pressed')==='true'})[0];
+    document.getElementById('dName').textContent=n.split(' ')[0];
+    document.getElementById('dType').textContent=t?t.textContent:'Pickup';
+    document.getElementById('dItem').textContent=document.getElementById('oItem').value;
+    document.getElementById('dTime').textContent=document.getElementById('oTime').value||'ASAP';
+    form.style.display='none';done.style.display='block';
+  });
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-johnny-ds-pizzeria-restaurant',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/johnny-ds-pizzeria-restaurant',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>
