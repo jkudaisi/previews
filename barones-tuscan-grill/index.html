@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Barone's Tuscan Grill | Authentic Italian Cuisine in Moorestown, NJ</title>
+<meta name="description" content="Unofficial homepage concept for Barone's Tuscan Grill, Moorestown NJ, designed by Jed (Jedidiah Kudaisi).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--wine:#5a1a24;--wine2:#3d1018;--gold:#c9a35b;--gold2:#e6cf9c;--ivory:#f8f3ea;--cream:#efe6d6;--ink:#261c1a;--olive:#5b6340;--muted:#6b5d55}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:'Karla',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{font-family:'Bodoni Moda',Georgia,serif;font-weight:500;margin:0;line-height:1.05}
+.wrap{width:min(1160px,90%);margin:0 auto}
+.eyebrow{font-size:13px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.rule{display:flex;align-items:center;gap:14px;justify-content:center;color:var(--gold)}
+.rule:before,.rule:after{content:"";height:1px;width:60px;background:currentColor}
+/* top utility + nav */
+.utility{background:var(--wine2);color:var(--gold2);font-size:14px;letter-spacing:.04em}
+.utility .wrap{display:flex;justify-content:space-between;gap:10px;padding:7px 0;flex-wrap:wrap}
+.utility a{text-decoration:none}
+nav.main{position:sticky;top:0;z-index:40;background:rgba(248,243,234,.97);border-bottom:1px solid var(--gold)}
+nav.main .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:12px 0}
+nav.main ul{list-style:none;margin:0;padding:0;display:flex;gap:24px;font-size:15px;letter-spacing:.12em;text-transform:uppercase}
+nav.main ul a{text-decoration:none}
+nav.main .left{justify-content:flex-start}
+nav.main .right{justify-content:flex-end;align-items:center}
+nav.main .logo img{height:58px;width:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--wine);background:var(--wine);color:var(--ivory);padding:13px 26px;letter-spacing:.14em;text-transform:uppercase;font-size:14px;font-weight:700;text-decoration:none;transition:background .2s}
+.btn:hover{background:var(--wine2)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--wine2)}
+.btn.line{background:transparent;color:var(--wine)}
+.btn.light{background:transparent;border-color:var(--gold2);color:var(--gold2)}
+.burger{display:none;background:none;border:1px solid var(--wine);padding:6px 10px;color:var(--wine)}
+/* hero: full-bleed photo with centered plaque */
+.hero{position:relative;min-height:640px;display:grid;place-items:center;background:var(--wine2) url('../assets/barones-tuscan-grill/dining-room-blue.jpg') center/cover no-repeat;padding:70px 16px}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(30,8,12,.35),rgba(30,8,12,.55))}
+.plaque{position:relative;background:rgba(248,243,234,.95);border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:6px;padding:46px 60px;text-align:center;max-width:720px}
+.plaque .eyebrow{color:var(--wine)}
+.plaque h1{font-size:clamp(42px,6vw,78px);margin:14px 0 10px;color:var(--wine2)}
+.plaque h1 i{font-weight:500}
+.plaque p{margin:0 auto 26px;max-width:520px;font-size:18px;color:#4a3b35}
+.plaque .actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+/* tradition */
+section{padding:90px 0}
+.tradition .cols{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:40px;align-items:center}
+.tradition img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.tradition .mid{text-align:center}
+.tradition h2{font-size:clamp(34px,4.4vw,56px);margin:12px 0 18px}
+.tradition .frame{border:1px solid var(--gold);padding:8px}
+.tradition .frame.low{margin-top:60px}
+/* menu: sticky index */
+.menu{background:var(--cream)}
+.menu .layout{display:grid;grid-template-columns:280px 1fr;gap:50px}
+.menu aside{position:sticky;top:110px;align-self:start}
+.menu aside h2{font-size:48px;margin:10px 0 22px}
+.tabs{display:flex;flex-direction:column;border-top:1px solid var(--gold)}
+.tab{background:none;border:0;border-bottom:1px solid var(--gold);text-align:left;padding:14px 6px;font-family:'Bodoni Moda',serif;font-size:24px;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+.tab[aria-selected=true]{color:var(--wine);padding-left:16px}
+.tab[aria-selected=true]:after{content:"";width:26px;height:1px;background:var(--wine)}
+.panel{display:none;background:var(--ivory);border:1px solid var(--gold);padding:40px 44px}
+.panel.active{display:block}
+.panel .ptitle{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:2px solid var(--wine);padding-bottom:12px;margin-bottom:22px;flex-wrap:wrap}
+.panel .ptitle h3{font-size:36px;color:var(--wine2)}
+.panel .ptitle span{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.group{margin-top:26px}
+.group h4{font-family:'Karla';margin:0 0 12px;letter-spacing:.22em;text-transform:uppercase;font-size:14px;color:var(--olive)}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:14px 40px}
+.item .row{display:flex;align-items:baseline;gap:8px}
+.item b{font-weight:700;letter-spacing:.04em;text-transform:uppercase;font-size:15px}
+.item .dots{flex:1;border-bottom:1px dotted #b3a48f;transform:translateY(-4px)}
+.item .pr{font-weight:700;color:var(--wine)}
+.item p{margin:2px 0 0;color:var(--muted);font-size:15px}
+/* rooms gallery */
+.rooms h2{font-size:clamp(34px,4.4vw,56px);text-align:center;margin:10px 0 8px}
+.rooms .sub{text-align:center;max-width:680px;margin:0 auto 36px;color:var(--muted)}
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:12px}
+.mosaic figure{margin:0;position:relative;overflow:hidden}
+.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.mosaic figure:hover img{transform:scale(1.04)}
+.mosaic .tall{grid-row:span 2}
+.mosaic .wide{grid-column:span 2}
+.mosaic figcaption{position:absolute;left:0;bottom:0;background:rgba(61,16,24,.85);color:var(--gold2);padding:6px 12px;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+/* events */
+.events{background:var(--wine);color:var(--ivory)}
+.events .cols{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.events h2{font-size:clamp(34px,4.4vw,56px);margin:10px 0 16px}
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.tier{border:1px solid var(--gold);padding:16px}
+.tier b{display:block;font-family:'Bodoni Moda',serif;font-size:24px;color:var(--gold2);font-weight:500}
+.tier p{margin:6px 0 0;font-size:15px}
+.events .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.events .pics img{width:100%;aspect-ratio:4/3;object-fit:cover;border:1px solid var(--gold)}
+.events .pics img:first-child{grid-column:span 2;aspect-ratio:16/7}
+/* words */
+.words{background:var(--ivory)}
+.words h2{text-align:center;font-size:clamp(32px,4vw,50px);margin:10px 0 34px}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.quote{border-top:3px solid var(--gold);background:#fff;padding:26px 24px;box-shadow:0 10px 30px rgba(60,30,20,.06)}
+.quote p{font-family:'Bodoni Moda',serif;font-style:italic;font-size:19px;line-height:1.45;margin:0 0 14px}
+.quote cite{font-style:normal;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px;color:var(--wine)}
+/* visit */
+.visit{padding:0;display:grid;grid-template-columns:1fr 1fr}
+.visit .photo{min-height:520px;background:url('../assets/barones-tuscan-grill/entrance.jpg') center/cover}
+.visit .info{background:var(--cream);padding:70px 7%;display:flex;flex-direction:column;justify-content:center}
+.visit h2{font-size:clamp(34px,4.4vw,54px);margin:10px 0 22px}
+.hours{width:100%;border-collapse:collapse;margin:8px 0 22px}
+.hours td{padding:9px 0;border-bottom:1px solid #d8c9ae}
+.hours td:last-child{text-align:right}
+.hours small{display:block;color:var(--muted)}
+footer{background:var(--wine2);color:#e9dcc6;padding:46px 0 26px;text-align:center}
+footer img{height:70px;margin:0 auto 14px;filter:invert(1) brightness(1.6)}
+footer .concept{border-top:1px solid #5a3038;margin-top:22px;padding-top:16px;font-size:14px;color:#c9b4a8}
+footer a{color:var(--gold2)}
+/* modal */
+.scrim{position:fixed;inset:0;background:rgba(30,8,12,.6);opacity:0;visibility:hidden;transition:.25s;z-index:60;display:grid;place-items:center;padding:16px}
+.scrim.open{opacity:1;visibility:visible}
+.modal{background:var(--ivory);border:1px solid var(--gold);outline:1px solid var(--gold);outline-offset:-8px;width:min(620px,100%);max-height:92vh;overflow:auto;padding:40px 40px 32px;position:relative;transform:translateY(14px);transition:.25s}
+.scrim.open .modal{transform:none}
+.modal h2{font-size:38px;color:var(--wine2);margin:6px 0}
+.modal .x{position:absolute;top:18px;right:20px;border:1px solid var(--wine);background:none;color:var(--wine);width:38px;height:38px;font-size:22px;line-height:1}
+.modal label{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin:14px 0 5px;color:var(--wine)}
+.modal input,.modal select,.modal textarea{width:100%;border:1px solid #bfae93;background:#fff;padding:11px 12px;font:inherit}
+.modal .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.modal .btn{margin-top:22px;width:100%}
+.modal .fine{font-size:12.5px;color:var(--muted)}
+.done{display:none;border:1px solid var(--gold);padding:18px;margin-top:16px;background:#fff}
+.done.show{display:block}
+@media (max-width:980px){
+ nav.main .wrap{grid-template-columns:auto 1fr auto}
+ nav.main ul{display:none}
+ nav.main .logo{justify-self:center}
+ nav.main .logo img{height:48px}
+ .burger{display:inline-block;justify-self:start}
+ nav.main.open ul.left{display:flex;position:absolute;left:0;right:0;top:100%;background:var(--ivory);flex-direction:column;padding:14px 5%;border-bottom:1px solid var(--gold);gap:12px}
+ .tradition .cols{grid-template-columns:1fr 1fr}
+ .tradition .mid{grid-column:span 2;order:-1}
+ .tradition .frame.low{margin-top:0}
+ .menu .layout{grid-template-columns:1fr;gap:22px}
+ .menu aside{position:static}
+ .tabs{flex-direction:row;flex-wrap:wrap;gap:8px;border:0}
+ .tab{border:1px solid var(--gold);padding:8px 14px;font-size:19px}
+ .tab[aria-selected=true]{background:var(--wine);color:var(--ivory);padding-left:14px}
+ .tab[aria-selected=true]:after{display:none}
+ .items{grid-template-columns:1fr}
+ .panel{padding:26px 20px}
+ .mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
+ .events .cols,.visit{grid-template-columns:1fr}
+ .quotes{grid-template-columns:1fr}
+ .visit .photo{min-height:320px}
+ section{padding:64px 0}
+}
+@media (max-width:560px){
+ .utility .wrap{justify-content:center;text-align:center}
+ .plaque{padding:34px 22px}
+ .tradition .cols{grid-template-columns:1fr}
+ .tradition .mid{grid-column:auto}
+ .tiers,.modal .two{grid-template-columns:1fr}
+ .modal{padding:34px 22px 26px}
+ nav.main .right .btn{display:none}
+}
+@media (max-width:980px){.mosaic figure{grid-column:span 2!important;grid-row:auto!important}}
+</style>
+</head>
+<body>
+<div class="utility"><div class="wrap"><span>Serving authentic Italian cuisine since 2003</span><span>B.Y.O.B. <a href="tel:8562347900">856.234.7900</a></span></div></div>
+<nav class="main" id="nav"><div class="wrap">
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="navleft">Menu</button>
+  <ul class="left" id="navleft"><li><a href="#tradition">Tradition</a></li><li><a href="#menu">Menus</a></li><li><a href="#rooms">Dining Rooms</a></li></ul>
+  <a class="logo" href="#top" aria-label="Barone's Tuscan Grill home"><img src="../assets/barones-tuscan-grill/logo.png" alt="Barone's Tuscan Grill logo" width="2169" height="796"></a>
+  <ul class="right"><li><a href="#events">Banquets</a></li><li><a href="#visit">Visit</a></li><li><button class="btn" data-open>Reserve or inquire</button></li></ul>
+</div></nav>
+
+<header class="hero" id="top">
+  <div class="plaque">
+    <div class="eyebrow">Moorestown, New Jersey</div>
+    <h1>First class recipes,<br><i>first class ingredients</i></h1>
+    <div class="rule" aria-hidden="true">&#10086;</div>
+    <p>Authentic Italian cuisine since 2003. Three inviting dining rooms, a seasonal patio, banquets and catering, and complimentary freshly baked bread made on premises.</p>
+    <div class="actions"><a class="btn" href="#menu">View the menus</a><button class="btn line" data-open>Plan an event</button></div>
+  </div>
+</header>
+
+<section class="tradition" id="tradition"><div class="wrap cols">
+  <div class="frame"><img src="../assets/barones-tuscan-grill/salmon.jpg" alt="Salmon with roasted vegetables" loading="lazy"></div>
+  <div class="mid">
+    <div class="eyebrow">Tradition and quality</div>
+    <h2>Comfort food, redefined.</h2>
+    <p>Some of our best memories are made during meals. From intimate dinners for two to large celebrations, nothing brings people together like great food and great company.</p>
+    <p>Rediscover the goodness of a freshly prepared meal made only with the finest ingredients. From the moment you arrive, prepare to be enveloped by the warmth of our attentive staff and the aromas of freshly baked bread.</p>
+    <p style="font-family:'Bodoni Moda',serif;font-style:italic;font-size:22px;color:var(--wine)">Bring your favorite wine and your appetite!</p>
+  </div>
+  <div class="frame low"><img src="../assets/barones-tuscan-grill/pasta.jpg" alt="Pasta dish" loading="lazy"></div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap layout">
+  <aside>
+    <div class="eyebrow">Menus</div>
+    <h2>At the table</h2>
+    <div class="tabs" role="tablist" aria-label="Menus">
+      <button class="tab" role="tab" aria-selected="true" data-tab="lunch">Lunch</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="dinner">Dinner</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="catering">Catering</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="kids">Kids</button>
+    </div>
+    <p style="font-size:15px;color:var(--muted)">Items and prices come from the menus published on the Barone's Tuscan Grill website.</p>
+  </aside>
+  <div>
+    <div class="panel active" id="p-lunch" role="tabpanel">
+      <div class="ptitle"><h3>Lunch</h3><span>Monday thru Saturday until 3 PM</span></div>
+      <div class="group"><h4>Entree salads</h4><div class="items">
+        <div class="item"><div class="row"><b>Mediterranean Salad</b><span class="dots"></span><span class="pr">27</span></div><p>Jumbo shrimp and crab with avocado and tomato in a white truffle balsamic vinaigrette over spring mix</p></div>
+        <div class="item"><div class="row"><b>Gorgonzola Salad</b><span class="dots"></span><span class="pr">18</span></div><p>Spring mix, poached pears, cranberries, walnuts and gorgonzola cheese in a raspberry vinaigrette</p></div>
+        <div class="item"><div class="row"><b>Bruschetta Salad</b><span class="dots"></span><span class="pr">18</span></div><p>Spring mix, grilled chicken, chilled rigatoni, mozzarella, sun-dried tomatoes and roasted peppers</p></div>
+        <div class="item"><div class="row"><b>Barone Salad</b><span class="dots"></span><span class="pr">16</span></div><p>Spring mix, tomatoes, lemon and extra virgin olive oil, served with shaved parmesan cheese</p></div>
+      </div></div>
+      <div class="group"><h4>Antipasti and flatbreads</h4><div class="items">
+        <div class="item"><div class="row"><b>Shrimp Pompeii</b><span class="dots"></span><span class="pr">16</span></div><p>Jumbo shrimp sauteed with cherry peppers, cherry tomatoes and garlic white wine</p></div>
+        <div class="item"><div class="row"><b>Pesto Arancini</b><span class="dots"></span><span class="pr">16</span></div><p>Fried risotto, pesto and fontina balls served over homemade tomato sauce</p></div>
+        <div class="item"><div class="row"><b>Stuffed Long Hots</b><span class="dots"></span><span class="pr">17</span></div><p>Hot peppers stuffed with prosciutto and provolone, oven roasted in olive oil</p></div>
+        <div class="item"><div class="row"><b>Prosciutto and Ricotta Flatbread</b><span class="dots"></span><span class="pr">18</span></div><p>Mozzarella and ricotta cheese, prosciutto, arugola and drizzled honey</p></div>
+      </div></div>
+      <div class="group"><h4>Panini, served with house salad</h4><div class="items">
+        <div class="item"><div class="row"><b>The Kobe Burger</b><span class="dots"></span><span class="pr">18</span></div><p>Cooper sharp, crisp bacon, special sauce, lettuce, tomato on brioche bread</p></div>
+        <div class="item"><div class="row"><b>Short Rib Cheese Steak</b><span class="dots"></span><span class="pr">17</span></div><p>Slow braised short ribs, truffle aioli and fontina cheese on ciabatta</p></div>
+        <div class="item"><div class="row"><b>Grilled Chicken Pesto</b><span class="dots"></span><span class="pr">16</span></div><p>Pesto grilled chicken, tomatoes and melted fresh mozzarella on ciabatta</p></div>
+        <div class="item"><div class="row"><b>Chicken Caesar</b><span class="dots"></span><span class="pr">18</span></div><p>Chopped Caesar salad, breaded chicken and garlic buttered toasted ciabatta</p></div>
+      </div></div>
+      <div class="group"><h4>Specialita della casa</h4><div class="items">
+        <div class="item"><div class="row"><b>Gnocchi Tegamino</b><span class="dots"></span><span class="pr">22</span></div><p>Potato gnocchi, fresh mozzarella, homemade tomato sauce</p></div>
+        <div class="item"><div class="row"><b>Tagliatelle Pork Sugo</b><span class="dots"></span><span class="pr">20</span></div><p>Slow roasted pork ragu over homemade tagliatelle</p></div>
+        <div class="item"><div class="row"><b>Spinach Ravioli</b><span class="dots"></span><span class="pr">20</span></div><p>Spinach and ricotta filled ravioli in a parmesan cream sauce topped with a wild mushroom ragout</p></div>
+      </div></div>
+    </div>
+
+    <div class="panel" id="p-dinner" role="tabpanel">
+      <div class="ptitle"><h3>Dinner</h3><span>Monday thru Saturday from 3 PM, all day Sunday</span></div>
+      <div class="group"><h4>Specialita della casa</h4><div class="items">
+        <div class="item"><div class="row"><b>Crab Mac and Cheese</b><span class="dots"></span><span class="pr">35</span></div><p>Penne with jumbo crab in a creamy cheese and lobster sauce, topped with breadcrumbs</p></div>
+        <div class="item"><div class="row"><b>Ravioli Rosa</b><span class="dots"></span><span class="pr">32</span></div><p>Lobster filled ravioli in a blush cream sauce</p></div>
+        <div class="item"><div class="row"><b>Pappardelle and Burrata</b><span class="dots"></span><span class="pr">30</span></div><p>Pappardelle pasta in a spicy vodka sauce topped with burrata cheese</p></div>
+        <div class="item"><div class="row"><b>Pear Sacchetti</b><span class="dots"></span><span class="pr">26</span></div><p>Pear and grana cheese filled pouches in a goat cheese cream sauce</p></div>
+        <div class="item"><div class="row"><b>Gnocchi Tegamino</b><span class="dots"></span><span class="pr">26</span></div><p>Potato gnocchi topped with fresh mozzarella, homemade tomato sauce</p></div>
+        <div class="item"><div class="row"><b>Lasagna</b><span class="dots"></span><span class="pr">24</span></div><p>Bechamel and Bolognese sauce topped with mozzarella cheese</p></div>
+        <div class="item"><div class="row"><b>Eggplant Rollatini</b><span class="dots"></span><span class="pr">28</span></div><p>Thinly sliced and rolled with ricotta and mozzarella cheese</p></div>
+        <div class="item"><div class="row"><b>Eggplant Parmigiana</b><span class="dots"></span><span class="pr">26</span></div><p>Thinly sliced and layered with mozzarella cheese</p></div>
+      </div></div>
+      <div class="group"><h4>Pasta, served with house salad</h4><div class="items">
+        <div class="item"><div class="row"><b>Positano</b><span class="dots"></span><span class="pr">34</span></div><p>Shrimp, scallops and jumbo crab meat in our homemade marinara</p></div>
+        <div class="item"><div class="row"><b>Scampi</b><span class="dots"></span><span class="pr">30</span></div><p>Jumbo shrimp sauteed with garlic white wine</p></div>
+        <div class="item"><div class="row"><b>Mamma's Sunday Sauce</b><span class="dots"></span><span class="pr">26</span></div><p>Homemade sauce and meatballs</p></div>
+        <div class="item"><div class="row"><b>Vongole</b><span class="dots"></span><span class="pr">25</span></div><p>Little neck clams, garlic in a white wine or marinara sauce</p></div>
+        <div class="item"><div class="row"><b>Vodka</b><span class="dots"></span><span class="pr">23</span></div><p>Classic vodka cream sauce with prosciutto and a touch of basil</p></div>
+        <div class="item"><div class="row"><b>Bolognese</b><span class="dots"></span><span class="pr">23</span></div><p>Authentic meat sauce from Bologna</p></div>
+      </div></div>
+      <div class="group"><h4>Chicken and veal</h4><div class="items">
+        <div class="item"><div class="row"><b>Chicken Di Uccio</b><span class="dots"></span><span class="pr">35</span></div><p>Chicken breast sauteed with jumbo lump crab, roasted garlic, white wine and asparagus</p></div>
+        <div class="item"><div class="row"><b>Chicken Vesuvio</b><span class="dots"></span><span class="pr">32</span></div><p>Pan fried cutlets topped with mozzarella, spinach, tomato and tortellini in alfredo sauce</p></div>
+        <div class="item"><div class="row"><b>Chicken Classico</b><span class="dots"></span><span class="pr">27</span></div><p>Choice of Parmigiana, Francese, Marsala</p></div>
+        <div class="item"><div class="row"><b>Veal Saltimbocca</b><span class="dots"></span><span class="pr">34</span></div><p>Sauteed, prosciutto and fontina cheese in a sage butter demi-glaze over baby spinach</p></div>
+        <div class="item"><div class="row"><b>Veal Paesano</b><span class="dots"></span><span class="pr">34</span></div><p>Sauteed, roasted peppers, sausage and fontina cheese in a veal au jus</p></div>
+        <div class="item"><div class="row"><b>Veal Carciofi</b><span class="dots"></span><span class="pr">34</span></div><p>Breaded veal cutlets, topped with crispy artichokes, lemon white wine</p></div>
+      </div></div>
+      <div class="group"><h4>Desserts</h4><p style="margin:0;color:var(--muted)">Lemon Berry Mascarpone Cake, Creme Brulee Cake, Limoncello Mascarpone Cake, 5 Layer Chocolate Cake, Tiramisu, Cannoli, Reese's Peanut Butter Pie, NY Cheesecake, GF Red Velvet Cake, Vanilla Bean or Chocolate Gelato.</p></div>
+    </div>
+
+    <div class="panel" id="p-catering" role="tabpanel">
+      <div class="ptitle"><h3>Catering</h3><span>Half trays serve 8 to 10, full trays 18 to 20</span></div>
+      <div class="group"><h4>Party trays (half / full)</h4><div class="items">
+        <div class="item"><div class="row"><b>Assorted Panini, choose 4</b><span class="dots"></span><span class="pr">$75 / $150</span></div><p>Served on ciabatta, cut in half</p></div>
+        <div class="item"><div class="row"><b>Sliders</b><span class="dots"></span><span class="pr">$70 / $140</span></div><p>Meatball, short rib, or veggie sliders on mini brioche buns. 12 or 24 sliders</p></div>
+        <div class="item"><div class="row"><b>Caesar Salad</b><span class="dots"></span><span class="pr">$45 / $90</span></div><p>Classic caesar with parmesan cheese. With grilled chicken $60 / $120</p></div>
+        <div class="item"><div class="row"><b>Bruschetta Salad</b><span class="dots"></span><span class="pr">$60 / $120</span></div><p>Spring mix, chicken, mozzarella, sun-dried and cherry tomatoes, chilled rigatoni and roasted peppers</p></div>
+        <div class="item"><div class="row"><b>Antipasto</b><span class="dots"></span><span class="pr">$60 / $120</span></div><p>Grilled marinated zucchini, peppers, eggplant, mushrooms, artichokes and olives</p></div>
+        <div class="item"><div class="row"><b>Fried Calamari</b><span class="dots"></span><span class="pr">$45 / $90</span></div><p>With homemade sauce</p></div>
+      </div></div>
+      <p style="color:var(--muted)">Choose from panini, sliders, salads, appetizers, pasta, seafood, chicken and veal, and desserts. Food sensitivities and dietary restrictions can be accommodated.</p>
+      <button class="btn" data-open>Request catering</button>
+    </div>
+
+    <div class="panel" id="p-kids" role="tabpanel">
+      <div class="ptitle"><h3>Kids menu</h3><span>For 12 and under</span></div>
+      <div class="group"><div class="items">
+        <div class="item"><div class="row"><b>Chicken Fingers and French Fries</b><span class="dots"></span><span class="pr">$11.00</span></div></div>
+        <div class="item"><div class="row"><b>Pasta with Meatballs and Marinara</b><span class="dots"></span><span class="pr">$12.00</span></div></div>
+        <div class="item"><div class="row"><b>Pasta with Butter and Cheese</b><span class="dots"></span><span class="pr">$12.00</span></div></div>
+        <div class="item"><div class="row"><b>Chicken Parmigiana with Pasta</b><span class="dots"></span><span class="pr">$15.00</span></div></div>
+        <div class="item"><div class="row"><b>Cheese Ravioli</b><span class="dots"></span><span class="pr">$13.00</span></div></div>
+        <div class="item"><div class="row"><b>Kids Flatbread</b><span class="dots"></span><span class="pr">$12.00</span></div></div>
+        <div class="item"><div class="row"><b>Mac and Cheese</b><span class="dots"></span><span class="pr">$12.00</span></div></div>
+      </div></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="rooms" id="rooms"><div class="wrap">
+  <div class="rule eyebrow">Atmosphere</div>
+  <h2>Three dining rooms and a patio.</h2>
+  <p class="sub">Our 3 inviting dining rooms can accommodate parties up to 120 guests. During the warmer months, dine on our outdoor patio surrounded by blooming flowers, soothing sounds from our water fountain, and soft lighting. Reservations are recommended.</p>
+  <div class="mosaic">
+    <figure class="wide tall"><img src="../assets/barones-tuscan-grill/dining-room.jpg" alt="Dining room with set tables" loading="lazy"><figcaption>Dining room</figcaption></figure>
+    <figure class="wide"><img src="../assets/barones-tuscan-grill/bar-wide.jpg" alt="Bar and lounge area" loading="lazy"><figcaption>Bar</figcaption></figure>
+    <figure><img src="../assets/barones-tuscan-grill/fireplace-room.jpg" alt="Dining room with fireplace" loading="lazy"></figure>
+    <figure><img src="../assets/barones-tuscan-grill/wine-wall-room.jpg" alt="Dining room with wine wall" loading="lazy"></figure>
+    <figure><img src="../assets/barones-tuscan-grill/patio.jpg" alt="Outdoor patio" loading="lazy"><figcaption>Patio</figcaption></figure>
+    <figure class="wide"><img src="../assets/barones-tuscan-grill/dining-wide-2.jpg" alt="Dining room panorama" loading="lazy"></figure>
+    <figure><img src="../assets/barones-tuscan-grill/dining-room-2.jpg" alt="Dining room tables" loading="lazy"></figure>
+  </div>
+</div></section>
+
+<section class="events" id="events"><div class="wrap cols">
+  <div>
+    <div class="eyebrow">Banquets and catering</div>
+    <h2>Be a guest at your own event.</h2>
+    <p>Because every occasion should be special. From a single candle on your loved one's dessert to a celebration with 100 friends, we assist in making every event a special one, in our home or in yours.</p>
+    <div class="tiers">
+      <div class="tier"><b>Premier</b><p>We will deliver your order, allowing you additional time to prepare for your guests.</p></div>
+      <div class="tier"><b>Preferred</b><p>We'll deliver your order and set it up for you.</p></div>
+      <div class="tier"><b>Platinum</b><p>We will deliver your order, set up, serve your guests and clean up.</p></div>
+    </div>
+    <p style="color:var(--gold2)">Birthdays, weddings, showers, retirements, anniversaries, graduations, corporate events, religious and life celebrations.</p>
+    <button class="btn gold" data-open>Inquire about an event</button>
+  </div>
+  <div class="pics">
+    <img src="../assets/barones-tuscan-grill/banquet-long-table.jpg" alt="Long banquet table set for an event" loading="lazy">
+    <img src="../assets/barones-tuscan-grill/banquet-room.jpg" alt="Banquet room set with white tablecloths" loading="lazy">
+    <img src="../assets/barones-tuscan-grill/party.jpg" alt="Guests celebrating at dinner" loading="lazy">
+  </div>
+</div></section>
+
+<section class="words" id="words"><div class="wrap">
+  <div class="rule eyebrow">Kind words</div>
+  <h2>From our customers</h2>
+  <div class="quotes">
+    <figure class="quote" style="margin:0"><p>"We had our daughter's Baptism here and the food and service were fantastic. The food is fresh and delicious. Authentic Italian food."</p><cite>Valerie Mojica</cite></figure>
+    <figure class="quote" style="margin:0"><p>"We held our son's wedding rehearsal dinner at Barone's in October. Food was very good, service was impeccable."</p><cite>Lori Nixon Muscato</cite></figure>
+    <figure class="quote" style="margin:0"><p>"We hosted a bridal shower on Sunday, March 29. From start to finish an excellent experience, wonderful food, exceptional service."</p><cite>Gail DeVecchis Wygant</cite></figure>
+  </div>
+</div></section>
+
+<section class="visit" id="visit">
+  <div class="photo" role="img" aria-label="Entrance to Barone's Tuscan Grill"></div>
+  <div class="info">
+    <div class="eyebrow">Visit us</div>
+    <h2>Reservations and events</h2>
+    <p style="margin-top:0">280 Young Ave, Moorestown, NJ 08057<br><a href="tel:8562347900">856.234.7900</a> &middot; <a href="mailto:baronestuscangrillinfo@gmail.com">Email Barone's</a></p>
+    <table class="hours">
+      <tr><td>Monday to Thursday</td><td>11am to 9:00pm<small>Last seating 7:30pm</small></td></tr>
+      <tr><td>Friday and Saturday</td><td>11am to 10:00pm<small>Last seating 8:00pm</small></td></tr>
+      <tr><td>Sunday</td><td>12pm to 9:00pm<small>Last seating 7:30pm</small></td></tr>
+    </table>
+    <p style="font-size:15px;color:var(--muted)">Holiday hours: closed Memorial Day, Independence Day, Labor Day, Thanksgiving Day and Christmas Day. Open Christmas Eve and New Year's Eve. New Year's Day 4pm to 9pm.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn" data-open>Reserve or inquire</button><a class="btn line" href="https://www.toasttab.com/barones-tuscan-grill/v3" target="_blank" rel="noopener">Order take out</a></div>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <img src="../assets/barones-tuscan-grill/logo.png" alt="Barone's Tuscan Grill">
+  <div>280 Young Ave, Moorestown, NJ 08057 &middot; 856.234.7900</div>
+  <div style="font-family:'Bodoni Moda',serif;font-style:italic;font-size:22px;color:var(--gold2);margin-top:8px">Buon appetito!</div>
+  <div class="concept">Unofficial homepage concept designed by Jed (Jedidiah Kudaisi). Not the live website of Barone's Tuscan Grill. Menu details and guest comments come from their public website. <a href="https://jkudaisi.github.io/jedidiah-kudaisi/">About Jed</a></div>
+</div></footer>
+
+<div class="scrim" id="scrim">
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+    <button class="x" id="mclose" aria-label="Close form">&times;</button>
+    <div class="eyebrow">Reservations and events</div>
+    <h2 id="mtitle">Plan your visit</h2>
+    <p style="margin:0">Please call us to verify your message was received.</p>
+    <form id="mform" novalidate>
+      <div class="two"><div><label for="m-name">Name</label><input id="m-name" required autocomplete="name"></div><div><label for="m-phone">Phone</label><input id="m-phone" type="tel"></div></div>
+      <label for="m-type">I'm interested in</label><select id="m-type"><option>Dinner reservation</option><option>Lunch reservation</option><option>Banquet or private party</option><option>Catering</option></select>
+      <div class="two"><div><label for="m-date">Date</label><input id="m-date" type="date"></div><div><label for="m-guests">Party size</label><input id="m-guests" type="number" min="1" placeholder="2"></div></div>
+      <label for="m-msg">Details</label><textarea id="m-msg" rows="3" placeholder="Occasion, timing, dietary needs"></textarea>
+      <button class="btn" type="submit">Preview my request</button>
+      <p class="fine">Note: this is an interactive homepage concept by Jed and does not send a live reservation. To reach Barone's Tuscan Grill directly, call 856.234.7900.</p>
+    </form>
+    <div class="done" id="done" role="status"><b>Thank you<span id="dname"></span>.</b><p style="margin:6px 0 0">Your concept request has been previewed. Nothing was sent.</p></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function sel(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');document.getElementById('p-'+x.dataset.tab).classList.toggle('active',on);});}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(t)});t.addEventListener('keydown',function(e){if(e.key==='ArrowDown'||e.key==='ArrowRight'||e.key==='ArrowUp'||e.key==='ArrowLeft'){e.preventDefault();var dir=(e.key==='ArrowDown'||e.key==='ArrowRight')?1:tabs.length-1;var n=tabs[(i+dir)%tabs.length];n.focus();sel(n);}});});
+  var sc=document.getElementById('scrim'),last=null;
+  function openModal(){last=document.activeElement;sc.classList.add('open');document.getElementById('modal').classList.add('open');document.body.style.overflow='hidden';setTimeout(function(){document.getElementById('m-name').focus()},260);}
+  function closeModal(){sc.classList.remove('open');document.getElementById('modal').classList.remove('open');document.body.style.overflow='';if(last)last.focus();}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',openModal)});
+  document.getElementById('mclose').addEventListener('click',closeModal);
+  sc.addEventListener('click',function(e){if(e.target===sc)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&sc.classList.contains('open'))closeModal();});
+  document.getElementById('mform').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('m-name');if(!n.value.trim()){n.focus();return;}document.getElementById('dname').textContent=', '+n.value.trim().split(' ')[0];document.getElementById('done').classList.add('show');this.style.display='none';});
+  var nav=document.getElementById('nav'),bg=document.getElementById('burger');
+  bg.addEventListener('click',function(){var o=nav.classList.toggle('open');bg.setAttribute('aria-expanded',o?'true':'false');});
+  document.querySelectorAll('#navleft a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open')})});
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-barones-tuscan-grill',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/barones-tuscan-grill',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>

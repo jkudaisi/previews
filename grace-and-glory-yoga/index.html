@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Grace and Glory Yoga | Yoga, Teacher Training and Community in Northfield, NJ</title>
+<meta name="description" content="Unofficial homepage concept for Grace and Glory Yoga, Northfield NJ, designed by Jed (Jedidiah Kudaisi).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--orange:#f26522;--orange2:#ff8a4c;--black:#111111;--ink:#1b1b1b;--sand:#f4eee6;--sand2:#e9dfd2;--white:#fff;--muted:#5d564e}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:'Manrope',system-ui,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{font-family:'Archivo Black',Impact,sans-serif;font-weight:400;margin:0;line-height:.98;letter-spacing:-.01em;text-transform:uppercase}
+.wrap{width:min(1200px,90%);margin:0 auto}
+.tag{display:inline-block;background:var(--black);color:#fff;font-weight:800;font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:6px 12px}
+.tag.o{background:var(--orange)}
+/* header */
+header.site{position:sticky;top:0;z-index:40;background:var(--black);color:#fff}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:46px;height:46px;border-radius:50%}
+.brand b{font-family:'Archivo Black';text-transform:uppercase;font-size:18px;line-height:1}
+.brand small{display:block;font-family:'Manrope';font-weight:700;font-size:11px;letter-spacing:.2em;color:var(--orange2)}
+header nav{display:flex;gap:22px;align-items:center;font-weight:700;font-size:15px}
+header nav a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--orange);color:#fff;border:2px solid var(--orange);padding:13px 24px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:14px;text-decoration:none;transition:.2s}
+.btn:hover{background:#d8541a;border-color:#d8541a}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.btn.dark{background:var(--black);border-color:var(--black);color:#fff}
+.burger{display:none;background:none;border:2px solid #fff;color:#fff;padding:6px 10px;font-weight:800}
+/* hero: full photo with centered type and bottom info strip */
+.hero{position:relative;min-height:700px;display:flex;flex-direction:column;justify-content:flex-end;color:#fff;background:#111 url('../assets/grace-and-glory-yoga/studio-class.jpg') center 30%/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(10,10,10,.25),rgba(10,10,10,.72))}
+.hero .center{position:relative;z-index:2;text-align:center;padding:120px 0 70px;display:flex;flex-direction:column;align-items:center}
+.hero h1{font-size:clamp(48px,8vw,118px);text-shadow:0 4px 30px rgba(0,0,0,.4)}
+.hero h1 span{color:var(--orange)}
+.hero p{font-size:20px;max-width:640px;color:#f1ebe3;margin:22px auto 30px}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.hero .strip{position:relative;z-index:2;background:var(--orange);color:#fff}
+.hero .strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:18px 0;font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:14px;text-align:center}
+.hero .strip b{display:block;font-family:'Archivo Black';font-size:20px;letter-spacing:0}
+.ticker{background:var(--orange);color:#fff;overflow:hidden;white-space:nowrap;padding:12px 0;font-family:'Archivo Black';text-transform:uppercase;font-size:18px}
+.ticker span{display:inline-block;padding:0 26px}
+/* story */
+section{padding:90px 0}
+.story .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.story .pic{position:relative}
+.story .pic img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.story .pic .yr{position:absolute;left:-18px;bottom:-18px;background:var(--orange);color:#fff;padding:18px 22px;font-family:'Archivo Black';font-size:30px;line-height:1}
+.story .pic .yr small{display:block;font-family:'Manrope';font-size:13px;letter-spacing:.14em}
+.story h2{font-size:clamp(34px,4.6vw,62px);margin:16px 0 18px}
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.pillars div{background:#fff;border-left:6px solid var(--orange);padding:14px 16px}
+.pillars b{display:block;text-transform:uppercase;font-size:14px;letter-spacing:.08em}
+.pillars p{margin:4px 0 0;font-size:15px;color:var(--muted)}
+/* practice tabs */
+.practice{background:var(--black);color:#fff}
+.practice h2{font-size:clamp(34px,4.6vw,62px);margin:16px 0 28px}
+.tabs{display:flex;gap:0;border-bottom:2px solid #333;flex-wrap:wrap;margin-bottom:34px}
+.tab{background:none;border:0;color:#bdb5ab;padding:14px 22px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:14px;border-bottom:4px solid transparent;margin-bottom:-2px}
+.tab[aria-selected=true]{color:#fff;border-bottom-color:var(--orange)}
+.panel{display:none;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.panel.active{display:grid}
+.panel h3{font-size:clamp(26px,3vw,40px);margin-bottom:14px}
+.panel h3 em{font-style:normal;color:var(--orange)}
+.panel p{color:#ddd5cb}
+.panel img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.panel ul{padding-left:20px;color:#ddd5cb}
+.panel li{margin:6px 0}
+/* offer band */
+.offer{background:var(--orange);color:#fff;padding:0}
+.offer .grid{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center;padding:54px 0}
+.offer .big{font-family:'Archivo Black';font-size:clamp(64px,9vw,130px);line-height:.85}
+.offer .big small{display:block;font-family:'Manrope';font-size:16px;letter-spacing:.2em;margin-top:10px}
+.offer h2{font-size:clamp(28px,3.4vw,44px)}
+.offer p{margin:10px 0 0;max-width:520px}
+.offer .btn{background:var(--black);border-color:var(--black)}
+/* membership */
+.member h2{font-size:clamp(34px,4.6vw,62px);margin:16px 0 10px}
+.member .lead{max-width:720px;color:var(--muted)}
+.plans{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+.plan{background:#fff;padding:26px 22px;border-top:8px solid var(--black);display:flex;flex-direction:column;gap:10px}
+.plan:nth-child(2){border-top-color:var(--orange)}
+.plan h3{font-size:22px}
+.plan p{margin:0;font-size:15.5px;color:var(--muted)}
+.perks{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.perks span{border:2px solid var(--black);padding:7px 14px;font-weight:700;font-size:14px;background:var(--sand2)}
+/* school */
+.school{background:var(--sand2)}
+.school .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+.school h2{font-size:clamp(34px,4.6vw,60px);margin:16px 0 18px}
+.courses{display:grid;gap:12px;margin-top:20px}
+.course{background:#fff;display:grid;grid-template-columns:auto 1fr;gap:18px;padding:16px 18px;align-items:start}
+.course b{font-family:'Archivo Black';color:var(--orange);font-size:22px}
+.course h3{font-size:18px;margin-bottom:4px}
+.course p{margin:0;font-size:15px;color:var(--muted)}
+.school .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.school .pics img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.school .pics img:first-child{grid-column:span 2;aspect-ratio:16/9}
+/* founder */
+.founder .grid{display:grid;grid-template-columns:380px 1fr;gap:56px;align-items:center}
+.founder img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px 0 0}
+.founder h2{font-size:clamp(34px,4.6vw,60px);margin:16px 0 18px}
+.quote{font-size:22px;font-weight:700;border-left:6px solid var(--orange);padding-left:18px;margin:20px 0}
+/* visit */
+.visit{background:var(--black);color:#fff}
+.visit .grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.visit h2{font-size:clamp(34px,4.6vw,60px);margin:16px 0 18px}
+.visit dl{display:grid;grid-template-columns:auto 1fr;gap:10px 20px;margin:0 0 26px}
+.visit dt{font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:.14em;color:var(--orange2);padding-top:4px}
+.visit dd{margin:0}
+.visit img{width:100%;aspect-ratio:3/2;object-fit:cover}
+footer{background:#080808;color:#cfc7bd;padding:34px 0;font-size:15px}
+footer .row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer .concept{border-top:1px solid #2a2a2a;margin-top:18px;padding-top:14px;font-size:13.5px;color:#9c948a}
+footer a{color:#fff}
+/* drawer */
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.6);opacity:0;visibility:hidden;transition:.25s;z-index:60}
+.scrim.open{opacity:1;visibility:visible}
+.drawer{position:fixed;left:0;right:0;bottom:0;max-height:92vh;overflow:auto;background:var(--sand);z-index:70;transform:translateY(105%);transition:transform .32s ease;visibility:hidden;border-top:8px solid var(--orange)}
+.drawer.open{transform:none;visibility:visible}
+.drawer .inner{width:min(980px,92%);margin:0 auto;padding:34px 0 40px;display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}
+.drawer h2{font-size:38px;margin:12px 0}
+.drawer .x{position:absolute;top:18px;right:22px;width:44px;height:44px;border:2px solid var(--black);background:#fff;font-size:24px;line-height:1}
+.drawer label{display:block;font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.1em;margin:12px 0 5px}
+.drawer input,.drawer select,.drawer textarea{width:100%;border:2px solid var(--black);padding:11px 12px;font:inherit;background:#fff}
+.drawer .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.drawer .btn{margin-top:18px}
+.drawer .fine{font-size:12.5px;color:var(--muted)}
+.done{display:none;background:#fff;border-left:6px solid var(--orange);padding:18px;margin-top:16px}
+.done.show{display:block}
+@media (max-width:980px){
+ header nav{display:none}
+ .burger{display:inline-block}
+ header.site.open nav{display:flex;position:absolute;left:0;right:0;top:100%;background:var(--black);flex-direction:column;align-items:flex-start;padding:14px 5% 20px;gap:14px}
+ 
+ .story .grid,.school .grid,.founder .grid,.visit .grid{grid-template-columns:1fr}
+ .panel.active{grid-template-columns:1fr}
+ .panel img{order:-1}
+ .offer .grid{grid-template-columns:1fr;gap:18px;text-align:left}
+ .plans{grid-template-columns:1fr 1fr}
+ .founder img{max-width:380px}
+ .drawer .inner{grid-template-columns:1fr;gap:10px}
+ section{padding:64px 0}
+ .hero .strip .wrap{grid-template-columns:1fr;gap:10px}
+ .hero{min-height:600px}
+}
+@media (max-width:560px){
+ .plans,.pillars,.drawer .two{grid-template-columns:1fr}
+ .story .pic .yr{left:0}
+}
+</style>
+</head>
+<body>
+<header class="site" id="hdr"><div class="wrap">
+  <a class="brand" href="#top"><img src="../assets/grace-and-glory-yoga/logo.png" alt="Grace and Glory Yoga logo" width="1563" height="1563"><span><b>Grace &amp; Glory Yoga</b><small>Northfield, NJ</small></span></a>
+  <button class="burger" id="burger" aria-expanded="false">Menu</button>
+  <nav aria-label="Sections"><a href="#story">Our Story</a><a href="#practice">Practice</a><a href="#membership">Membership</a><a href="#school">School of Yoga</a><a href="#founder">Founder</a><a href="#visit">Visit</a><button class="btn" data-open>Start with 40 for $40</button></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap center">
+    <span class="tag o">Live your practice. Lead your life.</span>
+    <h1 style="margin-top:18px">Yoga is for <span>every</span> body.</h1>
+    <p>A yoga studio in Northfield, NJ where ancient yogic philosophy meets modern science, and where the mat is just the beginning.</p>
+    <div class="actions"><button class="btn dark" data-open>Claim the intro offer</button><a class="btn ghost" href="#practice">Explore the practice</a></div>
+  </div>
+  <div class="strip"><div class="wrap"><div><b>Power vinyasa</b>Most classes, all levels</div><div><b>Heated to 90&deg;</b>Expect to sweat</div><div><b>Since 2012</b>Northfield, NJ</div></div></div>
+</section>
+
+<div class="ticker" aria-hidden="true"><span>Move</span>&bull;<span>Breathe</span>&bull;<span>Pay attention</span>&bull;<span>Presence over perfection</span>&bull;<span>Community over everything</span>&bull;<span>Yoga for every body</span></div>
+
+<section class="story" id="story"><div class="wrap grid">
+  <div class="pic"><img src="../assets/grace-and-glory-yoga/school-class.jpg" alt="Grace and Glory community outdoors" loading="lazy"><div class="yr">2012<small>Doors opened</small></div></div>
+  <div>
+    <span class="tag">Our story</span>
+    <h2>A movement, not just a studio.</h2>
+    <p>Back in April of 2012, we flung open the doors of Grace &amp; Glory Yoga with a bold idea: yoga should be for every body. Not just the flexible, not just the "wellness crowd," and definitely not just people who look a certain way in yoga pants. Since then, thousands of humans have walked through our doors and discovered something bigger than a workout. They discovered a community.</p>
+    <p>We blend ancient yogic philosophy with modern science: neurobiology, psychology, and the kind of leadership tools you'd usually find in an MBA program. We believe yoga isn't about touching your toes, it's about how you lead your life once you roll up your mat.</p>
+    <div class="pillars">
+      <div><b>Integrated practice</b><p>Every class, program, and training is rooted in yoga asana and leadership principles.</p></div>
+      <div><b>Community impact</b><p>From neighborhood pop-ups to Recovery Yoga programs, our work extends beyond studio walls.</p></div>
+      <div><b>Mentorship</b><p>We don't just certify teachers; we mentor them through apprenticeship and faculty.</p></div>
+      <div><b>Accessibility</b><p>We believe every body is a yoga body.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="practice" id="practice"><div class="wrap">
+  <span class="tag o">Find your flow</span>
+  <h2>Ways to practice with us.</h2>
+  <div class="tabs" role="tablist" aria-label="Practice options">
+    <button class="tab" role="tab" aria-selected="true" data-tab="studio">In the studio</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="tapes">Practice Tapes</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="community">Community</button>
+  </div>
+  <div class="panel active" id="p-studio" role="tabpanel">
+    <div>
+      <h3>All levels <em>power vinyasa</em>, heated to 90 degrees.</h3>
+      <p>The majority of our classes are all levels power vinyasa yoga classes and the room is heated to 90 degrees. Expect to sweat and be challenged, unless otherwise noted.</p>
+      <p>All classes are adaptable for all bodies and our staff is here to support you. Speak with them directly about how they can best support you through their instruction.</p>
+      <p>Fully expect that you will not leave the way you walked in.</p>
+    </div>
+    <img src="../assets/grace-and-glory-yoga/school.jpg" alt="Students practicing in class" loading="lazy">
+  </div>
+  <div class="panel" id="p-tapes" role="tabpanel">
+    <div>
+      <h3>Yoga <em>on demand</em>, wherever you are.</h3>
+      <p>Welcome to the Practice Tapes, our curated on demand library of yoga and meditation sessions created by the Grace &amp; Glory Yoga team.</p>
+      <ul><li>A broad collection of full length yoga sessions (flow, strength, restoration).</li><li>Guided meditations to center your mind and calm your nervous system.</li><li>Specialty themes and sequences offering variation and challenge.</li><li>Archive access so you can revisit your favorites, again and again.</li></ul>
+    </div>
+    <img src="../assets/grace-and-glory-yoga/teacher-training.jpg" alt="Yoga practice on the mat" loading="lazy">
+  </div>
+  <div class="panel" id="p-community" role="tabpanel">
+    <div>
+      <h3>Rooted in <em>service</em> and belonging.</h3>
+      <p>Our culture is built on belonging, and our studio is a refuge, especially for folks navigating all kinds of recovery. From neighborhood pop-ups to our Recovery Yoga programs, our work extends beyond studio walls to meet people where they are.</p>
+      <p>Members also get access to community partners: a handful of local businesses offering a small discount at their spaces.</p>
+    </div>
+    <img src="../assets/grace-and-glory-yoga/retreat.jpg" alt="Practicing outdoors" loading="lazy">
+  </div>
+</div></section>
+
+<section class="offer" id="offer"><div class="wrap grid">
+  <div class="big">40 / $40<small>Days of unlimited yoga</small></div>
+  <div><h2>New to Grace &amp; Glory?</h2><p>Experience everything our community has to offer with 40 days of unlimited yoga for just $40. This special intro offer gives you the time and space to explore different classes, meet our teachers, and start building a consistent practice.</p></div>
+  <button class="btn" data-open>Flow starts now</button>
+</div></section>
+
+<section class="member" id="membership"><div class="wrap">
+  <span class="tag">Membership and class passes</span>
+  <h2>Consistency is king.</h2>
+  <p class="lead">A membership gives you access to all regularly scheduled classes throughout the week, from power yoga to FIIT classes or even yin. When you commit to your practice and show up often, you will see results in your life.</p>
+  <div class="plans">
+    <div class="plan"><h3>Once a Weeker</h3><p>One class a week, plus member perks. Renews monthly with a three month minimum commitment and no sign up or cancellation fees.</p></div>
+    <div class="plan"><h3>1 Month Unlimited</h3><p>A month of unlimited yoga to immerse yourself in the Grace &amp; Glory community.</p></div>
+    <div class="plan"><h3>3 and 6 Month Unlimited</h3><p>Practice at any and every class on the schedule for the next 3 or 6 months.</p></div>
+    <div class="plan"><h3>Class Passes</h3><p>Drop in, 10 class and 20 class passes, a 1 week visitor's pass, and a high school student drop in.</p></div>
+  </div>
+  <div class="perks"><span>2 free guest passes a month</span><span>Membership key tag for community partner offers</span><span>Member discounts on workshops</span><span>10% off GGY retail</span></div>
+</div></section>
+
+<section class="school" id="school"><div class="wrap grid">
+  <div>
+    <span class="tag o">School of Yoga</span>
+    <h2>Train with a crew of mentors.</h2>
+    <p>What started as conventional teacher trainings in the studio has grown into The Grace &amp; Glory School of Yoga, an accredited Registered Yoga School (RYS) with Yoga Alliance. Thousands of graduates have walked out of our School and into classrooms, boardrooms, and communities across the world.</p>
+    <div class="courses">
+      <div class="course"><b>200</b><div><h3>200 Hour Yoga Teacher Training</h3><p>Summer Immersion Teacher Leader Development Program, July 23 to July 30, 2027.</p></div></div>
+      <div class="course"><b>300</b><div><h3>300 Hour Teacher Training</h3><p>For certified 200 hour teachers ready to move beyond foundational instruction and step into clarity, confidence, and craft.</p></div></div>
+      <div class="course"><b>6W</b><div><h3>Live Your Practice</h3><p>A 6 week program designed to discover what a yoga practice on and off the mat can do for your life.</p></div></div>
+      <div class="course"><b>GG</b><div><h3>Guided Grace: Asana Assisting</h3><p>A weekend long training on how to safely and effectively use hands on assists in class.</p></div></div>
+    </div>
+  </div>
+  <div class="pics">
+    <img src="../assets/grace-and-glory-yoga/teacher-training.jpg" alt="Teacher training class" loading="lazy">
+    <img src="../assets/grace-and-glory-yoga/school.jpg" alt="School of yoga students" loading="lazy">
+    <img src="../assets/grace-and-glory-yoga/studio.jpg" alt="Studio practice" loading="lazy">
+  </div>
+</div></section>
+
+<section class="founder" id="founder"><div class="wrap grid">
+  <img src="../assets/grace-and-glory-yoga/portrait.jpg" alt="Allie Nunzi, founder of Grace and Glory Yoga" loading="lazy">
+  <div>
+    <span class="tag">Our founder</span>
+    <h2>Allie Nunzi</h2>
+    <p>Grace &amp; Glory was founded by Allie Nunzi, teacher, traveler, thought leader, creative strategist, and breaker of yoga stereotypes. Since the age of 19, she has taught and trained all over the world and brought it all home to Southern New Jersey in 2012.</p>
+    <div class="quote">"Move, breathe, pay attention. Presence over perfection. Take the next correct action. Repeat."</div>
+    <p>Allie is the host of the This Human Experience podcast, the author of two emotional intelligence workbooks, and Lead Facilitator at Grace &amp; Glory School of Yoga. Today the studios are led by a diverse team of teachers and leaders, including Allie's husband, Ray Nunzi.</p>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap grid">
+  <div>
+    <span class="tag o">Visit the studio</span>
+    <h2>If you're reading this, you belong here.</h2>
+    <dl>
+      <dt>Studio</dt><dd>1600 New Road, Northfield, NJ 08225</dd>
+      <dt>Phone</dt><dd><a href="tel:6092891111">609.289.1111</a></dd>
+      <dt>Email</dt><dd><a href="mailto:hello@graceandgloryyoga.com">hello@graceandgloryyoga.com</a></dd>
+    </dl>
+    <button class="btn" data-open>Ask about your first class</button>
+  </div>
+  <img src="../assets/grace-and-glory-yoga/studio.jpg" alt="Yoga class in the studio" loading="lazy">
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="row"><span><b>Grace &amp; Glory Yoga</b> &middot; 1600 New Road, Northfield, NJ 08225</span><span>Live Your Practice. Lead Your Life.</span></div>
+  <div class="concept">Unofficial homepage concept designed by Jed (Jedidiah Kudaisi). Not the live website of Grace &amp; Glory Yoga. Details come from their public website. <a href="https://jkudaisi.github.io/jedidiah-kudaisi/">About Jed</a></div>
+</div></footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dtitle" aria-hidden="true">
+  <button class="x" id="dclose" aria-label="Close form">&times;</button>
+  <div class="inner">
+    <div><span class="tag o">Intro offer</span><h2 id="dtitle">Start your 40 days.</h2><p>New to Grace &amp; Glory? Tell us a little about yourself and the team can help you find your first class.</p></div>
+    <div>
+      <form id="dform" novalidate>
+        <div class="two"><div><label for="f-name">Name</label><input id="f-name" required autocomplete="name"></div><div><label for="f-email">Email</label><input id="f-email" type="email" required></div></div>
+        <div class="two"><div><label for="f-int">I'm interested in</label><select id="f-int"><option>40 Days for $40 intro offer</option><option>Drop in class</option><option>Membership</option><option>Teacher training</option></select></div><div><label for="f-exp">Experience</label><select id="f-exp"><option>Brand new to yoga</option><option>Some experience</option><option>Regular practice</option></select></div></div>
+        <label for="f-msg">Questions</label><textarea id="f-msg" rows="2" placeholder="Anything you'd like us to know"></textarea>
+        <button class="btn" type="submit">Preview my request</button>
+        <p class="fine">Note: this is an interactive homepage concept by Jed and does not send a live request. To reach Grace &amp; Glory Yoga directly, call 609.289.1111 or email hello@graceandgloryyoga.com.</p>
+      </form>
+      <div class="done" id="done" role="status"><b>Welcome<span id="dname"></span>!</b><p style="margin:6px 0 0">Your concept request has been previewed. Nothing was sent.</p></div>
+    </div>
+  </div>
+</aside>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function sel(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');document.getElementById('p-'+x.dataset.tab).classList.toggle('active',on);});}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(t)});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();sel(n);}});});
+  var d=document.getElementById('drawer'),s=document.getElementById('scrim'),last=null;
+  function openDrawer(){last=document.activeElement;d.classList.add('open');s.classList.add('open');d.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';setTimeout(function(){document.getElementById('f-name').focus()},340);}
+  function closeDrawer(){d.classList.remove('open');s.classList.remove('open');d.setAttribute('aria-hidden','true');document.body.style.overflow='';if(last)last.focus();}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',openDrawer)});
+  document.getElementById('dclose').addEventListener('click',closeDrawer);s.addEventListener('click',closeDrawer);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.classList.contains('open'))closeDrawer();});
+  document.getElementById('dform').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('f-name');var em=document.getElementById('f-email');if(!n.value.trim()||!em.value.trim()){(n.value.trim()?em:n).focus();return;}document.getElementById('dname').textContent=', '+n.value.trim().split(' ')[0];document.getElementById('done').classList.add('show');this.style.display='none';});
+  var h=document.getElementById('hdr'),bg=document.getElementById('burger');
+  bg.addEventListener('click',function(){var o=h.classList.toggle('open');bg.setAttribute('aria-expanded',o?'true':'false');});
+  document.querySelectorAll('header nav a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open')})});
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-grace-and-glory-yoga',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/grace-and-glory-yoga',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>

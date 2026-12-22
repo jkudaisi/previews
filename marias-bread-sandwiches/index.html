@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Maria's Bread Sandwiches | Breakfast and Lunch in Collingswood, NJ</title>
+<meta name="description" content="Unofficial homepage concept for Maria's Bread Sandwiches, Collingswood NJ, designed by Jed (Jedidiah Kudaisi).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#a9cbe8;--blue2:#d6e7f4;--pink:#f4b8c8;--pink2:#fbe0e7;--ink:#1c2430;--cream:#fbf8f2;--paper:#fff;--line:#d9d2c6;--toast:#c8703a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;font-size:17px;line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,h4{font-family:'Bricolage Grotesque',sans-serif;margin:0;line-height:1.02;font-weight:800;letter-spacing:-.01em}
+button{font:inherit;cursor:pointer}
+.shell{display:grid;grid-template-columns:250px 1fr;min-height:100vh}
+/* left rail */
+.rail{position:sticky;top:0;height:100vh;background:var(--blue);border-right:2px solid var(--ink);display:flex;flex-direction:column;padding:28px 24px;gap:22px}
+.mark{display:flex;flex-direction:column;gap:6px;text-decoration:none}
+.mark .slice{width:62px;height:62px;border-radius:50%;background:var(--cream);border:2px solid var(--ink);display:grid;place-items:center;font-family:'Bricolage Grotesque';font-weight:800;font-size:26px;position:relative}
+.mark .slice:after{content:"";position:absolute;inset:7px;border-radius:50%;border:2px dashed var(--toast)}
+.mark b{font-family:'Bricolage Grotesque';font-weight:800;font-size:27px;line-height:1}
+.mark small{font-weight:700;letter-spacing:.14em;font-size:12px;text-transform:uppercase}
+.rail nav{display:flex;flex-direction:column;border-top:2px solid var(--ink)}
+.rail nav a{text-decoration:none;font-weight:700;padding:11px 0;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between}
+.rail nav a span{opacity:.55;font-weight:500}
+.rail .hours{margin-top:auto;font-size:15px}
+.rail .hours b{display:block;font-family:'Bricolage Grotesque';font-size:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:2px solid var(--ink);border-radius:999px;padding:12px 22px;font-weight:700;text-decoration:none;background:var(--ink);color:var(--cream);box-shadow:4px 4px 0 var(--pink);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--pink)}
+.btn.alt{background:var(--paper);color:var(--ink)}
+.btn.pink{background:var(--pink);color:var(--ink)}
+.mobilebar,.mobilenav{display:none}
+.shell>div,main{min-width:0}
+section{padding:84px 0}
+.wrap{width:min(1080px,90%);margin:0 auto}
+.kicker{display:inline-block;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:13px;background:var(--pink);border:2px solid var(--ink);border-radius:999px;padding:4px 12px;margin-bottom:18px}
+/* hero: photo mosaic */
+.hero{padding:0;background:var(--cream)}
+.mosaic{display:grid;grid-template-columns:1.1fr 1fr 1fr;grid-template-rows:300px 250px;gap:10px;padding:10px}
+.mosaic figure{margin:0;overflow:hidden;border:2px solid var(--ink);border-radius:18px;position:relative}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic .big{grid-row:span 2}
+.mosaic .wide{grid-column:span 2}
+.hero-copy{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:end;padding:44px 0 70px}
+.hero h1{font-size:clamp(44px,6.2vw,86px)}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--pink) 62%)}
+.hero-copy p{font-size:19px;margin:0 0 22px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap}
+.stamp{justify-self:end;width:190px;height:190px;border-radius:50%;background:var(--blue);border:2px solid var(--ink);display:grid;place-items:center;text-align:center;padding:24px;font-family:'Bricolage Grotesque';font-weight:800;font-size:22px;line-height:1.1;transform:rotate(-8deg);box-shadow:6px 6px 0 var(--ink)}
+/* weekly strip */
+.week{background:var(--ink);color:var(--cream);padding:64px 0}
+.week h2{font-size:clamp(32px,4vw,52px);margin-bottom:28px}
+.days{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.day{border:2px solid var(--cream);border-radius:16px;padding:20px;background:#26303e}
+.day:nth-child(2){background:var(--pink);color:var(--ink);border-color:var(--pink)}
+.day:nth-child(3){background:var(--blue);color:var(--ink);border-color:var(--blue)}
+.day b{display:block;font-family:'Bricolage Grotesque';font-size:20px;margin-bottom:8px}
+.day small{display:block;opacity:.8;font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:12px;margin-bottom:4px}
+/* story */
+.story .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+.story .photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.story .photos img{border:2px solid var(--ink);border-radius:18px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.story .photos img:last-child{margin-top:40px}
+.story h2{font-size:clamp(32px,4vw,52px);margin-bottom:18px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.facts div{background:var(--blue2);border:2px solid var(--ink);border-radius:14px;padding:14px}
+.facts b{display:block;font-family:'Bricolage Grotesque';font-size:20px}
+/* menu */
+.menu{background:var(--pink2);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.menu .head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.menu h2{font-size:clamp(34px,4.4vw,58px)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.tab{border:2px solid var(--ink);background:var(--paper);border-radius:999px;padding:9px 18px;font-weight:700}
+.tab[aria-selected=true]{background:var(--ink);color:var(--cream)}
+.panel{display:none}
+.panel.active{display:grid;grid-template-columns:1fr 1fr;gap:14px 34px;background:var(--paper);border:2px solid var(--ink);border-radius:22px;padding:30px;box-shadow:8px 8px 0 var(--blue)}
+.item{border-bottom:1.5px dashed var(--line);padding:10px 0 12px}
+.item .row{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.item h3{font-size:20px;font-weight:700}
+.item .price{font-weight:700;white-space:nowrap;background:var(--blue2);border-radius:8px;padding:1px 8px}
+.item p{margin:4px 0 0;color:#46505c;font-size:15.5px}
+.menu .note{margin-top:18px;font-size:15px;color:#46505c}
+/* favorites */
+.favs h2{font-size:clamp(32px,4vw,52px);margin-bottom:26px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--paper);border:2px solid var(--ink);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:1/1;object-fit:cover;width:100%;border-bottom:2px solid var(--ink)}
+.card div{padding:16px 18px 20px}
+.card h3{font-size:22px;margin-bottom:6px}
+.card p{margin:0;color:#46505c;font-size:15.5px}
+/* catering */
+.catering{background:var(--blue)}
+.catering .grid{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center}
+.catering h2{font-size:clamp(32px,4vw,52px);margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}
+.chips span{background:var(--cream);border:2px solid var(--ink);border-radius:999px;padding:5px 13px;font-weight:500;font-size:15px}
+.catering img{border:2px solid var(--ink);border-radius:22px;aspect-ratio:4/3;object-fit:cover;width:100%;box-shadow:8px 8px 0 var(--ink)}
+/* shop */
+.shop .grid{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:center}
+.shop h2{font-size:clamp(32px,4vw,52px);margin-bottom:14px}
+.shopimgs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.shopimgs img{border:2px solid var(--ink);border-radius:16px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.shopimgs img:nth-child(2){transform:translateY(24px)}
+/* visit */
+.visit{background:var(--cream);border-top:2px solid var(--ink)}
+.visit .grid{display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.visit h2{font-size:clamp(32px,4vw,52px);margin-bottom:18px}
+.infobox{background:var(--paper);border:2px solid var(--ink);border-radius:20px;padding:26px;box-shadow:8px 8px 0 var(--pink)}
+.infobox dl{display:grid;grid-template-columns:auto 1fr;gap:10px 18px;margin:0}
+.infobox dt{font-weight:700}
+.infobox dd{margin:0}
+.visit .photo{border:2px solid var(--ink);border-radius:20px;overflow:hidden}
+.visit .photo img{width:100%;height:100%;object-fit:cover}
+footer{background:var(--ink);color:#e9e3d8;padding:48px 0 30px}
+footer .cols{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer b{font-family:'Bricolage Grotesque';font-size:26px;color:#fff}
+footer .concept{border-top:1px solid #3a4453;margin-top:22px;padding-top:16px;font-size:14px;color:#b9c0ca}
+footer a{color:#fff}
+/* drawer */
+.scrim{position:fixed;inset:0;background:rgba(28,36,48,.55);opacity:0;visibility:hidden;transition:.25s;z-index:60}
+.scrim.open{opacity:1;visibility:visible}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(460px,100%);background:var(--cream);border-left:2px solid var(--ink);z-index:70;transform:translateX(105%);transition:transform .3s ease;overflow:auto;padding:30px 28px;visibility:hidden}
+.drawer.open{transform:none;visibility:visible}
+.drawer h2{font-size:32px;margin-bottom:6px}
+.drawer .x{position:absolute;top:18px;right:18px;width:42px;height:42px;border-radius:50%;border:2px solid var(--ink);background:var(--pink);font-size:22px;line-height:1}
+.drawer label{display:block;font-weight:700;font-size:14px;margin:14px 0 5px}
+.drawer input,.drawer select,.drawer textarea{width:100%;border:2px solid var(--ink);border-radius:12px;padding:11px 12px;font:inherit;background:#fff}
+.drawer .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.drawer .btn{width:100%;margin-top:20px}
+.drawer .fine{font-size:12.5px;color:#55606c;margin-top:12px}
+.done{display:none;background:var(--blue2);border:2px solid var(--ink);border-radius:16px;padding:20px;margin-top:18px}
+.done.show{display:block}
+@media (max-width:980px){
+ .shell{grid-template-columns:1fr}
+ .rail{display:none}
+ .mobilebar{display:flex;position:sticky;top:0;z-index:40;align-items:center;justify-content:space-between;gap:10px;background:var(--blue);border-bottom:2px solid var(--ink);padding:10px 5%}
+ .mobilebar .mark{flex-direction:row;align-items:center;gap:10px}
+ .mobilebar .mark .slice{width:42px;height:42px;font-size:18px}
+ .mobilebar .mark b{font-size:19px}
+ .mobilebar .btn{padding:9px 14px;font-size:15px;box-shadow:3px 3px 0 var(--pink)}
+ .mobilenav{display:flex;gap:16px;overflow-x:auto;background:var(--blue2);border-bottom:2px solid var(--ink);padding:9px 5%;font-weight:700;font-size:15px}
+ .mobilenav a{text-decoration:none;white-space:nowrap}
+ .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:230px 150px 150px;gap:8px;padding:8px}
+ .mosaic .big{grid-row:1;grid-column:span 2}
+ .mosaic .wide{grid-column:span 2}
+ .hero-copy{grid-template-columns:1fr;gap:26px;padding:30px 0 56px}
+ .stamp{justify-self:start;width:150px;height:150px;font-size:18px}
+ .days{grid-template-columns:1fr 1fr}
+ .story .grid,.catering .grid,.shop .grid,.visit .grid{grid-template-columns:1fr}
+ .panel.active{grid-template-columns:1fr;padding:20px}
+ .cards{grid-template-columns:1fr 1fr}
+ section{padding:60px 0}
+}
+@media (max-width:560px){
+ .cards{grid-template-columns:1fr}
+ .facts{grid-template-columns:1fr}
+ .days{grid-template-columns:1fr}
+ .drawer .two{grid-template-columns:1fr}
+ .shopimgs img:nth-child(2){transform:none}
+}
+.story .grid>*,.catering .grid>*,.shop .grid>*,.visit .grid>*,.hero-copy>*{min-width:0}
+.infobox dd,.infobox a{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="rail">
+  <a class="mark" href="#top"><span class="slice">M</span><b>Maria's<br>Bread<br>Sandwiches</b><small>Collingswood, NJ</small></a>
+  <nav aria-label="Sections">
+    <a href="#week">Weekly specials <span>01</span></a>
+    <a href="#story">Our story <span>02</span></a>
+    <a href="#menu">Menu <span>03</span></a>
+    <a href="#favorites">Favorites <span>04</span></a>
+    <a href="#catering">Catering <span>05</span></a>
+    <a href="#shop">Shop <span>06</span></a>
+    <a href="#visit">Visit <span>07</span></a>
+  </nav>
+  <button class="btn pink" data-open>Catering inquiry</button>
+  <div class="hours"><b>Tuesday to Sunday</b>8am to 3pm<br>685 Haddon Ave</div>
+</aside>
+<div>
+<div class="mobilebar"><a class="mark" href="#top"><span class="slice">M</span><b>Maria's Bread Sandwiches</b></a><button class="btn pink" data-open>Inquire</button></div>
+<div class="mobilenav"><a href="#week">Specials</a><a href="#story">Story</a><a href="#menu">Menu</a><a href="#favorites">Favorites</a><a href="#catering">Catering</a><a href="#shop">Shop</a><a href="#visit">Visit</a></div>
+<main id="top">
+
+<section class="hero">
+  <div class="mosaic">
+    <figure class="big"><img src="../assets/marias-bread-sandwiches/dining-room.jpg" alt="Dining room at Maria's Bread Sandwiches with pink striped walls" width="1600" height="1067"></figure>
+    <figure><img src="../assets/marias-bread-sandwiches/sandwich-cross-section.jpg" alt="Stacked sandwich cut in half" width="1440" height="1440"></figure>
+    <figure><img src="../assets/marias-bread-sandwiches/pancakes.jpg" alt="Pancakes with bacon and eggs" width="1440" height="1503"></figure>
+    <figure class="wide"><img src="../assets/marias-bread-sandwiches/interior.jpg" alt="Counter and coffee bar inside Maria's Bread Sandwiches" width="1600" height="1067"></figure>
+  </div>
+  <div class="wrap hero-copy">
+    <div>
+      <span class="kicker">Breakfast and lunch, Tuesday to Sunday</span>
+      <h1>Bread, <em>sandwiches</em>, and slow mornings in Collingswood.</h1>
+    </div>
+    <div>
+      <p>Breakfast sandwiches on brioche, croissant and sourdough, house made granola, pastries, and coffee from Ultimo. Proudly serving breakfast and lunch in the heart of Collingswood.</p>
+      <div class="hero-actions"><a class="btn" href="#menu">See the menu</a><a class="btn alt" href="https://www.toasttab.com/marias-bread-sandwiches-new" target="_blank" rel="noopener">Order online</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="week" id="week"><div class="wrap">
+  <span class="kicker">Weekly specials</span>
+  <h2>Something different every day of the week.</h2>
+  <div class="days">
+    <div class="day"><small>Tuesday and Wednesday</small><b>Make Your Own Breakfast Burritos</b>Build your own breakfast burrito, two mornings a week.</div>
+    <div class="day"><small>Thursday</small><b>Thursday Combo</b>A rotating sandwich with a side.</div>
+    <div class="day"><small>Friday</small><b>Buttermilk Pancakes</b>Friday is pancake day.</div>
+    <div class="day"><small>Saturday and Sunday</small><b>Sourdough Bagels and Chilaquiles</b>Homemade sourdough bagels and chilaquiles all weekend.</div>
+  </div>
+</div></section>
+
+<section class="story" id="story"><div class="wrap grid">
+  <div class="photos">
+    <img src="../assets/marias-bread-sandwiches/checkered-table.jpg" alt="Overhead view of food on a checkered table" loading="lazy">
+    <img src="../assets/marias-bread-sandwiches/asparagus-crate.jpg" alt="Crate of fresh asparagus held in the cafe" loading="lazy">
+  </div>
+  <div>
+    <span class="kicker">In the heart of Collingswood</span>
+    <h2>A cozy neighborhood staple.</h2>
+    <p>Maria's Bread Sandwiches serves breakfast and lunch on Haddon Avenue, with seating next door to the order pickup area. The menu leans on local and homemade ingredients: pasture raised eggs, house smoked roast beef, homemade chili oil, homemade NJ peach jam, and NJ grown tomatoes in the soup.</p>
+    <p>Ordering is done at the kiosk, online, or through the Maria's rewards program.</p>
+    <div class="facts">
+      <div><b>2022</b>Opened in Collingswood</div>
+      <div><b>8am</b>Doors open, Tue to Sun</div>
+      <div><b>3pm</b>Last call for lunch</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="menu" id="menu"><div class="wrap">
+  <div class="head"><div><span class="kicker">The menu</span><h2>Pick a section.</h2></div><p style="margin:0;max-width:340px">Menu items and prices come from the current public menu for Maria's Bread Sandwiches.</p></div>
+  <div class="tabs" role="tablist" aria-label="Menu sections">
+    <button class="tab" role="tab" aria-selected="true" data-tab="breakfast">Breakfast Sandwiches</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="more">Breakfast and More</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="bread">Bread Sandwiches</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="salads">Salads</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="toasts">Toasts and Pastries</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="drinks">Coffee and Drinks</button>
+    <button class="tab" role="tab" aria-selected="false" data-tab="sides">Sides and Pantry</button>
+  </div>
+
+  <div class="panel active" id="p-breakfast" role="tabpanel">
+    <div class="item"><div class="row"><h3>The Ernie</h3><span class="price">$15.95</span></div><p>Grilled French bistro ham, homemade black garlic Boursin, and an over easy pasture raised egg on toasted brioche.</p></div>
+    <div class="item"><div class="row"><h3>The Nate 2.0</h3><span class="price">$15.95</span></div><p>Toasted plain croissant, pasture raised scrambled eggs, smoked Cooper Sharp, crispy pork roll, and Zabs St. Augustine style hot sauce.</p></div>
+    <div class="item"><div class="row"><h3>The Oscar</h3><span class="price">$15.95</span></div><p>Za'atar croissant, crispy hash browns, homemade chicken sausage, local fried egg, American cheese, and homemade chili oil.</p></div>
+    <div class="item"><div class="row"><h3>The Niko</h3><span class="price">$15.95</span></div><p>Wheat toast, local fried egg, American cheese, avocado mash, local bacon, and crispy hash brown.</p></div>
+    <div class="item"><div class="row"><h3>The Claudio</h3><span class="price">$15.95</span></div><p>Toasted sourdough, house smoked roast beef, local cheddar, scrambled eggs, marinated tomatoes, and roasted long hots.</p></div>
+    <div class="item"><div class="row"><h3>Egg and Cheese</h3><span class="price">$10.25</span></div><p>Local fried egg and American cheese.</p></div>
+  </div>
+
+  <div class="panel" id="p-more" role="tabpanel">
+    <div class="item"><div class="row"><h3>Biscuits and Chorizo Gravy</h3><span class="price">$8.00</span></div><p>Homemade buttermilk biscuit smothered in house made chorizo gravy with locally raised pork, Lancaster maple syrup, cinnamon, and orange zest.</p></div>
+    <div class="item"><div class="row"><h3>Homemade Granola and Yogurt</h3><span class="price">$8.00</span></div><p>Homemade gluten free granola, organic Greek yogurt, and apple.</p></div>
+    <div class="item"><div class="row"><h3>Breakfast Salad</h3><span class="price">$16.95</span></div><p>Eggs, organic Lancaster greens, marinated vegetables, gigante beans, cheddar, hash brown, vinaigrette, and sourdough toast.</p></div>
+    <div class="item"><div class="row"><h3>Build Your Own Breakfast Burrito</h3><span class="price">Tue and Wed</span></div><p>Available Tuesdays and Wednesdays only.</p></div>
+    <div class="item"><div class="row"><h3>Fall Fried Chicken Sandwich</h3><span class="price">$16.00</span></div><p>Antibiotic free fried chicken thigh, homemade chorizo gravy, cider pickled Jersey apples, fried sage, and spicy maple glaze on grilled brioche.</p></div>
+  </div>
+
+  <div class="panel" id="p-bread" role="tabpanel">
+    <div class="item"><div class="row"><h3>Kennett Square Mushroom Grilled Cheese</h3><span class="price">$13.75</span></div><p>Roasted Kennett Square mushrooms, Hope Springs organic cheddar, and American cheese on grilled sourdough.</p></div>
+    <div class="item"><div class="row"><h3>Roast Beef Sandwich</h3><span class="price">$15.25</span></div><p>House smoked shaved roast beef, pickle salad, and horseradish cheddar mayo on marbled rye.</p></div>
+    <div class="item"><div class="row"><h3>Old Bay Chicken Salad Sandwich</h3><span class="price">$14.95</span></div><p>Homemade chicken salad with local chicken and Old Bay, avocado, and organic greens.</p></div>
+    <div class="item"><div class="row"><h3>The Hannah</h3><span class="price">$14.75</span></div><p>Sourdough grilled cheese with homemade spicy fig jam, creamy Brie, and local applewood smoked bacon.</p></div>
+    <div class="item"><div class="row"><h3>Tuna Salad Sandwich</h3><span class="price">$14.75</span></div><p>Homemade tuna salad with dill pickles, lettuce, and fresh herbs.</p></div>
+    <div class="item"><div class="row"><h3>Peanut Butter and Jelly</h3><span class="price">$8.50</span></div><p>Organic peanut butter and homemade NJ peach jam on classic wheat.</p></div>
+  </div>
+
+  <div class="panel" id="p-salads" role="tabpanel">
+    <div class="item"><div class="row"><h3>The Figgy Salad</h3><span class="price">$16.75</span></div><p>Fresh figs, baby arugula, goat cheese, roasted pistachios, red onion, and creamy rose vinegar basil dressing.</p></div>
+    <div class="item"><div class="row"><h3>Mediterranean Summer Salad (GF)</h3><span class="price">$16.75</span></div><p>Feta, marinated roasted tomatoes, tzatziki cucumbers, stuffed grape leaves, za'atar crispy chickpeas, baby arugula, and grilled lemon vinaigrette.</p></div>
+    <div class="item"><div class="row"><h3>Maria's Milanese</h3><span class="price">$17.95</span></div><p>Breaded antibiotic free chicken breast, avocado, and crunchy celery in a creamy lemon Parmesan caper dressing.</p></div>
+    <div class="item"><div class="row"><h3>Chicken Salad Salad</h3><span class="price">$17.50</span></div><p>Chicken salad with organic Lancaster greens, marinated vegetables, gigante beans, cheddar, hash brown, vinaigrette, and sourdough toast.</p></div>
+    <div class="item"><div class="row"><h3>Tuna Salad Salad</h3><span class="price">$17.50</span></div><p>Tuna salad with organic Lancaster greens, marinated vegetables, gigante beans, cheddar, hash brown, vinaigrette, and sourdough toast.</p></div>
+  </div>
+
+  <div class="panel" id="p-toasts" role="tabpanel">
+    <div class="item"><div class="row"><h3>Figgy Toast</h3><span class="price">$14.00</span></div><p>Toasted sourdough, Calabrian chili fig jam, NJ stracciatella, fresh figs, crispy prosciutto, pineapple mint, olive oil, and Maldon salt.</p></div>
+    <div class="item"><div class="row"><h3>Avocado Toast</h3><span class="price">$13.50</span></div><p>Smashed avocado, fresh herbs, jammy seven minute egg, and homemade chili oil on sourdough.</p></div>
+    <div class="item"><div class="row"><h3>Whitefish Toast</h3><span class="price">$12.25</span></div><p>Creamy smoked whitefish salad with herbs on a za'atar croissant or sourdough toast.</p></div>
+    <div class="item"><div class="row"><h3>Cinnamon Sugar Toast</h3><span class="price">$5.75</span></div><p>Toasted sourdough with butter and cinnamon sugar.</p></div>
+    <div class="item"><div class="row"><h3>Butter and Homemade Jam Toast</h3><span class="price">$6.50</span></div><p>Toast with butter and homemade NJ peach jam.</p></div>
+    <div class="item"><div class="row"><h3>Pastries</h3><span class="price">from $3.50</span></div><p>Homemade buttermilk biscuit with butter $3.50, plain croissant $3.75, za'atar croissant $3.95, chocolate croissant $4.25, cinnamon roll $4.55.</p></div>
+  </div>
+
+  <div class="panel" id="p-drinks" role="tabpanel">
+    <div class="item"><div class="row"><h3>Hot Coffee</h3><span class="price">$3.00</span></div><p>Freshly brewed Ultimo coffee, 12 oz or 16 oz.</p></div>
+    <div class="item"><div class="row"><h3>Iced Coffee</h3><span class="price">$3.50</span></div><p>16 oz flash brewed Ultimo coffee.</p></div>
+    <div class="item"><div class="row"><h3>French Toast Latte</h3><span class="price">$6.00</span></div><p>A house favorite latte.</p></div>
+    <div class="item"><div class="row"><h3>Latte</h3><span class="price">$4.50</span></div><p>Double espresso and steamed milk.</p></div>
+    <div class="item"><div class="row"><h3>Ceremonial Matcha Latte</h3><span class="price">$5.00</span></div><p>Organic ceremonial grade matcha and steamed milk.</p></div>
+    <div class="item"><div class="row"><h3>Cappuccino</h3><span class="price">$4.25</span></div><p>Double espresso and steamed milk. Also espresso $3.25, macchiato $3.75, cortado $4.00, Americano $3.50, mocha $4.75.</p></div>
+    <div class="item"><div class="row"><h3>Chai Latte</h3><span class="price">$4.50</span></div><p>Dona masala chai and steamed milk.</p></div>
+    <div class="item"><div class="row"><h3>Homemade Apple Cider</h3><span class="price">$4.00</span></div><p>NJ apples, toasted spices, and chai, sweetened with raw honey. Hot or iced.</p></div>
+  </div>
+
+  <div class="panel" id="p-sides" role="tabpanel">
+    <div class="item"><div class="row"><h3>NJ Tomato Soup</h3><span class="price">$8.25</span></div><p>Creamy, dreamy soup made with NJ's finest tomatoes.</p></div>
+    <div class="item"><div class="row"><h3>Zesty Waffle Fries</h3><span class="price">$6.25</span></div><p>Waffle fries tossed in homemade fried chicken seasoning.</p></div>
+    <div class="item"><div class="row"><h3>Side Breakfast Chorizo</h3><span class="price">$4.50</span></div><p>Homemade chorizo with local pork, Lancaster maple syrup, sage, cinnamon, and orange zest.</p></div>
+    <div class="item"><div class="row"><h3>Hash Brown, Bacon, Pork Roll</h3><span class="price">from $2.25</span></div><p>Hash brown $2.25, side scrambled eggs $2.75, side pork roll $3.25, side bacon $3.25, side sausage $3.50.</p></div>
+    <div class="item"><div class="row"><h3>Maria's Chili Oil</h3><span class="price">$11.00</span></div><p>Pantry favorite to take home.</p></div>
+    <div class="item"><div class="row"><h3>Bag of Ultimo Coffee</h3><span class="price">$18.00</span></div><p>Matambo coffee from Colombia.</p></div>
+    <div class="item"><div class="row"><h3>Homemade Organic Granola</h3><span class="price">$14.00</span></div><p>One quart. Vegan, gluten free granola with oats, nuts, seeds, coconut, maple syrup, olive oil, and raisins.</p></div>
+  </div>
+  <p class="menu note">Closed Mondays. Open Tuesday through Sunday, 8am to 3pm.</p>
+</div></section>
+
+<section class="favs" id="favorites"><div class="wrap">
+  <span class="kicker">From the kitchen</span>
+  <h2>A few favorites to start with.</h2>
+  <div class="cards">
+    <article class="card"><img src="../assets/marias-bread-sandwiches/breakfast-sandwich.jpg" alt="Breakfast sandwich with a fried egg" loading="lazy"><div><h3>Breakfast sandwiches</h3><p>The Ernie, The Oscar, The Niko and more, all $15.95.</p></div></article>
+    <article class="card"><img src="../assets/marias-bread-sandwiches/chicken-salad-croissant.jpg" alt="Chicken salad on a croissant" loading="lazy"><div><h3>Old Bay Chicken Salad</h3><p>Homemade chicken salad with local chicken and Old Bay, as a sandwich or on toast.</p></div></article>
+    <article class="card"><img src="../assets/marias-bread-sandwiches/pancakes-overhead.jpg" alt="Pancakes with orange slices" loading="lazy"><div><h3>Friday pancakes</h3><p>Buttermilk pancakes are the Friday weekly special.</p></div></article>
+    <article class="card"><img src="../assets/marias-bread-sandwiches/blt-plate.jpg" alt="Sandwich plate with a side" loading="lazy"><div><h3>Thursday Combo</h3><p>A rotating sandwich with a side, every Thursday.</p></div></article>
+    <article class="card"><img src="../assets/marias-bread-sandwiches/breakfast-chilaquiles.jpg" alt="Chilaquiles plate" loading="lazy"><div><h3>Weekend chilaquiles</h3><p>Chilaquiles and homemade sourdough bagels on Saturday and Sunday.</p></div></article>
+    <article class="card"><img src="../assets/marias-bread-sandwiches/cake-slice.jpg" alt="Slice of layered cake" loading="lazy"><div><h3>Sweets</h3><p>Pastries like chocolate croissants and cinnamon rolls, plus cake by the slice.</p></div></article>
+  </div>
+</div></section>
+
+<section class="catering" id="catering"><div class="wrap grid">
+  <div>
+    <span class="kicker">Catering and events</span>
+    <h2>Come and enjoy our cafe at night.</h2>
+    <p>Maria's caters everything from brunch to weddings, and the cafe is available at night as a space to host your next special event. Sample catering menus are available, and the team can build a fancy or casual menu.</p>
+    <div class="chips"><span>Birthdays</span><span>Bridal showers</span><span>Brunch</span><span>Office lunches</span><span>Baby showers</span><span>Fundraisers</span><span>Weddings</span><span>Family reunions</span><span>Networking events</span></div>
+    <button class="btn" data-open>Start a catering inquiry</button>
+  </div>
+  <img src="../assets/marias-bread-sandwiches/sandwich-pickles.jpg" alt="Sandwich with pickles" loading="lazy">
+</div></section>
+
+<section class="shop" id="shop"><div class="wrap grid">
+  <div>
+    <span class="kicker">Shop</span>
+    <h2>Wear the lunchbox.</h2>
+    <p>Maria's sells its own merch, including the Lunchbox Hoodie, crewneck sweatshirts, tees, a kid tee and a classic onesie. Stop in or check the shop on their website.</p>
+    <a class="btn alt" href="https://www.mariasbreadsandwiches.com/shop" target="_blank" rel="noopener">Visit the shop</a>
+  </div>
+  <div class="shopimgs">
+    <img src="../assets/marias-bread-sandwiches/sandwich-stacked.jpg" alt="Stacked sandwiches" loading="lazy">
+    <img src="../assets/marias-bread-sandwiches/pasta-salad.jpg" alt="Pasta salad" loading="lazy">
+    <img src="../assets/marias-bread-sandwiches/mini-sandwiches.jpg" alt="Mini sandwiches" loading="lazy">
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap grid">
+  <div>
+    <span class="kicker">Visit</span>
+    <h2>Find us on Haddon Ave.</h2>
+    <div class="infobox">
+      <dl>
+        <dt>Address</dt><dd>685 Haddon Ave, Collingswood, NJ 08108</dd>
+        <dt>Hours</dt><dd>Tuesday through Sunday, 8am to 3pm. Closed Monday.</dd>
+        <dt>Email</dt><dd><a href="mailto:Sam@mariasbreadsandwiches.com">Sam@mariasbreadsandwiches.com</a></dd>
+        <dt>Order</dt><dd><a href="https://www.toasttab.com/marias-bread-sandwiches-new" target="_blank" rel="noopener">Order online with Toast</a></dd>
+        <dt>Instagram</dt><dd><a href="https://www.instagram.com/mariasbreadsandwiches/" target="_blank" rel="noopener">@mariasbreadsandwiches</a></dd>
+      </dl>
+    </div>
+  </div>
+  <div class="photo"><img src="../assets/marias-bread-sandwiches/chocolate-cake.jpg" alt="Chocolate cake" loading="lazy"></div>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="cols"><div><b>Maria's Bread Sandwiches</b><br>685 Haddon Ave, Collingswood, NJ 08108</div><div>Tuesday through Sunday, 8am to 3pm<br><a href="mailto:Sam@mariasbreadsandwiches.com">Sam@mariasbreadsandwiches.com</a></div></div>
+  <div class="concept">Unofficial homepage concept designed by Jed (Jedidiah Kudaisi). Not the live website of Maria's Bread Sandwiches. Menu details come from their public menu. <a href="https://jkudaisi.github.io/jedidiah-kudaisi/">About Jed</a></div>
+</div></footer>
+</main>
+</div>
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dtitle" aria-hidden="true">
+  <button class="x" id="dclose" aria-label="Close inquiry form">&times;</button>
+  <span class="kicker">Catering and events</span>
+  <h2 id="dtitle">Plan something tasty.</h2>
+  <p style="margin:0">Tell us what you are planning and the team can follow up.</p>
+  <form id="dform" novalidate>
+    <label for="f-name">Name</label><input id="f-name" name="name" required autocomplete="name">
+    <div class="two"><div><label for="f-email">Email</label><input id="f-email" name="email" type="email" required></div><div><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel"></div></div>
+    <div class="two"><div><label for="f-type">Inquiry type</label><select id="f-type"><option>Catering order</option><option>Private event at the cafe</option><option>General question</option></select></div><div><label for="f-guests">Guests</label><input id="f-guests" type="number" min="1" placeholder="20"></div></div>
+    <label for="f-date">Date</label><input id="f-date" type="date">
+    <label for="f-msg">Details</label><textarea id="f-msg" rows="3" placeholder="Occasion, timing, dietary needs"></textarea>
+    <button class="btn" type="submit">Preview my inquiry</button>
+    <p class="fine">Note: this is an interactive homepage concept by Jed and does not send a live request. To reach Maria's Bread Sandwiches directly, email Sam@mariasbreadsandwiches.com.</p>
+  </form>
+  <div class="done" id="done" role="status"><b>Thanks<span id="dname"></span>!</b><p style="margin:6px 0 0">Your concept inquiry has been previewed. Nothing was sent.</p></div>
+</aside>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function sel(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');var p=document.getElementById('p-'+x.dataset.tab);p.classList.toggle('active',on);});}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){sel(t)});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();sel(n);}});});
+  var d=document.getElementById('drawer'),s=document.getElementById('scrim'),last=null;
+  function openDrawer(){last=document.activeElement;d.classList.add('open');s.classList.add('open');d.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';setTimeout(function(){document.getElementById('f-name').focus()},320);}
+  function closeDrawer(){d.classList.remove('open');s.classList.remove('open');d.setAttribute('aria-hidden','true');document.body.style.overflow='';if(last)last.focus();}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',openDrawer)});
+  document.getElementById('dclose').addEventListener('click',closeDrawer);s.addEventListener('click',closeDrawer);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&d.classList.contains('open'))closeDrawer();});
+  document.getElementById('dform').addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('f-name');var em=document.getElementById('f-email');if(!n.value.trim()||!em.value.trim()){(n.value.trim()?em:n).focus();return;}document.getElementById('dname').textContent=', '+n.value.trim().split(' ')[0];document.getElementById('done').classList.add('show');this.style.display='none';});
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-marias-bread-sandwiches',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/marias-bread-sandwiches',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>
