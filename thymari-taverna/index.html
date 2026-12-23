@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Thymari | Modern Greek Taverna in Downtown Swedesboro, NJ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F8F5EE;
+  --surface:#FFFFFF;
+  --surface-alt:#EFE9DC;
+  --cobalt:#143A5C;
+  --cobalt-dark:#0E2A44;
+  --terracotta:#A85832;
+  --ink:#1B242B;
+  --muted:#5B646B;
+  --rule:#DDD4C3;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+.concept-bar{background:var(--cobalt-dark);color:#E8EEF4;font-size:12px;letter-spacing:.04em;text-align:center;padding:8px 16px}
+.header{position:sticky;top:0;z-index:40;background:rgba(248,245,238,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+.brand{display:flex;flex-direction:column;line-height:1.05}
+.brand-name{font-family:'Cormorant Garamond',Georgia,serif;font-size:32px;font-weight:700;letter-spacing:.06em;color:var(--cobalt);text-transform:uppercase}
+.brand-sub{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--terracotta);margin-top:2px}
+.nav{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:500;color:var(--ink)}
+.nav a:hover{color:var(--cobalt)}
+.header-actions{display:flex;align-items:center;gap:12px}
+.tel-link{font-size:13px;font-weight:600;color:var(--cobalt);padding:9px 14px;border:1px solid var(--cobalt);border-radius:999px;transition:.2s}
+.tel-link:hover{background:var(--cobalt);color:#fff}
+.btn-primary{background:var(--cobalt);color:#fff;border:none;border-radius:999px;padding:11px 22px;font:600 13px 'Plus Jakarta Sans',sans-serif;letter-spacing:.03em;cursor:pointer;transition:.2s}
+.btn-primary:hover{background:var(--cobalt-dark)}
+.btn-outline{background:transparent;color:var(--cobalt);border:1px solid var(--cobalt);border-radius:999px;padding:11px 22px;font:600 13px 'Plus Jakarta Sans',sans-serif;cursor:pointer;transition:.2s}
+.btn-outline:hover{background:var(--cobalt);color:#fff}
+
+.hero{padding:44px 0 36px}
+.hero-top{text-align:center;max-width:780px;margin:0 auto 30px}
+.kicker{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--terracotta);margin-bottom:10px}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;margin:0;line-height:1.12}
+.hero h1{font-size:clamp(42px,6vw,68px);color:var(--cobalt);letter-spacing:-.01em}
+.hero-lead{font-size:16px;color:var(--muted);margin:16px auto 24px;max-width:620px}
+.hero-cta{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.hero-frame{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--rule);background:var(--surface)}
+.hero-grid{display:grid;grid-template-columns:1.35fr 1fr;min-height:460px}
+.hero-main-img{width:100%;height:100%;object-fit:cover;min-height:360px}
+.hero-side{display:grid;grid-template-rows:1fr 1fr;border-left:1px solid var(--rule)}
+.hero-side img{width:100%;height:100%;object-fit:cover;max-height:240px}
+.hero-side img:first-child{border-bottom:1px solid var(--rule)}
+.hero-bar{display:grid;grid-template-columns:repeat(3,1fr);background:var(--surface);border-top:1px solid var(--rule)}
+.hero-bar-item{padding:18px 22px;border-right:1px solid var(--rule)}
+.hero-bar-item:last-child{border-right:none}
+.hero-bar-item small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin-bottom:4px}
+.hero-bar-item strong{font-size:14px;color:var(--ink);font-weight:600}
+
+.section{padding:76px 0}
+.section-alt{background:var(--surface-alt);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:36px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(34px,4.2vw,48px);color:var(--cobalt)}
+.sec-head p{max-width:460px;color:var(--muted);margin:0;font-size:15px}
+
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pillar{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:28px}
+.pillar-num{font-family:'Cormorant Garamond',serif;font-size:32px;color:var(--terracotta);font-weight:600;line-height:1;margin-bottom:12px}
+.pillar h3{font-size:24px;color:var(--cobalt);margin-bottom:10px}
+.pillar p{margin:0;font-size:14px;color:var(--muted)}
+
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.tab{background:var(--surface);border:1px solid var(--rule);color:var(--ink);border-radius:999px;padding:10px 20px;font:600 13px 'Plus Jakarta Sans',sans-serif;cursor:pointer;transition:.2s}
+.tab[aria-selected="true"]{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.panel{display:none}
+.panel.active{display:block}
+.menu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 28px}
+.dish{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.dish h4{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--cobalt);margin:0 0 4px}
+.dish p{margin:0;font-size:14px;color:var(--muted)}
+.price{font-weight:700;font-size:15px;color:var(--terracotta);white-space:nowrap;padding-top:4px}
+
+.gallery-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+.gallery-card{background:var(--surface);border:1px solid var(--rule);border-radius:14px;overflow:hidden}
+.gallery-card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gallery-card figcaption{padding:12px 14px;font-size:13px;font-weight:600;color:var(--cobalt)}
+
+.story-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:44px;align-items:center}
+.story-photos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.story-photos img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;border:1px solid var(--rule)}
+.story-photos img:last-child{margin-top:28px}
+.wine-note{margin-top:22px;padding:18px 20px;background:var(--surface);border-left:3px solid var(--terracotta);border-radius:0 12px 12px 0;font-size:14px}
+
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.review{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:26px;display:flex;flex-direction:column;justify-content:space-between}
+.review blockquote{margin:0 0 18px;font-family:'Cormorant Garamond',serif;font-size:21px;line-height:1.45;color:var(--ink)}
+.review cite{font-style:normal;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--cobalt)}
+
+.visit-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:28px}
+.visit-card{background:var(--surface);border:1px solid var(--rule);border-radius:18px;padding:32px}
+.hours-list{list-style:none;padding:0;margin:18px 0 0}
+.hours-list li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.hours-list li:last-child{border-bottom:none}
+
+.footer{background:var(--cobalt-dark);color:#D4DFE9;padding:40px 0;font-size:13px}
+.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+
+.scrim{position:fixed;inset:0;background:rgba(14,42,68,.52);opacity:0;pointer-events:none;transition:.25s;z-index:80}
+.scrim.open{opacity:1;pointer-events:auto}
+.modal{position:fixed;top:50%;left:50%;transform:translate(-50%,-46%) scale(.97);width:min(520px,calc(100vw - 32px));max-height:calc(100vh - 40px);overflow:auto;background:var(--surface);border-radius:20px;padding:30px;box-shadow:0 24px 60px rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:.25s;z-index:90}
+.modal.open{opacity:1;pointer-events:auto;transform:translate(-50%,-50%) scale(1)}
+.modal-close{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:50%;border:1px solid var(--rule);background:var(--bg);font-size:20px;cursor:pointer;color:var(--ink)}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--cobalt);margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;padding:11px 13px;border:1px solid var(--rule);border-radius:10px;font:400 14px 'Plus Jakarta Sans',sans-serif;background:var(--bg);color:var(--ink)}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fine{font-size:12px;color:var(--muted);margin:12px 0 0}
+.done{display:none;padding:20px;background:#EEF5F0;border:1px solid #B7D4BF;border-radius:12px;color:#1D472B;margin-top:12px}
+.done.show{display:block}
+
+@media (max-width:900px){
+  .nav{display:none}
+  .hero-grid,.story-grid,.visit-grid{grid-template-columns:1fr}
+  .hero-side{grid-template-rows:none;grid-template-columns:1fr 1fr;border-left:none;border-top:1px solid var(--rule)}
+  .hero-side img:first-child{border-bottom:none;border-right:1px solid var(--rule)}
+  .hero-bar,.pillars,.reviews,.menu-grid{grid-template-columns:1fr}
+  .hero-bar-item{border-right:none;border-bottom:1px solid var(--rule)}
+  .hero-bar-item:last-child{border-bottom:none}
+  .gallery-strip{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:520px){
+  .header-actions .tel-link{display:none}
+  .field-row{grid-template-columns:1fr}
+  .story-photos img:last-child{margin-top:0}
+}
+</style>
+</head>
+<body>
+<div class="concept-bar">Interactive Homepage Concept for Thymari | Prepared by Jed (Jedidiah Kudaisi)</div>
+
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top">
+      <span class="brand-name">Thymari</span>
+      <span class="brand-sub">Greek Taverna | Swedesboro, NJ</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#sourcing">Ingredients</a>
+      <a href="#menu">Menu</a>
+      <a href="#story">Chef Manos</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Hours &amp; Visit</a>
+    </nav>
+    <div class="header-actions">
+      <a class="tel-link" href="tel:8564671197">856.467.1197</a>
+      <button class="btn-primary" type="button" data-open>Reserve a Table</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-top">
+        <span class="kicker">Downtown Swedesboro | 1423 Kings Highway</span>
+        <h1>A Modern Greek Taverna Built on Aegean Tradition</h1>
+        <p class="hero-lead">Authentic Mediterranean flavors crafted by Chef Manos Kontos, trained in Crete and Thessaloniki, using imported Greek dairy, cold-pressed Sparta olive oil, and house-baked country bread.</p>
+        <div class="hero-cta">
+          <button class="btn-primary" type="button" data-open>Request a Table</button>
+          <a class="btn-outline" href="#menu">Explore the Menu</a>
+        </div>
+      </div>
+
+      <div class="hero-frame">
+        <div class="hero-grid">
+          <img class="hero-main-img" src="../assets/thymari-taverna/mezze.jpg" alt="Thymari curated Greek mezze platter with dips, dolmades, olives, and toasted pita">
+          <div class="hero-side">
+            <img src="../assets/thymari-taverna/branzino.jpg" alt="Whole grilled Greek Branzino with seasoned rice and asparagus">
+            <img src="../assets/thymari-taverna/octopus.jpg" alt="Mediterranean octopus served over velvety fava puree">
+          </div>
+        </div>
+        <div class="hero-bar">
+          <div class="hero-bar-item">
+            <small>Location</small>
+            <strong>1423 Kings Highway, Swedesboro, NJ 08085</strong>
+          </div>
+          <div class="hero-bar-item">
+            <small>Hours</small>
+            <strong>Tue to Thu 11 to 9 | Fri &amp; Sat 11 to 10 | Sun 12 to 9</strong>
+          </div>
+          <div class="hero-bar-item">
+            <small>Reservations</small>
+            <strong><a href="tel:8564671197">856.467.1197</a> | OpenTable &amp; Phone</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="sourcing">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Our Standard</span>
+          <h2>Sourced Directly From Greece</h2>
+        </div>
+        <p>Others say they use the finest ingredients. At Thymari, every plate begins with verified provenance from Greece, Iceland, New Zealand, and South Jersey.</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar">
+          <div class="pillar-num">01</div>
+          <h3>Sparta Olive Oil &amp; Greek Dairy</h3>
+          <p>We cook exclusively with first-harvest, cold-pressed extra virgin olive oil imported from Sparta, paired with authentic imported Greek yogurt, Feta, Halloumi, Kefalotiri, and Manouri.</p>
+        </article>
+        <article class="pillar">
+          <div class="pillar-num">02</div>
+          <h3>Five-Ingredient Country Bread</h3>
+          <p>Our old-fashioned Greek country bread is baked fresh in-house with imported Italian flour, using only five simple ingredients and zero sugar.</p>
+        </article>
+        <article class="pillar">
+          <div class="pillar-num">03</div>
+          <h3>Wild Seafood &amp; Organic Meats</h3>
+          <p>Every entree reflects careful sourcing: Branzino from Greece, Cod from Iceland, New Zealand lamb, and Purdue Harvestland organic chicken.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="menu">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Explore the Menu</span>
+          <h2>Plates Made for the Table</h2>
+        </div>
+        <p>Browse by course below. Share mezze and spreads across the table or settle in for slow-braised lamb shank and grilled Branzino.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Menu categories">
+        <button class="tab" role="tab" aria-selected="true" data-tab="apps">Appetizers</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="spreads">Signature Spreads</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="salads">Salads &amp; Soups</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="entrees">Entrees</button>
+      </div>
+
+      <div class="panel active" id="p-apps">
+        <div class="menu-grid">
+          <div class="dish"><div><h4>Mezze Platter</h4><p>Eggplant dip, tzatziki, spicy feta dip, hummus, dolmades, kalamata olives, gigantes, and toasted pita bread.</p></div><span class="price">$25</span></div>
+          <div class="dish"><div><h4>Octopus Over Fava</h4><p>Mediterranean octopus served over a fava puree and caramelized onions.</p></div><span class="price">$22</span></div>
+          <div class="dish"><div><h4>Lamb Lollipops</h4><p>Four grilled lamb chops served with house tzatziki.</p></div><span class="price">$22</span></div>
+          <div class="dish"><div><h4>Shrimp Saganaki</h4><p>Shrimp sauteed with feta in a seasoned tomato sauce.</p></div><span class="price">$21</span></div>
+          <div class="dish"><div><h4>Shrimp Risotto</h4><p>Sauteed shrimp folded into creamy risotto with olive oil and dry Pinot Grigio.</p></div><span class="price">$23</span></div>
+          <div class="dish"><div><h4>Calamari</h4><p>Lightly fried squid served with basil-garlic aioli.</p></div><span class="price">$20</span></div>
+          <div class="dish"><div><h4>Fried Feta</h4><p>Topped with Cretan mountain-wildflower honey and toasted sesame.</p></div><span class="price">$19</span></div>
+          <div class="dish"><div><h4>Briam</h4><p>Slow-roasted vegetables in an olive oil, lemon, and honey sauce with garlic and wild herbs.</p></div><span class="price">$19</span></div>
+          <div class="dish"><div><h4>Halloumi Cheese</h4><p>Grilled Halloumi cheese with roasted tomatoes, drizzled in basil-infused olive oil.</p></div><span class="price">$15</span></div>
+          <div class="dish"><div><h4>Spanakopita</h4><p>Buttery layers of phyllo filled with spinach and imported feta.</p></div><span class="price">$14</span></div>
+          <div class="dish"><div><h4>Greek Keftedes</h4><p>Pan-fried, seasoned meatballs served with tzatziki and toasted pita.</p></div><span class="price">$14</span></div>
+          <div class="dish"><div><h4>The Aegean Mussels</h4><p>Mussels sauteed with feta in a zesty mustard sauce.</p></div><span class="price">$19</span></div>
+        </div>
+      </div>
+
+      <div class="panel" id="p-spreads">
+        <div class="menu-grid">
+          <div class="dish"><div><h4>Tirokafteri</h4><p>Zesty whipped feta spread with Aegean warmth.</p></div><span class="price">$12</span></div>
+          <div class="dish"><div><h4>Melitzanosalata</h4><p>Smoky eggplant spread blended with parsley, garlic, roasted red peppers, and olive oil.</p></div><span class="price">$11</span></div>
+          <div class="dish"><div><h4>Hummus</h4><p>Creamy, homemade chickpea hummus finished with Sparta olive oil.</p></div><span class="price">$11</span></div>
+          <div class="dish"><div><h4>Fava</h4><p>Velvety yellow split pea puree.</p></div><span class="price">$10</span></div>
+          <div class="dish"><div><h4>Tzatziki</h4><p>Classic Greek yogurt, cucumber, fresh dill, and garlic.</p></div><span class="price">$10</span></div>
+        </div>
+      </div>
+
+      <div class="panel" id="p-salads">
+        <div class="menu-grid">
+          <div class="dish"><div><h4>Horiatiki</h4><p>Traditional Greek village salad served in a bread bowl.</p></div><span class="price">$18</span></div>
+          <div class="dish"><div><h4>Thymari Salad (Seasonal)</h4><p>Baby spinach, house-made poached pears, fresh goat cheese, cranberry, and pistachio with balsamic glaze.</p></div><span class="price">$18</span></div>
+          <div class="dish"><div><h4>Shepherd's Salad</h4><p>Mesclun greens, cherry tomatoes, grilled Manouri cheese, raisins, walnuts, and balsamic glaze.</p></div><span class="price">$17</span></div>
+          <div class="dish"><div><h4>Beet Salad</h4><p>Baby arugula, roasted beets, walnuts, herbed yogurt, and blue cheese.</p></div><span class="price">$17</span></div>
+          <div class="dish"><div><h4>Caesar Salad</h4><p>Romaine, croutons, Parmigiano, and homemade Caesar dressing. Add chicken (+$6), shrimp (+$8), or salmon (+$10).</p></div><span class="price">$13</span></div>
+          <div class="dish"><div><h4>Vegetable Veloute</h4><p>Silky-smooth puree of carrot, onion, garlic, zucchini, and potato.</p></div><span class="price">$11</span></div>
+          <div class="dish"><div><h4>Soup of the Day</h4><p>Prepared fresh daily. Please ask your server.</p></div><span class="price">$10</span></div>
+        </div>
+      </div>
+
+      <div class="panel" id="p-entrees">
+        <div class="menu-grid">
+          <div class="dish"><div><h4>Lamb Shank</h4><p>Slow-braised lamb shank served with potato puree and asparagus.</p></div><span class="price">$49</span></div>
+          <div class="dish"><div><h4>Branzino</h4><p>Imported Greek Branzino served with seasoned rice and asparagus.</p></div><span class="price">$44</span></div>
+          <div class="dish"><div><h4>Linguine Kavouri</h4><p>Linguine tossed with shrimp, crab, and pecorino in a cognac cream sauce.</p></div><span class="price">$44</span></div>
+          <div class="dish"><div><h4>Chicken Souvlaki</h4><p>Seasoned organic chicken kebabs served with tomatoes, onions, tzatziki, fries, and toasted pita.</p></div><span class="price">$29</span></div>
+          <div class="dish"><div><h4>Moussaka</h4><p>Classic baked layers of eggplant, potato, spiced ground beef, and creamy bechamel.</p></div><span class="price">$28</span></div>
+          <div class="dish"><div><h4>Anatolian Kebabs</h4><p>Beef and lamb kebabs topped with yogurt-tomato sauce, served with fries and toasted pita.</p></div><span class="price">$28</span></div>
+          <div class="dish"><div><h4>Bakaliaro</h4><p>Beer-battered Icelandic cod served with traditional skordalia potato-garlic puree.</p></div><span class="price">$27</span></div>
+          <div class="dish"><div><h4>Gyro Platter</h4><p>Choice of shaved pork or chicken gyro with tomatoes, onions, tzatziki, fries, and toasted pita. Vegan option available.</p></div><span class="price">$27</span></div>
+        </div>
+      </div>
+
+      <div class="gallery-strip">
+        <figure class="gallery-card">
+          <img src="../assets/thymari-taverna/lamb-lollipops.jpg" alt="Grilled Lamb Lollipops with tzatziki">
+          <figcaption>Lamb Lollipops ($22)</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="../assets/thymari-taverna/shrimp-saganaki.jpg" alt="Shrimp Saganaki in tomato feta sauce">
+          <figcaption>Shrimp Saganaki ($21)</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="../assets/thymari-taverna/moussaka.jpg" alt="Baked Greek Moussaka">
+          <figcaption>Classic Moussaka ($28)</figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="../assets/thymari-taverna/baklava.jpg" alt="House Greek Baklava">
+          <figcaption>Traditional Baklava</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="story">
+    <div class="wrap story-grid">
+      <div class="story-photos">
+        <img src="../assets/thymari-taverna/lamb-shank.jpg" alt="Slow-braised Lamb Shank at Thymari">
+        <img src="../assets/thymari-taverna/fried-feta.jpg" alt="Fried Feta drizzled with Cretan wildflower honey">
+      </div>
+      <div>
+        <span class="kicker">The Kitchen</span>
+        <h2 style="font-size:clamp(34px,4.2vw,48px);color:var(--cobalt);margin-bottom:16px">Crafted by Chef Manos Kontos</h2>
+        <p style="color:var(--muted);margin:0 0 14px">Trained in Crete and Thessaloniki, Greece, Chef Manos Kontos brings decades of Mediterranean culinary craft to Kings Highway in Swedesboro. Every dish honors Greek hospitality: generous plates, bright herbs, and an atmosphere where tradition, flavor, and family come together.</p>
+        <p style="color:var(--muted);margin:0">Whether you are visiting for a relaxed weeknight dinner or celebrating with friends over mezze and seafood, our dining room is designed to feel warm, unhurried, and welcoming.</p>
+        <div class="wine-note">
+          <strong style="color:var(--cobalt);display:block;margin-bottom:4px">Local Wine Partnership</strong>
+          All wines poured at Thymari come from Kennedy Cellars in Hammonton, New Jersey, thoughtfully paired with our Greek menu.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Guest Words</span>
+          <h2>Loved Across South Jersey</h2>
+        </div>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <blockquote>"The food is authentic, flavorful and the atmosphere is lovely. The family that owns it is so friendly and you can tell that a lot of care went into creating their menu."</blockquote>
+          <cite>Caitlin Riccardi</cite>
+        </article>
+        <article class="review">
+          <blockquote>"This is the 3rd time I have been here and each time has been outstanding in all aspects! The ambience is refreshingly clean, simple, modern and so Mediterranean I feel I am not in South Jersey!"</blockquote>
+          <cite>Beth Timberman</cite>
+        </article>
+        <article class="review">
+          <blockquote>"From the unique plates to the flatware, every detail was thought out, and it shows. If I could give it 10 stars, I would. Every bite of every dish was delicious."</blockquote>
+          <cite>Andrea V.</cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="visit">
+    <div class="wrap visit-grid">
+      <div class="visit-card">
+        <span class="kicker">Visit Swedesboro</span>
+        <h2 style="font-size:36px;color:var(--cobalt)">Hours &amp; Dining Room</h2>
+        <ul class="hours-list">
+          <li><span>Tuesday through Thursday</span><strong>11:00 AM to 9:00 PM</strong></li>
+          <li><span>Friday &amp; Saturday</span><strong>11:00 AM to 10:00 PM</strong></li>
+          <li><span>Sunday</span><strong>12:00 PM to 9:00 PM</strong></li>
+          <li><span>Monday</span><strong>Closed</strong></li>
+        </ul>
+      </div>
+      <div class="visit-card">
+        <span class="kicker">Reservations &amp; Contact</span>
+        <h2 style="font-size:36px;color:var(--cobalt)">Join Us for Dinner</h2>
+        <p style="color:var(--muted);margin:14px 0 20px">1423 Kings Highway, Swedesboro, NJ 08085<br>Phone Reservations: <a href="tel:8564671197" style="color:var(--cobalt);font-weight:700">856.467.1197</a><br>Email: <a href="mailto:thymari@icloud.com" style="color:var(--cobalt);font-weight:600">thymari@icloud.com</a></p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn-primary" type="button" data-open>Request a Reservation</button>
+          <a class="btn-outline" href="tel:8564671197">Call 856.467.1197</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>Thymari | 1423 Kings Highway, Swedesboro, NJ 08085 | 856.467.1197</span>
+    <span>Homepage concept preview built by Jed (Jedidiah Kudaisi)</span>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle" aria-hidden="true">
+  <button class="modal-close" id="mclose" aria-label="Close reservation dialog">&times;</button>
+  <span class="kicker">Table Request</span>
+  <h2 id="mtitle" style="font-size:34px;color:var(--cobalt);margin-bottom:6px">Reserve at Thymari</h2>
+  <p style="color:var(--muted);font-size:14px;margin:0 0 18px">Preview how guests could request a dinner table or small group celebration right from the homepage.</p>
+  <form id="rform" novalidate>
+    <div class="field"><label for="r-name">Name</label><input id="r-name" required placeholder="Your full name"></div>
+    <div class="field-row">
+      <div class="field"><label for="r-phone">Phone</label><input id="r-phone" type="tel" required placeholder="(856) 555-0142"></div>
+      <div class="field"><label for="r-guests">Party Size</label><select id="r-guests"><option>2 Guests</option><option>4 Guests</option><option>6 Guests</option><option>8+ Group Table</option></select></div>
+    </div>
+    <div class="field-row">
+      <div class="field"><label for="r-date">Preferred Date</label><input id="r-date" type="date"></div>
+      <div class="field"><label for="r-time">Time</label><select id="r-time"><option>5:30 PM</option><option>6:30 PM</option><option>7:30 PM</option><option>8:15 PM</option></select></div>
+    </div>
+    <div class="field"><label for="r-notes">Notes or Dietary Requests</label><textarea id="r-notes" rows="2" placeholder="Anniversary, patio preference, allergies"></textarea></div>
+    <button class="btn-primary" type="submit" style="width:100%">Preview Table Request</button>
+    <p class="fine">Note: this is an interactive homepage concept by Jed and does not submit a live booking. To book directly with Thymari, call 856.467.1197.</p>
+  </form>
+  <div class="done" id="rdone" role="status">
+    <strong>Request previewed<span id="rwho"></span>!</strong>
+    <p style="margin:6px 0 0;font-size:14px">Nothing was sent. On the live site, this can connect directly to OpenTable or thymari@icloud.com.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  function selectTab(t){
+    tabs.forEach(function(x){
+      var on=x===t;
+      x.setAttribute('aria-selected',on?'true':'false');
+      document.getElementById('p-'+x.dataset.tab).classList.toggle('active',on);
+    });
+  }
+  tabs.forEach(function(t){t.addEventListener('click',function(){selectTab(t)});});
+
+  var modal=document.getElementById('modal'),scrim=document.getElementById('scrim'),last=null;
+  function openM(){last=document.activeElement;modal.classList.add('open');scrim.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';setTimeout(function(){document.getElementById('r-name').focus()},150);}
+  function closeM(){modal.classList.remove('open');scrim.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';if(last)last.focus();}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',openM)});
+  document.getElementById('mclose').addEventListener('click',closeM);
+  scrim.addEventListener('click',closeM);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))closeM();});
+  document.getElementById('rform').addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=document.getElementById('r-name'),p=document.getElementById('r-phone');
+    if(!n.value.trim()||!p.value.trim()){(n.value.trim()?p:n).focus();return;}
+    document.getElementById('rwho').textContent=', '+n.value.trim().split(' ')[0];
+    document.getElementById('rdone').classList.add('show');
+    this.style.display='none';
+  });
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-thymari-taverna',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/thymari-taverna',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>

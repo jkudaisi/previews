@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Joey-Lynn's Flowers | Handcrafted Florist in Haddon Township &amp; Haddonfield, NJ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#FAF6F1;
+  --paper:#FFFFFF;
+  --blush:#F3E6E3;
+  --spruce:#24382F;
+  --spruce-deep:#192922;
+  --rose:#A85C68;
+  --ink:#23211F;
+  --muted:#635D57;
+  --line:#E3D7CB;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+
+.top-note{background:var(--spruce);color:#F3EFE9;font-size:12px;text-align:center;padding:9px 16px;letter-spacing:.03em}
+.top-note a{text-decoration:underline;font-weight:600}
+
+.nav-bar{position:sticky;top:0;z-index:40;background:rgba(250,246,241,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+.logo{font-family:'Playfair Display',Georgia,serif;font-size:25px;font-weight:600;color:var(--spruce)}
+.logo span{display:block;font-family:'DM Sans',sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose);margin-top:2px}
+.nav-links{display:flex;gap:26px;font-size:14px;font-weight:500}
+.nav-links a:hover{color:var(--rose)}
+.btn-spruce{background:var(--spruce);color:#fff;border:none;border-radius:6px;padding:12px 22px;font:600 13px 'DM Sans',sans-serif;letter-spacing:.04em;cursor:pointer;transition:.2s}
+.btn-spruce:hover{background:var(--spruce-deep)}
+.btn-ghost{background:transparent;color:var(--spruce);border:1px solid var(--spruce);border-radius:6px;padding:11px 20px;font:600 13px 'DM Sans',sans-serif;cursor:pointer;transition:.2s}
+.btn-ghost:hover{background:var(--spruce);color:#fff}
+
+.hero{padding:44px 0 64px}
+.hero-split{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.hero-media{position:relative}
+.hero-photo{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:180px 180px 16px 16px;border:1px solid var(--line)}
+.hero-badge{position:absolute;bottom:22px;right:-14px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 20px;box-shadow:0 16px 36px rgba(36,56,47,.1);max-width:230px}
+.hero-badge strong{display:block;font-family:'Playfair Display',serif;font-size:20px;color:var(--spruce)}
+.hero-badge span{font-size:12px;color:var(--muted)}
+.eyebrow{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--rose);margin-bottom:12px}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:600;margin:0;line-height:1.15;color:var(--spruce)}
+.hero h1{font-size:clamp(38px,5vw,60px)}
+.hero h1 em{font-style:italic;color:var(--rose);font-weight:500}
+.hero-copy{font-size:16px;color:var(--muted);margin:18px 0 26px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.hero-meta{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;padding-top:22px;border-top:1px solid var(--line);font-size:13px}
+.hero-meta b{display:block;color:var(--spruce);font-size:12px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:2px}
+
+.towns-strip{background:var(--spruce);color:#EFECE6;padding:18px 0}
+.towns-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:13px}
+.towns-label{font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#DFB9BF;white-space:nowrap}
+.towns-list{color:#E4E8E5}
+
+.section{padding:76px 0}
+.section-blush{background:var(--blush);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-center{text-align:center;max-width:680px;margin:0 auto 36px}
+.sec-center h2{font-size:clamp(32px,4vw,46px);margin-bottom:10px}
+.sec-center p{margin:0;color:var(--muted)}
+
+.filter-tabs{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:32px}
+.ftab{background:var(--paper);border:1px solid var(--line);color:var(--spruce);padding:10px 20px;border-radius:999px;font:600 13px 'DM Sans',sans-serif;cursor:pointer;transition:.2s}
+.ftab[aria-selected="true"]{background:var(--spruce);border-color:var(--spruce);color:#fff}
+
+.catalog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card.hidden{display:none}
+.card-img-wrap{position:relative;aspect-ratio:1/1;overflow:hidden;background:#F4EFE9}
+.card-img-wrap img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .card-img-wrap img{transform:scale(1.03)}
+.tag{position:absolute;top:12px;left:12px;background:rgba(255,255,255,.94);color:var(--spruce);font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px}
+.card-body{padding:18px 20px 22px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:21px;margin-bottom:6px}
+.card-body p{font-size:13px;color:var(--muted);margin:0 0 16px;flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;padding-top:12px;border-top:1px solid var(--line)}
+.card-price{font-size:17px;font-weight:700;color:var(--rose)}
+.card-btn{background:none;border:none;color:var(--spruce);font:700 13px 'DM Sans',sans-serif;cursor:pointer;text-decoration:underline;padding:0}
+
+.story-wrap{display:grid;grid-template-columns:1.15fr .95fr;gap:48px;align-items:center}
+.story-letter{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:38px}
+.story-letter p{color:var(--muted);font-size:15px;margin:0 0 14px}
+.signature{font-family:'Playfair Display',serif;font-style:italic;font-size:24px;color:var(--spruce);margin-top:16px}
+.story-stack{display:grid;gap:18px}
+.story-stack img{width:100%;border-radius:14px;border:1px solid var(--line);object-fit:cover}
+
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:28px}
+.step-k{font-family:'Playfair Display',serif;font-style:italic;font-size:28px;color:var(--rose);margin-bottom:8px}
+.step h3{font-size:22px;margin-bottom:8px}
+.step p{margin:0;font-size:14px;color:var(--muted)}
+
+.delivery-box{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:36px;display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
+.town-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{background:var(--ivory);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:12px;font-weight:600;color:var(--spruce)}
+
+.footer{background:var(--spruce-deep);color:#DCE3DE;padding:38px 0;font-size:13px}
+.footer-flex{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+
+.scrim{position:fixed;inset:0;background:rgba(25,41,34,.48);opacity:0;pointer-events:none;transition:.25s;z-index:80}
+.scrim.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100vh;width:min(440px,100vw);background:var(--paper);padding:32px 28px;overflow:auto;transform:translateX(100%);transition:.3s;z-index:90;box-shadow:-12px 0 40px rgba(0,0,0,.15)}
+.drawer.open{transform:translateX(0)}
+.dclose{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--ivory);font-size:20px;cursor:pointer}
+.fgrp{margin-bottom:14px}
+.fgrp label{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--spruce);margin-bottom:6px}
+.fgrp input,.fgrp select,.fgrp textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:8px;font:400 14px 'DM Sans',sans-serif;background:var(--ivory)}
+.done{display:none;padding:18px;background:#EEF5F0;border:1px solid #B6D3BE;border-radius:10px;color:#1F452B;margin-top:14px}
+.done.show{display:block}
+
+@media (max-width:960px){
+  .nav-links{display:none}
+  .hero-split,.story-wrap,.delivery-box{grid-template-columns:1fr}
+  .hero-badge{right:14px}
+  .catalog-grid,.steps{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:600px){
+  .catalog-grid,.steps,.hero-meta{grid-template-columns:1fr}
+  .story-letter{padding:24px}
+}
+</style>
+</head>
+<body>
+<div class="top-note">Homepage Concept for Joey-Lynn's Flowers | Same-Day South Jersey Delivery | Call Joey-Lynn Directly: <a href="tel:8563081345">(856) 308-1345</a></div>
+
+<header class="nav-bar">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top">Joey-Lynn's Flowers<span>Haddon Township &amp; Haddonfield | Est. 1995</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#arrangements">Arrangements</a>
+      <a href="#story">Joey-Lynn's Story</a>
+      <a href="#delivery">Delivery Areas</a>
+      <a href="#how">Ordering</a>
+    </nav>
+    <button class="btn-spruce" type="button" data-open>Custom Bouquet Inquiry</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-split">
+      <div class="hero-media">
+        <img class="hero-photo" src="../assets/joey-lynns-flowers/editorial-3.jpg" alt="Lush romantic floral bouquet designed by Joey-Lynn's Flowers">
+        <div class="hero-badge">
+          <strong>31 Years of Floristry</strong>
+          <span>Personally designed by Joey-Lynn Mannino since 1995.</span>
+        </div>
+      </div>
+      <div>
+        <span class="eyebrow">Haddon Township &amp; Haddonfield Florist</span>
+        <h1>Wildly Refined. <em>Beautifully Unbound.</em></h1>
+        <p class="hero-copy">Lush garden roses, clouds of hydrangea, elegant orchids, and fragrant seasonal stems arranged by hand like a painter's canvas. Same-day delivery across South Jersey, seven days a week.</p>
+        <div class="hero-btns">
+          <a class="btn-spruce" href="#arrangements">Browse Signature Blooms</a>
+          <a class="btn-ghost" href="tel:8563081345">Call (856) 308-1345</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>Hours</b>Monday through Sunday, 9:00 AM to 6:00 PM</div>
+          <div><b>Direct Studio Line</b>(856) 308-1345 | joeylynnleonelli@gmail.com</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="towns-strip">
+    <div class="wrap towns-inner">
+      <span class="towns-label">Same-Day Delivery</span>
+      <span class="towns-list">Haddon Township &middot; Haddonfield &middot; Cherry Hill &middot; Collingswood &middot; Moorestown &middot; Haddon Heights &middot; Marlton &middot; Voorhees &middot; Merchantville</span>
+    </div>
+  </div>
+
+  <section class="section" id="arrangements">
+    <div class="wrap">
+      <div class="sec-center">
+        <span class="eyebrow">Signature Collection</span>
+        <h2>Handcrafted Arrangements</h2>
+        <p>Every piece is designed to order with fresh market stems, ribbons, and finishing touches that never feel ordinary.</p>
+      </div>
+
+      <div class="filter-tabs" role="tablist" aria-label="Arrangement categories">
+        <button class="ftab" role="tab" aria-selected="true" data-cat="all">All Signature Designs</button>
+        <button class="ftab" role="tab" aria-selected="false" data-cat="bestseller">Best Sellers</button>
+        <button class="ftab" role="tab" aria-selected="false" data-cat="orchids">Orchids &amp; Luxury Boxes</button>
+        <button class="ftab" role="tab" aria-selected="false" data-cat="seasonal">Holiday &amp; Seasonal</button>
+      </div>
+
+      <div class="catalog-grid">
+        <article class="card" data-tags="all bestseller seasonal">
+          <div class="card-img-wrap">
+            <img src="../assets/joey-lynns-flowers/bouquet-1.jpg" alt="Pretty In Bloom seasonal floral bouquet">
+            <span class="tag">Best Seller</span>
+          </div>
+          <div class="card-body">
+            <h3>Pretty In Bloom</h3>
+            <p>Bright and cheerful seasonal bouquet handcrafted for same-day Haddonfield and South Jersey delivery.</p>
+            <div class="card-foot"><span class="card-price">$129.95</span><button class="card-btn" type="button" data-open data-item="Pretty In Bloom ($129.95)">Request this design</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="all seasonal">
+          <div class="card-img-wrap">
+            <img src="../assets/joey-lynns-flowers/bouquet-2.jpg" alt="Happy Holiday Red Rose Bouquet">
+            <span class="tag">Same-Day</span>
+          </div>
+          <div class="card-body">
+            <h3>Happy Holiday Red Rose Bouquet</h3>
+            <p>Velvety red roses paired with lush seasonal greenery and festive accents.</p>
+            <div class="card-foot"><span class="card-price">$99.95</span><button class="card-btn" type="button" data-open data-item="Happy Holiday Red Rose Bouquet ($99.95)">Request this design</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="all bestseller">
+          <div class="card-img-wrap">
+            <img src="../assets/joey-lynns-flowers/bouquet-3.jpg" alt="Pretty Pink Bouquet">
+            <span class="tag">Best Seller</span>
+          </div>
+          <div class="card-body">
+            <h3>Pretty Pink Bouquet</h3>
+            <p>Soft blush and rose tones layered for birthdays, thank-yous, and romantic surprises.</p>
+            <div class="card-foot"><span class="card-price">$89.95</span><button class="card-btn" type="button" data-open data-item="Pretty Pink Bouquet ($89.95)">Request this design</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="all bestseller orchids">
+          <div class="card-img-wrap">
+            <img src="../assets/joey-lynns-flowers/bouquet-4.jpg" alt="Enchanted Violet Orchid and Rose Bouquet">
+            <span class="tag">Best Seller</span>
+          </div>
+          <div class="card-body">
+            <h3>Enchanted Violet Orchid &amp; Rose</h3>
+            <p>Dramatic violet orchids nestled with lush garden roses for an unforgettable statement.</p>
+            <div class="card-foot"><span class="card-price">$159.95</span><button class="card-btn" type="button" data-open data-item="Enchanted Violet Orchid & Rose ($159.95)">Request this design</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="all bestseller orchids">
+          <div class="card-img-wrap">
+            <img src="../assets/joey-lynns-flowers/bouquet-5.jpg" alt="Blush and Orchid Elegance bouquet">
+            <span class="tag">Best Seller</span>
+          </div>
+          <div class="card-body">
+            <h3>Blush &amp; Orchid Elegance</h3>
+            <p>Pink roses and cascading orchids curated for Cherry Hill and Haddonfield celebrations.</p>
+            <div class="card-foot"><span class="card-price">$129.95</span><button class="card-btn" type="button" data-open data-item="Blush & Orchid Elegance ($129.95)">Request this design</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="all orchids">
+          <div class="card-img-wrap">
+            <img src="../assets/joey-lynns-flowers/bouquet-6.jpg" alt="Blush Blossoms Rose Velvet Flower Box">
+            <span class="tag">Next-Day</span>
+          </div>
+          <div class="card-body">
+            <h3>Blush Blossoms Rose Velvet Box</h3>
+            <p>Abundant blush roses styled in a keepsake velvet hatbox for milestone gifting.</p>
+            <div class="card-foot"><span class="card-price">$169.95</span><button class="card-btn" type="button" data-open data-item="Blush Blossoms Rose Velvet Box ($169.95)">Request this design</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-blush" id="story">
+    <div class="wrap story-wrap">
+      <div class="story-letter">
+        <span class="eyebrow">Meet Joey-Lynn Mannino</span>
+        <h2 style="font-size:clamp(30px,3.8vw,42px);margin-bottom:18px">Three Decades of Floral Artistry</h2>
+        <p>For 31 years, flowers have been my art, my work, and one of the great loves of my life. I began Joey-Lynn's Flowers in 1995, and over the years my work has evolved into a style that is unmistakably my own: lush, romantic, whimsical, and wonderfully abundant.</p>
+        <p>I approach flowers the way an artist approaches a canvas, layering color, texture, movement, and unexpected details until an arrangement feels complete. Garden roses opening into layers of petals, clouds of hydrangea, elegant orchids, fragrant stock, textured wraps, and beautiful vessels turn stems into something almost magical.</p>
+        <p>Through all those years, one thing has never changed: every arrangement still matters to me. I don't believe beautiful flowers should feel ordinary. I want them to feel romantic, unexpected, and a little extravagant.</p>
+        <div class="signature">Wildly Refined. Beautifully Unbound. Joey-Lynn</div>
+      </div>
+      <div class="story-stack">
+        <img src="../assets/joey-lynns-flowers/editorial-1.jpg" alt="Bespoke floral studio work by Joey-Lynn's Flowers" style="aspect-ratio:3/2">
+        <img src="../assets/joey-lynns-flowers/editorial-2.jpg" alt="Abundant seasonal floral arrangement in South Jersey" style="aspect-ratio:16/10">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="sec-center">
+        <span class="eyebrow">How It Works</span>
+        <h2>From Our Bench to Their Doorstep</h2>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="step-k">Step 01</div>
+          <h3>Pick a Style or Call Direct</h3>
+          <p>Choose from our signature collection or call Joey-Lynn directly at (856) 308-1345 for a custom palette and vessel.</p>
+        </article>
+        <article class="step">
+          <div class="step-k">Step 02</div>
+          <h3>Designed Personally by Hand</h3>
+          <p>No boxed warehouse stems. Every bouquet is layered with fresh garden blooms, ribbons, and finishing touches.</p>
+        </article>
+        <article class="step">
+          <div class="step-k">Step 03</div>
+          <h3>Hand-Delivered Across South Jersey</h3>
+          <p>Same-day local delivery seven days a week (Mon through Sun, 9:00 AM to 6:00 PM) throughout Camden and Burlington counties.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-blush" id="delivery">
+    <div class="wrap">
+      <div class="delivery-box">
+        <div>
+          <span class="eyebrow">Local Delivery Coverage</span>
+          <h2 style="font-size:36px;margin-bottom:10px">Delivering Daily Throughout South Jersey</h2>
+          <p style="color:var(--muted);margin:0">Serving Haddon Township, Haddonfield, Cherry Hill, and surrounding communities with personal care.</p>
+          <div class="town-chips">
+            <span class="chip">Haddon Township</span><span class="chip">Haddonfield</span><span class="chip">Cherry Hill</span><span class="chip">Collingswood</span><span class="chip">Moorestown</span><span class="chip">Haddon Heights</span><span class="chip">Audubon</span><span class="chip">Oaklyn</span><span class="chip">Marlton</span><span class="chip">Mount Laurel</span><span class="chip">Voorhees</span><span class="chip">Merchantville</span><span class="chip">Riverton</span><span class="chip">Maple Shade</span>
+          </div>
+        </div>
+        <div style="background:var(--ivory);border:1px solid var(--line);border-radius:14px;padding:24px">
+          <h3 style="font-size:24px;margin-bottom:10px">Need Flowers Today?</h3>
+          <p style="font-size:14px;color:var(--muted);margin:0 0 18px">Open Monday through Sunday, 9:00 AM to 6:00 PM. Reach Joey-Lynn directly for custom bouquets, milestones, or sympathy pieces.</p>
+          <div style="display:flex;flex-direction:column;gap:10px">
+            <a class="btn-spruce" href="tel:8563081345" style="text-align:center">Call (856) 308-1345</a>
+            <button class="btn-ghost" type="button" data-open>Start Custom Order Inquiry</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-flex">
+    <span>Joey-Lynn's Flowers | Haddon Township &amp; Haddonfield, NJ | (856) 308-1345</span>
+    <span>Homepage concept preview built by Jed (Jedidiah Kudaisi)</span>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dtitle" aria-hidden="true">
+  <button class="dclose" id="dclose" aria-label="Close inquiry drawer">&times;</button>
+  <span class="eyebrow">Custom Floral Request</span>
+  <h2 id="dtitle" style="font-size:32px;margin-bottom:8px">Design Something Special</h2>
+  <p style="font-size:14px;color:var(--muted);margin:0 0 18px">Share the occasion, color palette, and delivery town.</p>
+  <form id="dform" novalidate>
+    <div class="fgrp"><label for="j-name">Your Name</label><input id="j-name" required placeholder="Full name"></div>
+    <div class="fgrp"><label for="j-phone">Phone or Email</label><input id="j-phone" required placeholder="(856) 555-0199 or email"></div>
+    <div class="fgrp"><label for="j-item">Arrangement or Occasion</label><input id="j-item" placeholder="Designer's Choice, Anniversary, Holiday"></div>
+    <div class="fgrp"><label for="j-town">Delivery Town</label><select id="j-town"><option>Haddonfield</option><option>Haddon Township</option><option>Cherry Hill</option><option>Collingswood</option><option>Moorestown</option><option>Marlton / Voorhees</option><option>Other South Jersey Town</option></select></div>
+    <div class="fgrp"><label for="j-notes">Colors, Flowers, or Card Message</label><textarea id="j-notes" rows="3" placeholder="Garden roses, blush tones, delivery date"></textarea></div>
+    <button class="btn-spruce" type="submit" style="width:100%">Preview Custom Inquiry</button>
+    <p style="font-size:12px;color:var(--muted);margin:12px 0 0">Note: this is an interactive homepage concept by Jed and does not send a live order. To reach Joey-Lynn directly, call (856) 308-1345.</p>
+  </form>
+  <div class="done" id="jdone" role="status">
+    <strong>Inquiry previewed<span id="jwho"></span>!</strong>
+    <p style="margin:6px 0 0;font-size:13px">Nothing was submitted. On your live site, this can route straight to joeylynnleonelli@gmail.com or your online checkout.</p>
+  </div>
+</aside>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  var cards=[].slice.call(document.querySelectorAll('.card'));
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      var cat=t.dataset.cat;
+      tabs.forEach(function(x){x.setAttribute('aria-selected',x===t?'true':'false');});
+      cards.forEach(function(c){
+        var tags=(c.dataset.tags||'').split(' ');
+        c.classList.toggle('hidden',cat!=='all'&&tags.indexOf(cat)===-1);
+      });
+    });
+  });
+
+  var drawer=document.getElementById('drawer'),scrim=document.getElementById('scrim'),last=null;
+  function openD(item){
+    last=document.activeElement;
+    if(item){document.getElementById('j-item').value=item;}
+    drawer.classList.add('open');scrim.classList.add('open');drawer.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+    setTimeout(function(){document.getElementById('j-name').focus()},220);
+  }
+  function closeD(){drawer.classList.remove('open');scrim.classList.remove('open');drawer.setAttribute('aria-hidden','true');document.body.style.overflow='';if(last)last.focus();}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){openD(b.dataset.item||'')})});
+  document.getElementById('dclose').addEventListener('click',closeD);scrim.addEventListener('click',closeD);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&drawer.classList.contains('open'))closeD();});
+  document.getElementById('dform').addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=document.getElementById('j-name'),p=document.getElementById('j-phone');
+    if(!n.value.trim()||!p.value.trim()){(n.value.trim()?p:n).focus();return;}
+    document.getElementById('jwho').textContent=', '+n.value.trim().split(' ')[0];
+    document.getElementById('jdone').classList.add('show');
+    this.style.display='none';
+  });
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-joey-lynns-flowers',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/joey-lynns-flowers',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>

@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Pilates Soul Studio | Cherry Hill, NJ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#F4F1EA;
+  --oat:#E9E3D7;
+  --card:#FFFFFF;
+  --forest:#2B362E;
+  --sage:#6F8068;
+  --ink:#1E2420;
+  --muted:#5B635D;
+  --border:#DBD4C6;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);font-family:'Inter',system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+
+.banner{background:var(--forest);color:#E5EAE6;font-size:12px;text-align:center;padding:8px 16px;letter-spacing:.03em}
+.topbar{position:sticky;top:0;z-index:40;background:rgba(244,241,234,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px 0}
+.wordmark{font-family:'Instrument Serif',Georgia,serif;font-size:28px;color:var(--forest);letter-spacing:.01em}
+.wordmark small{font-family:'Inter',sans-serif;font-size:11px;color:var(--sage);text-transform:uppercase;letter-spacing:.14em;margin-left:10px;font-weight:600}
+.menu-nav{display:flex;gap:26px;font-size:13px;font-weight:500;color:var(--muted)}
+.menu-nav a:hover{color:var(--forest)}
+.top-right{display:flex;align-items:center;gap:12px}
+.phone-pill{font-size:13px;font-weight:600;color:var(--forest);padding:9px 14px;border-radius:999px;border:1px solid var(--border);background:var(--card)}
+.btn{background:var(--forest);color:#fff;border:none;border-radius:999px;padding:11px 22px;font:600 13px 'Inter',sans-serif;cursor:pointer;transition:.2s}
+.btn:hover{background:#1F2822}
+.btn-soft{background:var(--card);color:var(--forest);border:1px solid var(--forest);border-radius:999px;padding:10px 20px;font:600 13px 'Inter',sans-serif;cursor:pointer;transition:.2s}
+.btn-soft:hover{background:var(--forest);color:#fff}
+
+.hero{padding:52px 0 64px}
+.hero-layout{display:grid;grid-template-columns:1fr 1.15fr;gap:44px;align-items:center}
+.pill-tag{display:inline-flex;align-items:center;gap:8px;background:var(--oat);color:var(--forest);border:1px solid var(--border);border-radius:999px;padding:6px 14px;font-size:12px;font-weight:600;margin-bottom:18px}
+h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;margin:0;line-height:1.1;color:var(--forest)}
+.hero h1{font-size:clamp(44px,5.6vw,68px)}
+.hero h1 em{font-style:italic;color:var(--sage)}
+.hero p{color:var(--muted);font-size:16px;margin:18px 0 28px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap;padding-top:22px;border-top:1px solid var(--border)}
+.stat strong{display:block;font-family:'Instrument Serif',serif;font-size:28px;color:var(--forest);line-height:1}
+.stat span{font-size:12px;color:var(--muted)}
+.hero-img-card{border-radius:22px;overflow:hidden;border:1px solid var(--border);background:var(--card);padding:10px}
+.hero-img-card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+
+.section{padding:76px 0}
+.section-oat{background:var(--oat);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.sec-head{max-width:680px;margin-bottom:36px}
+.kicker{display:block;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--sage);margin-bottom:10px}
+.sec-head h2{font-size:clamp(34px,4.4vw,50px);margin-bottom:10px}
+.sec-head p{margin:0;color:var(--muted);font-size:15px}
+
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.benefit{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px}
+.benefit h3{font-size:28px;margin-bottom:10px}
+.benefit p{margin:0;font-size:14px;color:var(--muted)}
+
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.tab{background:var(--card);border:1px solid var(--border);color:var(--forest);border-radius:999px;padding:10px 20px;font:600 13px 'Inter',sans-serif;cursor:pointer;transition:.2s}
+.tab[aria-selected="true"]{background:var(--forest);border-color:var(--forest);color:#fff}
+.panel{display:none}
+.panel.active{display:block}
+.rates-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.rate-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px;display:flex;flex-direction:column;justify-content:space-between}
+.rate-card.featured{border-color:var(--forest);box-shadow:0 12px 30px rgba(43,54,46,.08)}
+.rate-label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--sage);margin-bottom:10px}
+.rate-price{font-family:'Instrument Serif',serif;font-size:44px;color:var(--forest);line-height:1;margin-bottom:8px}
+.rate-sub{font-size:13px;color:var(--muted);margin-bottom:18px}
+
+.levels{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+.level{background:var(--sand);border:1px solid var(--border);border-radius:14px;padding:20px}
+.level strong{display:block;font-size:15px;color:var(--forest);margin-bottom:4px}
+.level span{font-size:13px;color:var(--muted)}
+
+.about-grid{display:grid;grid-template-columns:.9fr 1.15fr;gap:48px;align-items:center}
+.about-img{border-radius:20px;overflow:hidden;border:1px solid var(--border)}
+.about-img img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.cred-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.cred{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:7px 14px;font-size:12px;font-weight:600;color:var(--forest)}
+
+.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.story{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:28px;display:flex;flex-direction:column;justify-content:space-between}
+.story blockquote{margin:0 0 18px;font-family:'Instrument Serif',serif;font-size:25px;line-height:1.3;color:var(--forest)}
+.story cite{font-style:normal;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--sage)}
+
+.studio-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+.box{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:32px}
+.policy-list{margin:14px 0 0;padding-left:18px;color:var(--muted);font-size:14px}
+.policy-list li{margin-bottom:8px}
+
+.footer{background:var(--forest);color:#D5DDD7;padding:38px 0;font-size:13px}
+.footer-row{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+
+.scrim{position:fixed;inset:0;background:rgba(30,36,32,.5);opacity:0;pointer-events:none;transition:.25s;z-index:80}
+.scrim.open{opacity:1;pointer-events:auto}
+.modal{position:fixed;top:50%;left:50%;transform:translate(-50%,-46%) scale(.97);width:min(500px,calc(100vw - 32px));max-height:calc(100vh - 40px);overflow:auto;background:var(--card);border-radius:20px;padding:30px;opacity:0;pointer-events:none;transition:.25s;z-index:90;box-shadow:0 24px 60px rgba(0,0,0,.2)}
+.modal.open{opacity:1;pointer-events:auto;transform:translate(-50%,-50%) scale(1)}
+.mclose{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:50%;border:1px solid var(--border);background:var(--sand);font-size:20px;cursor:pointer}
+.fg{margin-bottom:14px}
+.fg label{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--forest);margin-bottom:6px}
+.fg input,.fg select,.fg textarea{width:100%;padding:11px 12px;border:1px solid var(--border);border-radius:10px;font:400 14px 'Inter',sans-serif;background:var(--sand)}
+.done{display:none;padding:18px;background:#EDF5EE;border:1px solid #B5D2BA;border-radius:12px;color:#1D4428;margin-top:12px}
+.done.show{display:block}
+
+@media (max-width:960px){
+  .menu-nav{display:none}
+  .hero-layout,.about-grid,.studio-grid{grid-template-columns:1fr}
+  .rates-grid{grid-template-columns:repeat(2,1fr)}
+  .benefits,.levels,.stories{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  .phone-pill{display:none}
+  .rates-grid{grid-template-columns:1fr}
+  .wordmark small{display:none}
+}
+</style>
+</head>
+<body>
+<div class="banner">Homepage Concept for Pilates Soul Studio | Prepared by Jed (Jedidiah Kudaisi)</div>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="wordmark" href="#top">Pilates Soul Studio<small>Cherry Hill, NJ</small></a>
+    <nav class="menu-nav" aria-label="Primary">
+      <a href="#benefits">Philosophy</a>
+      <a href="#pricing">Classes &amp; Pricing</a>
+      <a href="#angela">Meet Angela</a>
+      <a href="#community">Stories</a>
+      <a href="#studio">Location</a>
+    </nav>
+    <div class="top-right">
+      <a class="phone-pill" href="tel:8562646097">856.264.6097</a>
+      <button class="btn" type="button" data-open>Book Free Intro</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-layout">
+      <div>
+        <span class="pill-tag">Free Intro Class for All New Pilates Students</span>
+        <h1>Where Mind and Body <em>Collide.</em></h1>
+        <p>Individualized one-on-one training and small group Pilates Equipment, Mat, TRX, Barre, and Yoga sessions at 226 Haddonfield Rd, Floor 2 in Cherry Hill.</p>
+        <div class="hero-actions">
+          <button class="btn" type="button" data-open>Schedule Your Free Intro</button>
+          <a class="btn-soft" href="#pricing">View Class Packages</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>1:1 &amp; Small Group</strong><span>Tailored to your body</span></div>
+          <div class="stat"><strong>Pay-As-You-Go</strong><span>No locked memberships</span></div>
+          <div class="stat"><strong>Polestar Certified</strong><span>Led by Angela Suter</span></div>
+        </div>
+      </div>
+      <div class="hero-img-card">
+        <img src="../assets/pilates-soul-studio/studio-hero.jpg" alt="Sunlit Pilates studio with wooden reformers">
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-oat" id="benefits">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">The Investment In Yourself Creates Results</span>
+        <h2>Safe, Effective Movement Built Around Your Core</h2>
+        <p>Practicing Pilates, TRX, yoga, or barre consistently two to three times a week builds lasting strength, mobility, and fluid movement.</p>
+      </div>
+      <div class="benefits">
+        <article class="benefit">
+          <h3>Core Stability &amp; Posture</h3>
+          <p>Develop pelvic stability and abdominal control to redevelop your natural foundation, counteracting modern posture strain, injury, or stiffness.</p>
+        </article>
+        <article class="benefit">
+          <h3>Controlled Mobility</h3>
+          <p>Combine breath work, controlled resistance, yoga, and strength training to improve flexibility, coordination, and joint mobility without impact.</p>
+        </article>
+        <article class="benefit">
+          <h3>Every Body, Every Level</h3>
+          <p>From Iron Man competitors and ballet dancers to rehabilitation and total beginners, every new student starts with a complimentary intro session.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Classes &amp; Pricing</span>
+        <h2>Transparent Pay-As-You-Go Packages</h2>
+        <p>All unused classes remain valid for 5 months from your date of first use. Choose a training track below to compare single sessions and bundles.</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Class pricing categories">
+        <button class="tab" role="tab" aria-selected="true" data-tab="equipment">Pilates Equipment</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="private">1 on 1 Private</button>
+        <button class="tab" role="tab" aria-selected="false" data-tab="group">Mat, TRX, Barre &amp; Yoga</button>
+      </div>
+
+      <div class="panel active" id="p-equipment">
+        <div class="rates-grid">
+          <div class="rate-card"><div><div class="rate-label">Single Session</div><div class="rate-price">$30</div><div class="rate-sub">Drop-in Pilates Equipment class.</div></div><button class="btn-soft" type="button" data-open data-pkg="Pilates Equipment Single ($30)">Reserve</button></div>
+          <div class="rate-card"><div><div class="rate-label">5 Session Pack</div><div class="rate-price">$145</div><div class="rate-sub">$29 per class. Valid 5 months.</div></div><button class="btn-soft" type="button" data-open data-pkg="Pilates Equipment 5-Pack ($145)">Reserve</button></div>
+          <div class="rate-card featured"><div><div class="rate-label">10 Session Pack</div><div class="rate-price">$270</div><div class="rate-sub">$27 per class. Great for 2x/week rhythm.</div></div><button class="btn" type="button" data-open data-pkg="Pilates Equipment 10-Pack ($270)">Reserve</button></div>
+          <div class="rate-card"><div><div class="rate-label">20 Session Pack</div><div class="rate-price">$500</div><div class="rate-sub">$25 per class. Best equipment value.</div></div><button class="btn-soft" type="button" data-open data-pkg="Pilates Equipment 20-Pack ($500)">Reserve</button></div>
+        </div>
+      </div>
+
+      <div class="panel" id="p-private">
+        <div class="rates-grid">
+          <div class="rate-card"><div><div class="rate-label">Single 1:1</div><div class="rate-price">$80</div><div class="rate-sub">Dedicated private coaching session.</div></div><button class="btn-soft" type="button" data-open data-pkg="1 on 1 Private Single ($80)">Reserve</button></div>
+          <div class="rate-card"><div><div class="rate-label">5 Private Pack</div><div class="rate-price">$385</div><div class="rate-sub">$77 per private session.</div></div><button class="btn-soft" type="button" data-open data-pkg="1 on 1 Private 5-Pack ($385)">Reserve</button></div>
+          <div class="rate-card featured"><div><div class="rate-label">10 Private Pack</div><div class="rate-price">$750</div><div class="rate-sub">$75 per session. Custom progression.</div></div><button class="btn" type="button" data-open data-pkg="1 on 1 Private 10-Pack ($750)">Reserve</button></div>
+          <div class="rate-card"><div><div class="rate-label">20 Private Pack</div><div class="rate-price">$1,400</div><div class="rate-sub">$70 per session. Best private rate.</div></div><button class="btn-soft" type="button" data-open data-pkg="1 on 1 Private 20-Pack ($1400)">Reserve</button></div>
+        </div>
+      </div>
+
+      <div class="panel" id="p-group">
+        <div class="rates-grid">
+          <div class="rate-card"><div><div class="rate-label">Single Class</div><div class="rate-price">$20</div><div class="rate-sub">Pilates Mat, TRX, Barre, or Yoga.</div></div><button class="btn-soft" type="button" data-open data-pkg="Group Class Single ($20)">Reserve</button></div>
+          <div class="rate-card"><div><div class="rate-label">5 Class Pack</div><div class="rate-price">$90</div><div class="rate-sub">$18 per class across mat, TRX, barre, yoga.</div></div><button class="btn-soft" type="button" data-open data-pkg="Group Class 5-Pack ($90)">Reserve</button></div>
+          <div class="rate-card featured"><div><div class="rate-label">10 Class Pack</div><div class="rate-price">$150</div><div class="rate-sub">$15 per class. Most popular group pack.</div></div><button class="btn" type="button" data-open data-pkg="Group Class 10-Pack ($150)">Reserve</button></div>
+          <div class="rate-card"><div><div class="rate-label">20 Class Pack</div><div class="rate-price">$260</div><div class="rate-sub">$13 per class. Valid 5 months from first use.</div></div><button class="btn-soft" type="button" data-open data-pkg="Group Class 20-Pack ($260)">Reserve</button></div>
+        </div>
+      </div>
+
+      <div class="levels">
+        <div class="level"><strong>Beginner Track</strong><span>5 to 10 foundational classes after your free intro session.</span></div>
+        <div class="level"><strong>Intermediate Track</strong><span>10 to 15 classes building flow, precision, and endurance.</span></div>
+        <div class="level"><strong>Advanced Track</strong><span>15+ classes with instructor placement for full-body mastery.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-oat" id="angela">
+    <div class="wrap about-grid">
+      <div class="about-img">
+        <img src="../assets/pilates-soul-studio/studio-interior.jpg" alt="Pilates Soul Studio sunlit reformer space">
+      </div>
+      <div>
+        <span class="kicker">Studio Director</span>
+        <h2 style="font-size:clamp(34px,4.2vw,48px);margin-bottom:16px">Meet Angela Suter</h2>
+        <p style="color:var(--muted);margin:0 0 14px">Angela is a Polestar Pilates certified instructor (a curriculum designed by physical therapists and Orthopedic Certified Specialists) and a certified TRX Suspension Training instructor.</p>
+        <p style="color:var(--muted);margin:0 0 14px">With 400 pre-certification apprentice hours and years of experience mentoring new instructors toward certification, Angela brings deep anatomical precision to every class, helping athletes, dancers, and rehab clients experience safe, effective Pilates.</p>
+        <div class="cred-row">
+          <span class="cred">Polestar Pilates Certified</span>
+          <span class="cred">TRX Suspension Certified</span>
+          <span class="cred">Instructor Mentor</span>
+          <span class="cred">Rehab &amp; Athletic Focus</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="community">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Member Voices</span>
+        <h2>Results That Keep People Coming Back</h2>
+      </div>
+      <div class="stories">
+        <article class="story">
+          <blockquote>"I love the workout, but I love the community more at Pilates Soul Studio!"</blockquote>
+          <cite>Sarah</cite>
+        </article>
+        <article class="story">
+          <blockquote>"Pilates is for everyone. Even people who think they are already fit."</blockquote>
+          <cite>Robert</cite>
+        </article>
+        <article class="story">
+          <blockquote>"Pilates was the only thing that helped me get my mobility back. I tried everything."</blockquote>
+          <cite>Kimberley</cite>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-oat" id="studio">
+    <div class="wrap studio-grid">
+      <div class="box">
+        <span class="kicker">Studio Policies</span>
+        <h2 style="font-size:34px">Before Your First Visit</h2>
+        <ul class="policy-list">
+          <li>All new Pilates students attend one FREE intro class before starting regular classes.</li>
+          <li>Advance sign-in is required to reserve your mat, reformer, or TRX spot.</li>
+          <li>Please cancel at least 4 hours in advance to avoid being charged for the class.</li>
+          <li>Unused classes expire 5 months after the date of first use.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <span class="kicker">Visit Cherry Hill</span>
+        <h2 style="font-size:34px">Tour the Studio</h2>
+        <p style="color:var(--muted);margin:12px 0 18px">226 Haddonfield Rd, Floor 2<br>Cherry Hill, NJ 08034<br><a href="tel:8562646097" style="color:var(--forest);font-weight:700">856.264.6097</a><br><a href="mailto:angela@pilatessoulstudio.com" style="color:var(--forest);font-weight:600">angela@pilatessoulstudio.com</a></p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn" type="button" data-open>Book Free Intro Class</button>
+          <a class="btn-soft" href="tel:8562646097">Call Studio</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-row">
+    <span>Pilates Soul Studio | 226 Haddonfield Rd, Floor 2, Cherry Hill, NJ 08034 | 856.264.6097</span>
+    <span>Homepage concept preview built by Jed (Jedidiah Kudaisi)</span>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="pstitle" aria-hidden="true">
+  <button class="mclose" id="mclose" aria-label="Close booking dialog">&times;</button>
+  <span class="kicker">Start Your Practice</span>
+  <h2 id="pstitle" style="font-size:34px;margin-bottom:6px">Book Your Free Intro or Tour</h2>
+  <p style="font-size:14px;color:var(--muted);margin:0 0 18px">New to Pilates, TRX, or yoga? Meet Angela, tour the studio, and try your first Pilates intro class free.</p>
+  <form id="pform" novalidate>
+    <div class="fg"><label for="p-name">Full Name</label><input id="p-name" required placeholder="Your name"></div>
+    <div class="fg"><label for="p-email">Email</label><input id="p-email" type="email" required placeholder="you@example.com"></div>
+    <div class="fg"><label for="p-interest">Interested In</label><input id="p-interest" value="Free Intro Pilates Class & Studio Tour"></div>
+    <div class="fg"><label for="p-notes">Goals or Experience Level</label><textarea id="p-notes" rows="2" placeholder="First-timer, reformer interest, mobility or rehab goals"></textarea></div>
+    <button class="btn" type="submit" style="width:100%">Preview Booking Request</button>
+    <p style="font-size:12px;color:var(--muted);margin:12px 0 0">Note: this is an interactive homepage concept by Jed and does not send a live booking. To reach Pilates Soul Studio directly, call 856.264.6097 or email angela@pilatessoulstudio.com.</p>
+  </form>
+  <div class="done" id="pdone" role="status">
+    <strong>Intro request previewed<span id="pwho"></span>!</strong>
+    <p style="margin:6px 0 0;font-size:13px">Nothing was sent. On your live site, this can link straight into MindBody or angela@pilatessoulstudio.com.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('[role=tab]'));
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      tabs.forEach(function(x){
+        var on=x===t;
+        x.setAttribute('aria-selected',on?'true':'false');
+        document.getElementById('p-'+x.dataset.tab).classList.toggle('active',on);
+      });
+    });
+  });
+
+  var modal=document.getElementById('modal'),scrim=document.getElementById('scrim'),last=null;
+  function openM(pkg){
+    last=document.activeElement;
+    if(pkg){document.getElementById('p-interest').value=pkg;}
+    modal.classList.add('open');scrim.classList.add('open');modal.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+    setTimeout(function(){document.getElementById('p-name').focus()},150);
+  }
+  function closeM(){modal.classList.remove('open');scrim.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';if(last)last.focus();}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',function(){openM(b.dataset.pkg||'')})});
+  document.getElementById('mclose').addEventListener('click',closeM);scrim.addEventListener('click',closeM);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))closeM();});
+  document.getElementById('pform').addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=document.getElementById('p-name'),em=document.getElementById('p-email');
+    if(!n.value.trim()||!em.value.trim()){(n.value.trim()?em:n).focus();return;}
+    document.getElementById('pwho').textContent=', '+n.value.trim().split(' ')[0];
+    document.getElementById('pdone').classList.add('show');
+    this.style.display='none';
+  });
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-pilates-soul-studio',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/pilates-soul-studio',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>
