@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23233329'/></svg>">
+<title>Moorestown Florals | Main Street Florist Since 1974</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ivory: #FBF9F5;
+    --sage: #EBF0EA;
+    --hunter: #1F3A2E;
+    --hunter-mid: #2D5040;
+    --rosewood: #B56555;
+    --ink: #222623;
+    --muted: #5A635D;
+    --border: rgba(31, 58, 46, 0.13);
+    --white: #FFFFFF;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Source Sans 3', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--ivory);
+    color: var(--ink);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  h1, h2, h3, .serif { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; }
+  .shell { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+  /* Top bar */
+  .bar {
+    background: var(--hunter);
+    color: #F2F5F1;
+    font-size: 13px;
+    text-align: center;
+    padding: 9px 16px;
+  }
+  .bar a { text-decoration: underline; text-underline-offset: 3px; }
+
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(251, 249, 245, 0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+  }
+  .head-inner {
+    min-height: 76px; padding: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+  }
+  .wordmark {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    color: var(--hunter);
+    font-weight: 600;
+  }
+  .wordmark small {
+    display: block;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--rosewood);
+    font-weight: 600;
+  }
+  nav { display: flex; gap: 26px; font-size: 15px; color: var(--muted); }
+  nav a:hover { color: var(--hunter); }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .btn-hunter { background: var(--hunter); color: #fff; }
+  .btn-hunter:hover { background: var(--hunter-mid); }
+  .btn-rose { background: var(--rosewood); color: #fff; }
+  .btn-rose:hover { background: #9B5243; }
+  .btn-line { background: transparent; border-color: var(--hunter); color: var(--hunter); }
+  .btn-line:hover { background: var(--hunter); color: #fff; }
+
+  /* Full-width Framed Botanical Hero */
+  .hero { padding: 34px 0 60px; }
+  .hero-stage {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    background: var(--sage);
+  }
+  .hero-stage img.bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hero-card {
+    position: relative;
+    z-index: 2;
+    background: rgba(251, 249, 245, 0.94);
+    backdrop-filter: blur(8px);
+    max-width: 540px;
+    margin: 42px;
+    padding: 40px;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    box-shadow: 0 20px 50px rgba(31, 58, 46, 0.14);
+  }
+  .kicker {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--rosewood);
+    margin-bottom: 12px;
+  }
+  .hero-card h1 {
+    font-size: clamp(34px, 4vw, 48px);
+    line-height: 1.1;
+    color: var(--hunter);
+    margin-bottom: 16px;
+  }
+  .hero-card h1 em { font-style: italic; color: var(--rosewood); }
+  .hero-card p { font-size: 16px; color: var(--muted); margin-bottom: 24px; }
+  .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  /* Sections */
+  section { padding: 72px 0; }
+  .sec-head { max-width: 660px; margin-bottom: 38px; }
+  .sec-head h2 { font-size: clamp(30px, 3.6vw, 42px); line-height: 1.12; color: var(--hunter); margin-bottom: 10px; }
+  .sec-head p { font-size: 16px; color: var(--muted); }
+
+  /* Difference Strip */
+  .sage-band { background: var(--sage); }
+  .diff-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .diff-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px;
+  }
+  .diff-card h3 { font-size: 22px; color: var(--hunter); margin-bottom: 10px; }
+  .diff-card p { font-size: 15px; color: var(--muted); }
+
+  /* Collection Tabs */
+  .col-tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+  .col-tab {
+    padding: 10px 20px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--white);
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .col-tab.active, .col-tab:hover { background: var(--hunter); color: #fff; border-color: var(--hunter); }
+  .col-grid { display: none; }
+  .col-grid.active { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .bloom-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+  }
+  .bloom-card h3 { font-size: 22px; color: var(--hunter); }
+  .bloom-card p { font-size: 14px; color: var(--muted); }
+  .bloom-cta {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--rosewood);
+    background: none;
+    border: none;
+    padding: 0;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  /* Heritage Story */
+  .story-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 44px; align-items: center; }
+  .story-imgs { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .story-imgs img { border-radius: 14px; width: 100%; height: 100%; object-fit: cover; aspect-ratio: 1 / 1.1; }
+  .sister-box {
+    margin-top: 22px;
+    padding: 18px 20px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--rosewood);
+    border-radius: 10px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .sister-box strong { color: var(--hunter); }
+
+  /* Testimonials */
+  .praise-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .praise-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 26px;
+  }
+  .praise-card p { font-family: 'Playfair Display', serif; font-size: 19px; color: var(--hunter); margin-bottom: 12px; line-height: 1.4; }
+  .praise-card span { font-size: 13px; font-weight: 600; color: var(--rosewood); }
+
+  /* Visit */
+  .visit-wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: stretch; }
+  .visit-box { background: var(--hunter); color: #F2F5F1; border-radius: 18px; padding: 36px; }
+  .visit-box h2 { color: #FFFFFF; font-size: 34px; margin-bottom: 12px; }
+  .visit-box p { color: #D4DFD7; font-size: 15px; margin-bottom: 20px; }
+  .visit-hours { list-style: none; display: grid; gap: 10px; margin-bottom: 26px; }
+  .visit-hours li { display: flex; justify-content: space-between; font-size: 15px; padding-bottom: 8px; border-bottom: 1px solid rgba(255,255,255,0.14); }
+  .visit-img { border-radius: 18px; overflow: hidden; min-height: 300px; }
+  .visit-img img { width: 100%; height: 100%; object-fit: cover; }
+
+  footer { border-top: 1px solid var(--border); padding: 34px 0; font-size: 14px; color: var(--muted); }
+  .foot-flex { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; }
+
+  /* Modal */
+  .m-bg {
+    position: fixed;
+    inset: 0;
+    background: rgba(31, 58, 46, 0.56);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 100;
+  }
+  .m-bg.open { display: flex; }
+  .m-box {
+    background: var(--white);
+    max-width: 470px;
+    width: 100%;
+    border-radius: 16px;
+    padding: 32px;
+    position: relative;
+  }
+  .m-close { position: absolute; top: 16px; right: 18px; background: none; border: none; font-size: 24px; color: var(--muted); cursor: pointer; }
+  .mf { margin-bottom: 14px; }
+  .mf label { display: block; font-size: 13px; font-weight: 600; color: var(--hunter); margin-bottom: 5px; }
+  .mf input, .mf select, .mf textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    background: var(--ivory);
+  }
+  .m-done { display: none; text-align: center; padding: 16px 0; }
+  .m-done.show { display: block; }
+
+  @media (max-width: 900px) {
+    nav { display: none; }
+    .wordmark { font-size: 19px; }
+    .wordmark small { font-size: 9.5px; letter-spacing: 0.1em; }
+    .head-inner .btn { padding: 9px 14px; font-size: 12px; white-space: nowrap; flex-shrink: 0; }
+    .hero-card { margin: 18px; padding: 26px; }
+    .diff-grid, .col-grid.active, .story-wrap, .praise-grid, .visit-wrap { grid-template-columns: 1fr; }
+    section { padding: 54px 0; }
+  }
+</style>
+</head>
+<body>
+  <div class="bar">
+    Same-Day Flower Delivery in Moorestown &amp; South Jersey &middot; 66 E Main Street &middot; <a href="tel:+18562340660">856-234-0660</a>
+  </div>
+
+  <header>
+    <div class="shell head-inner">
+      <a href="#" class="wordmark">Moorestown Florals<small>Main Street Legacy Since 1974</small></a>
+      <nav>
+        <a href="#difference">Why Independent</a>
+        <a href="#collections">Arrangements</a>
+        <a href="#heritage">Our Story</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit Main St</a>
+      </nav>
+      <button class="btn btn-hunter" data-open-floral="Custom Arrangement">Order Inquiry</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="shell">
+        <div class="hero-stage">
+          <img class="bg" src="../assets/moorestown-florals/hero.jpg" alt="Seasonal floral arrangements handcrafted on Main Street in Moorestown">
+          <div class="hero-card">
+            <div class="kicker">Independent Non-Wire Florist &middot; Est. 1974</div>
+            <h1>Beautiful flowers, <em>delivered thoughtfully</em> from Main Street.</h1>
+            <p>For over 50 years, Moorestown Florals has crafted original seasonal arrangements by hand in downtown Moorestown, delivering across South Jersey with zero national wire-service fees.</p>
+            <div class="hero-btns">
+              <button class="btn btn-hunter" data-open-floral="Same-Day Delivery">Request Same-Day Delivery</button>
+              <a href="#collections" class="btn btn-line">Explore Collections</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="difference" class="sage-band">
+      <div class="shell">
+        <div class="sec-head">
+          <div class="kicker">The Moorestown Florals Difference</div>
+          <h2>100% independent artistry, zero corporate recipe books.</h2>
+          <p>Every stem is chosen fresh at the market each morning so 100% of your budget goes directly into premium blooms.</p>
+        </div>
+        <div class="diff-grid">
+          <div class="diff-card">
+            <h3>Original Artistry</h3>
+            <p>We moved away from generic national catalog templates. Every arrangement is an original Moorestown Florals design crafted right on Main Street.</p>
+          </div>
+          <div class="diff-card">
+            <h3>Superior Value</h3>
+            <p>As a 100% independent, non-wire florist, we cut out national middlemen and order-taker fees so your bouquet is fuller and fresher.</p>
+          </div>
+          <div class="diff-card">
+            <h3>Same-Day Local Delivery</h3>
+            <p>Hand-delivered across Moorestown, Haddonfield, Cherry Hill, and surrounding South Jersey and Greater Philadelphia communities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="collections">
+      <div class="shell">
+        <div class="sec-head">
+          <div class="kicker">Curated Arrangements</div>
+          <h2>Signature designs for every occasion.</h2>
+          <p>Browse our signature Main Street bouquets, seasonal Designer's Choice mixes, recurring subscriptions, and custom wedding florals.</p>
+        </div>
+
+        <div class="col-tabs" role="tablist">
+          <button class="col-tab active" data-col="signature" role="tab">Signature Bouquets</button>
+          <button class="col-tab" data-col="designer" role="tab">Designer's Choice</button>
+          <button class="col-tab" data-col="events" role="tab">Weddings &amp; Subscriptions</button>
+        </div>
+
+        <div class="col-grid active" id="col-signature">
+          <div class="bloom-card">
+            <div><h3>Juliet &amp; The Rosie</h3><p>Romantic garden-inspired stems arranged with lush texture and soft movement for birthdays, anniversaries, and heartfelt gifting.</p></div>
+            <button class="bloom-cta" data-open-floral="Juliet / The Rosie">Inquire about this bouquet &rarr;</button>
+          </div>
+          <div class="bloom-card">
+            <div><h3>Pink Crush &amp; Soft Aura</h3><p>Blush and pastel seasonal blooms designed with airy, modern styling and fresh greenery.</p></div>
+            <button class="bloom-cta" data-open-floral="Pink Crush / Soft Aura">Inquire about this bouquet &rarr;</button>
+          </div>
+          <div class="bloom-card">
+            <div><h3>The Marilyn &amp; Modern Dozen</h3><p>Classic timeless elegance, including our crisp Modern Dozen in white for refined celebrations and sympathy tributes.</p></div>
+            <button class="bloom-cta" data-open-floral="The Marilyn / Modern Dozen">Inquire about this bouquet &rarr;</button>
+          </div>
+          <div class="bloom-card">
+            <div><h3>Charming Day &amp; Sweet As Pie</h3><p>Cheerful, uplifting arrangements tailored for thank-yous, new arrivals, and bright everyday surprises.</p></div>
+            <button class="bloom-cta" data-open-floral="Charming Day / Sweet As Pie">Inquire about this bouquet &rarr;</button>
+          </div>
+          <div class="bloom-card">
+            <div><h3>Crystal Blue &amp; Tiffany</h3><p>Cool botanical blues, ivory petals, and sculpted foliage for a distinctive coastal-chic palette.</p></div>
+            <button class="bloom-cta" data-open-floral="Crystal Blue / Tiffany">Inquire about this bouquet &rarr;</button>
+          </div>
+          <div class="bloom-card">
+            <div><h3>Soft Kisses</h3><p>Delicate layered petals handcrafted to order from the morning's freshest seasonal stems.</p></div>
+            <button class="bloom-cta" data-open-floral="Soft Kisses">Inquire about this bouquet &rarr;</button>
+          </div>
+        </div>
+
+        <div class="col-grid" id="col-designer">
+          <div class="bloom-card">
+            <div><h3>Designer's Choice: Bright Mix</h3><p>Vibrant, joyful seasonal stems selected by our Main Street florists for maximum color and freshness.</p></div>
+            <button class="bloom-cta" data-open-floral="Designer's Choice - Bright">Request Bright Mix &rarr;</button>
+          </div>
+          <div class="bloom-card">
+            <div><h3>Designer's Choice: Pastel Mix</h3><p>Soft, serene blush, cream, and lavender-toned seasonal blooms arranged in our signature airy style.</p></div>
+            <button class="bloom-cta" data-open-floral="Designer's Choice - Pastel">Request Pastel Mix &rarr;</button>
+          </div>
+          <div class="bloom-card">
+            <div><h3>Custom Palette Request</h3><p>Have a specific color theme or favorite flower? Call 856-234-0660 or send a note and we will craft it bespoke.</p></div>
+            <button class="bloom-cta" data-open-floral="Custom Palette">Start a custom request &rarr;</button>
+          </div>
+        </div>
+
+        <div class="col-grid" id="col-events">
+          <div class="bloom-card">
+            <div><h3>Flower Subscriptions</h3><p>Keep your home or office filled with fresh seasonal arrangements delivered on your preferred schedule.</p></div>
+            <button class="bloom-cta" data-open-floral="Flower Subscription">Ask about subscriptions &rarr;</button>
+          </div>
+          <div class="bloom-card">
+            <div><h3>Weddings &amp; Large Installations</h3><p>From intimate bridal bouquets to full reception floral installations across South Jersey and Greater Philadelphia.</p></div>
+            <button class="bloom-cta" data-open-floral="Wedding / Event Consultation">Book event consultation &rarr;</button>
+          </div>
+          <div class="bloom-card">
+            <div><h3>Holiday &amp; Seasonal Decor</h3><p>Bespoke centerpieces, wreaths, and tabletop florals crafted for family gatherings and local celebrations.</p></div>
+            <button class="bloom-cta" data-open-floral="Holiday / Seasonal Decor">Plan seasonal florals &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="heritage" class="sage-band">
+      <div class="shell story-wrap">
+        <div class="story-imgs">
+          <img src="../assets/moorestown-florals/peonies.jpg" alt="Lush seasonal peonies in a ceramic vessel">
+          <img src="../assets/moorestown-florals/editorial.jpg" alt="Artisan florist ribbons and wedding floral centerpiece">
+        </div>
+        <div>
+          <div class="kicker">Five Decades on Main Street</div>
+          <h2 class="serif" style="font-size: clamp(30px, 3.6vw, 42px); line-height: 1.12; color: var(--hunter); margin-bottom: 14px;">Carried forward by Chris and Flora.</h2>
+          <p style="color: var(--muted); font-size: 16px; margin-bottom: 14px;">For over half a century, Moorestown Florals (formerly Moorestown Flower Shoppe) has been a cherished part of Moorestown, celebrating life's most meaningful moments with neighbors and families.</p>
+          <p style="color: var(--muted); font-size: 16px;">As the shop's fifth owners, Chris Bae and Flora combine five decades of local floral heritage with a fresh, modern aesthetic for a new generation of flower lovers.</p>
+          <div class="sister-box">
+            <strong>Our Sister Location:</strong> Visit our sister boutique, <strong>Flora Bae Florals</strong>, in historic downtown Haddonfield. Together, our two shops serve Moorestown, Haddonfield, Cherry Hill, and Greater Philadelphia.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews">
+      <div class="shell">
+        <div class="sec-head">
+          <div class="kicker">Words from Our Neighbors</div>
+          <h2>Trusted across Moorestown &amp; South Jersey.</h2>
+        </div>
+        <div class="praise-grid">
+          <div class="praise-card">
+            <p>"Always loved everything I ordered here. Never disappointed!"</p>
+            <span>Sandra F. &middot; Moorestown Florals Customer</span>
+          </div>
+          <div class="praise-card">
+            <p>"Your arrangements are always beautiful and your staff are extremely helpful and friendly!"</p>
+            <span>Joseph O. &middot; Moorestown Florals Customer</span>
+          </div>
+          <div class="praise-card">
+            <p>"These arrangements were absolutely stunning and beyond what I had even imagined! Thank you so much for capturing my Miami Meets Charleston theme with such beauty!"</p>
+            <span>R. Lynn &middot; Event Client</span>
+          </div>
+          <div class="praise-card">
+            <p>"Amazing, able to provide the perfect arrangement in a short period of time. My cousin loved the flowers. Thanks for helping us brighten her day."</p>
+            <span>Kathy P. &middot; Delivery Customer</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="shell visit-wrap">
+        <div class="visit-box">
+          <div class="kicker" style="color:#E7B5AA;">Visit Our Main Street Shop</div>
+          <h2>66 East Main Street</h2>
+          <p>Moorestown, NJ 08057 &middot; <a href="tel:+18562340660" style="color:#fff; font-weight:600; text-decoration:underline;">856-234-0660</a> &middot; <a href="mailto:njflowers856@gmail.com" style="color:#E7B5AA;">njflowers856@gmail.com</a></p>
+          <ul class="visit-hours">
+            <li><span>Monday to Friday</span><span>9:00 am to 5:00 pm</span></li>
+            <li><span>Saturday</span><span>9:00 am to 12:00 pm</span></li>
+            <li><span>Sunday</span><span>Closed</span></li>
+          </ul>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <button class="btn btn-rose" data-open-floral="Custom Arrangement">Request a Custom Order</button>
+            <a href="tel:+18562340660" class="btn" style="background:rgba(255,255,255,0.12); color:#fff;">Call 856-234-0660</a>
+          </div>
+        </div>
+        <div class="visit-img">
+          <img src="../assets/moorestown-florals/arrangement.jpg" alt="Fresh pastel peony arrangement on table">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="shell foot-flex">
+      <div>Moorestown Florals &middot; 66 East Main Street, Moorestown, NJ 08057 &middot; Est. 1974</div>
+      <div>Homepage concept preview prepared for Moorestown Florals</div>
+    </div>
+  </footer>
+
+  <div class="m-bg" id="floralModal" aria-hidden="true">
+    <div class="m-box" role="dialog" aria-labelledby="fmTitle">
+      <button class="m-close" id="fmClose" aria-label="Close">&times;</button>
+      <div class="kicker">Main Street Floral Inquiry</div>
+      <h3 id="fmTitle" style="font-size:28px; color:var(--hunter); margin-bottom:6px;">Start an Order or Event Note</h3>
+      <p style="font-size:14px; color:var(--muted); margin-bottom:18px;">Share your occasion, delivery date, or custom color palette and our florists will follow up.</p>
+      <form id="fmForm">
+        <div class="mf">
+          <label for="mf-name">Your Name</label>
+          <input id="mf-name" type="text" required placeholder="First and last name">
+        </div>
+        <div class="mf">
+          <label for="mf-phone">Phone or Email</label>
+          <input id="mf-phone" type="text" required placeholder="856-555-0148 or you@email.com">
+        </div>
+        <div class="mf">
+          <label for="mf-item">Arrangement or Service</label>
+          <input id="mf-item" type="text" value="Custom Arrangement">
+        </div>
+        <div class="mf">
+          <label for="mf-notes">Delivery Town, Date or Color Notes</label>
+          <textarea id="mf-notes" rows="2" placeholder="Moorestown, Haddonfield, Cherry Hill, occasion or favorite blooms"></textarea>
+        </div>
+        <button type="submit" class="btn btn-hunter" style="width:100%;">Send Floral Inquiry</button>
+      </form>
+      <div class="m-done" id="fmDone">
+        <h3 style="font-size:26px; color:var(--hunter); margin-bottom:8px;">Thank You<span id="mf-who"></span></h3>
+        <p style="font-size:14px; color:var(--muted); margin-bottom:18px;">This interactive preview demonstrates how visitors can request custom bouquets or same-day delivery right from your homepage. For live orders today, call 856-234-0660.</p>
+        <button class="btn btn-line" id="fmDoneClose">Back to Preview</button>
+      </div>
+    </div>
+  </div>
+
+<script>
+(function(){
+  var tabs = document.querySelectorAll('.col-tab');
+  tabs.forEach(function(t){
+    t.addEventListener('click', function(){
+      tabs.forEach(function(x){ x.classList.remove('active'); });
+      document.querySelectorAll('.col-grid').forEach(function(g){ g.classList.remove('active'); });
+      t.classList.add('active');
+      var g = document.getElementById('col-' + t.getAttribute('data-col'));
+      if (g) g.classList.add('active');
+    });
+  });
+
+  var bg = document.getElementById('floralModal');
+  var form = document.getElementById('fmForm');
+  var done = document.getElementById('fmDone');
+  var itemInput = document.getElementById('mf-item');
+  function openM(val){
+    if (val && itemInput) itemInput.value = val;
+    form.style.display = 'block';
+    done.classList.remove('show');
+    bg.classList.add('open');
+    bg.setAttribute('aria-hidden', 'false');
+  }
+  function closeM(){ bg.classList.remove('open'); bg.setAttribute('aria-hidden', 'true'); }
+  document.querySelectorAll('[data-open-floral]').forEach(function(el){
+    el.addEventListener('click', function(){ openM(el.getAttribute('data-open-floral')); });
+  });
+  document.getElementById('fmClose').addEventListener('click', closeM);
+  document.getElementById('fmDoneClose').addEventListener('click', closeM);
+  bg.addEventListener('click', function(e){ if (e.target === bg) closeM(); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = document.getElementById('mf-name').value.trim();
+    document.getElementById('mf-who').textContent = n ? ', ' + n.split(' ')[0] : '';
+    form.style.display = 'none';
+    done.classList.add('show');
+  });
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-moorestown-florals',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/moorestown-florals',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>

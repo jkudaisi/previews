@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%23233329'/></svg>">
+<title>Wair Studio Salon | Organic Hair Salon in Marlton, NJ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F7F4EF;
+    --surface: #FFFFFF;
+    --stone: #ECE6DC;
+    --olive: #233329;
+    --olive-soft: #354A3D;
+    --bronze: #9B7E52;
+    --ink: #1D211E;
+    --muted: #5A625C;
+    --border: rgba(35, 51, 41, 0.12);
+    --radius: 14px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  h1, h2, h3, .serif { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; }
+
+  .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+
+  /* Header */
+  .top-note {
+    background: var(--olive);
+    color: #EAE6DF;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-align: center;
+    padding: 9px 16px;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(247, 244, 239, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 74px; padding: 10px 0;
+    gap: 20px;
+  }
+  .brand {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 26px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--olive);
+    font-weight: 600;
+  }
+  .brand span { display: block; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 10px; letter-spacing: 0.22em; color: var(--bronze); font-weight: 500; margin-top: -3px; }
+  nav { display: flex; gap: 28px; align-items: center; font-size: 14px; color: var(--muted); }
+  nav a:hover { color: var(--olive); }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all 0.2s ease;
+  }
+  .btn-primary { background: var(--olive); color: #F7F4EF; }
+  .btn-primary:hover { background: var(--olive-soft); }
+  .btn-outline { background: transparent; border-color: var(--olive); color: var(--olive); }
+  .btn-outline:hover { background: var(--olive); color: #F7F4EF; }
+
+  /* Hero */
+  .hero { padding: 56px 0 72px; }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 52px;
+    align-items: center;
+  }
+  .eyebrow {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: var(--bronze);
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+  .hero h1 {
+    font-size: clamp(44px, 5.2vw, 68px);
+    line-height: 1.04;
+    color: var(--olive);
+    margin-bottom: 20px;
+  }
+  .hero h1 em { font-style: italic; color: var(--bronze); }
+  .hero-lead {
+    font-size: 16px;
+    color: var(--muted);
+    max-width: 500px;
+    margin-bottom: 30px;
+  }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 34px; }
+  .hero-facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
+  .fact strong { display: block; font-family: 'Cormorant Garamond', serif; font-size: 26px; color: var(--olive); line-height: 1.1; }
+  .fact span { font-size: 12px; color: var(--muted); }
+  .hero-media { position: relative; }
+  .arch-frame {
+    border-radius: 220px 220px 18px 18px;
+    overflow: hidden;
+    aspect-ratio: 4 / 4.6;
+    background: var(--stone);
+    box-shadow: 0 24px 60px rgba(35, 51, 41, 0.12);
+  }
+  .arch-frame img { width: 100%; height: 100%; object-fit: cover; }
+  .media-badge {
+    position: absolute;
+    left: -24px;
+    bottom: 28px;
+    background: var(--surface);
+    padding: 16px 20px;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    box-shadow: 0 12px 30px rgba(29, 33, 30, 0.08);
+    max-width: 240px;
+  }
+  .media-badge small { display: block; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--bronze); font-weight: 600; }
+  .media-badge p { font-size: 13px; color: var(--olive); margin-top: 4px; font-weight: 500; }
+
+  /* Sections */
+  section { padding: 76px 0; }
+  .section-head { max-width: 660px; margin-bottom: 42px; }
+  .section-head h2 { font-size: clamp(34px, 3.8vw, 48px); line-height: 1.1; color: var(--olive); margin-bottom: 12px; }
+  .section-head p { color: var(--muted); font-size: 15px; }
+
+  /* Pillars */
+  .pillars-band { background: var(--stone); }
+  .pillars-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .pillar-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+  }
+  .pillar-num { font-family: 'Cormorant Garamond', serif; font-size: 28px; color: var(--bronze); margin-bottom: 10px; }
+  .pillar-card h3 { font-size: 26px; color: var(--olive); margin-bottom: 10px; }
+  .pillar-card p { font-size: 14px; color: var(--muted); }
+
+  /* Interactive Service Menu */
+  .tabs { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 30px; }
+  .tab-btn {
+    padding: 10px 20px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+  .tab-btn.active, .tab-btn:hover { background: var(--olive); color: #F7F4EF; border-color: var(--olive); }
+  .service-panel { display: none; }
+  .service-panel.active { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .service-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .service-item h3 { font-size: 24px; color: var(--olive); }
+  .service-item p { font-size: 14px; color: var(--muted); }
+  .service-link { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; color: var(--bronze); cursor: pointer; background: none; border: none; padding: 0; text-align: left; }
+  .service-note {
+    margin-top: 24px;
+    padding: 18px 22px;
+    background: var(--stone);
+    border-radius: var(--radius);
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  /* Founder / Story */
+  .story-grid { display: grid; grid-template-columns: 0.95fr 1.05fr; gap: 48px; align-items: center; }
+  .story-photos { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 16px; align-items: end; }
+  .story-photos img { border-radius: var(--radius); object-fit: cover; width: 100%; }
+  .story-photos .p1 { aspect-ratio: 4 / 3; }
+  .story-photos .p2 { aspect-ratio: 3 / 4; }
+  .cred-list { list-style: none; margin: 22px 0 28px; display: grid; gap: 10px; }
+  .cred-list li { font-size: 14px; color: var(--olive); padding-left: 18px; position: relative; }
+  .cred-list li::before { content: ""; position: absolute; left: 0; top: 9px; width: 7px; height: 7px; border-radius: 50%; background: var(--bronze); }
+
+  /* Studio Gallery + Reviews */
+  .reviews-band { background: var(--olive); color: #F7F4EF; }
+  .reviews-band .eyebrow { color: #D4B98C; }
+  .reviews-band h2 { color: #F7F4EF; font-size: clamp(32px, 3.6vw, 46px); margin-bottom: 34px; }
+  .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .review-card {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius);
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
+  }
+  .review-card p { font-family: 'Cormorant Garamond', serif; font-size: 22px; line-height: 1.35; color: #F7F4EF; }
+  .review-card span { font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #D4B98C; }
+
+  /* Visit / Hours */
+  .visit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: stretch; }
+  .visit-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 34px;
+  }
+  .visit-card h3 { font-size: 30px; color: var(--olive); margin-bottom: 18px; }
+  .hours-list { list-style: none; display: grid; gap: 10px; margin-bottom: 24px; }
+  .hours-list li { display: flex; justify-content: space-between; font-size: 14px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+  .hours-list li span:first-child { font-weight: 600; color: var(--olive); }
+  .visit-photo { border-radius: var(--radius); overflow: hidden; min-height: 320px; }
+  .visit-photo img { width: 100%; height: 100%; object-fit: cover; }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 36px 0;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; align-items: center; }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(25, 34, 28, 0.56);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 100;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    background: var(--surface);
+    border-radius: 18px;
+    max-width: 480px;
+    width: 100%;
+    padding: 32px;
+    position: relative;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.22);
+  }
+  .modal h3 { font-size: 30px; color: var(--olive); margin-bottom: 6px; }
+  .modal p.sub { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
+  .modal-close {
+    position: absolute;
+    top: 16px;
+    right: 18px;
+    background: none;
+    border: none;
+    font-size: 24px;
+    color: var(--muted);
+    cursor: pointer;
+  }
+  .field { margin-bottom: 14px; }
+  .field label { display: block; font-size: 12px; font-weight: 600; color: var(--olive); margin-bottom: 5px; }
+  .field input, .field select, .field textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    background: var(--bg);
+  }
+  .modal-done { display: none; text-align: center; padding: 18px 0; }
+  .modal-done.show { display: block; }
+
+  @media (max-width: 900px) {
+    nav { display: none; }
+    .brand { font-size: 20px; }
+    .nav-inner .btn { padding: 9px 14px; font-size: 12px; white-space: nowrap; }
+    .hero-grid, .story-grid, .visit-grid, .pillars-grid, .reviews-grid, .service-panel.active {
+      grid-template-columns: 1fr;
+    }
+    .media-badge { position: static; margin-top: 14px; max-width: 100%; }
+    .hero { padding: 36px 0 56px; }
+    section { padding: 56px 0; }
+  }
+</style>
+</head>
+<body>
+  <div class="top-note">Organic Hair Salon in Marlton, NJ &middot; 795 East Route 70, Suite H &middot; <a href="tel:+18563348231">(856) 334-8231</a></div>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">Wair Studio<span>Organic Salon &middot; Marlton</span></a>
+      <nav>
+        <a href="#experiences">Philosophy</a>
+        <a href="#services">Service Menu</a>
+        <a href="#founder">Hope Doms</a>
+        <a href="#reviews">Guest Reviews</a>
+        <a href="#visit">Visit &amp; Hours</a>
+      </nav>
+      <button class="btn btn-primary" data-open-modal="Signature Haircut">Request Appointment</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">Marlton, New Jersey &middot; Low-Tox Luxury</div>
+          <h1>Where <em>healthy hair</em> meets inspired style.</h1>
+          <p class="hero-lead">Wair Studio Salon pairs ammonia-free organic color, precision Calligraphy Cuts, and hand-tied extensions with a calm, restorative salon experience led by founder Hope Doms.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-open-modal="Complimentary Consultation">Book a Visit</button>
+            <a href="#services" class="btn btn-outline">Explore Hair Menu</a>
+          </div>
+          <div class="hero-facts">
+            <div class="fact"><strong>20+ Yrs</strong><span>Founder industry artistry</span></div>
+            <div class="fact"><strong>100%</strong><span>Ammonia-free color line</span></div>
+            <div class="fact"><strong>Included</strong><span>Complimentary consultation</span></div>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="arch-frame">
+            <img src="../assets/wair-studio-salon/hero.jpg" alt="Sunlit organic hair salon interior inspired by Wair Studio Salon in Marlton">
+          </div>
+          <div class="media-badge">
+            <small>Signature Craft</small>
+            <p>Precision Calligraphy Cuts &amp; custom lived-in organic color.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiences" class="pillars-band">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">The Wair Experience</div>
+          <h2>Luxury artistry built around hair health.</h2>
+          <p>Every appointment begins with a complimentary consultation and a custom plan tailored to your hair texture, density, and grow-out goals.</p>
+        </div>
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-num">01</div>
+            <h3>Calligraphy Cut</h3>
+            <p>A specialized cutting technique that creates softer, healthier-looking ends, effortless movement, and natural volume without harsh thinning.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">02</div>
+            <h3>Organic Low-Tox Color</h3>
+            <p>Rich, glossy dimension formulated with an ammonia-free, low-tox color line that protects strand integrity from root to tip.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-num">03</div>
+            <h3>Tailored Care</h3>
+            <p>All services include a complimentary consultation and a one-week work guarantee so you leave feeling confident and cared for.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Full Hair Menu</div>
+          <h2>Services tailored to your hair and lifestyle.</h2>
+          <p>Browse our core haircut, organic color, lived-in blonding, and extension experiences in one place.</p>
+        </div>
+
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-tab="cuts" role="tab" aria-selected="true">Haircuts &amp; Styling</button>
+          <button class="tab-btn" data-tab="color" role="tab" aria-selected="false">Hair Color</button>
+          <button class="tab-btn" data-tab="livedin" role="tab" aria-selected="false">Lived-In Color</button>
+          <button class="tab-btn" data-tab="extensions" role="tab" aria-selected="false">Extensions</button>
+        </div>
+
+        <div class="service-panel active" id="panel-cuts">
+          <div class="service-item">
+            <div><h3>Signature Haircut</h3><p>A customized haircut tailored to your hair texture, movement, and everyday lifestyle.</p></div>
+            <button class="service-link" data-open-modal="Signature Haircut">Request this service &rarr;</button>
+          </div>
+          <div class="service-item">
+            <div><h3>Luxury Haircut Experience</h3><p>A detailed haircut experience paired with an extended scalp treatment and deep conditioning for deeper relaxation and scalp care.</p></div>
+            <button class="service-link" data-open-modal="Luxury Haircut Experience">Request this service &rarr;</button>
+          </div>
+          <div class="service-item">
+            <div><h3>Calligraphy Cut</h3><p>Precision cutting using a specialized calligraphy tool for shine, movement, softer ends, and natural volume.</p></div>
+            <button class="service-link" data-open-modal="Calligraphy Cut">Request this service &rarr;</button>
+          </div>
+          <div class="service-item">
+            <div><h3>Date Night &amp; Luxury Blowout</h3><p>Choose a classic polished blowout or upgrade to our extended scalp treatment and deep conditioning at an intentional pace.</p></div>
+            <button class="service-link" data-open-modal="Date Night Blowout">Request this service &rarr;</button>
+          </div>
+        </div>
+
+        <div class="service-panel" id="panel-color">
+          <div class="service-item">
+            <div><h3>Color Gloss</h3><p>A refreshing gloss service designed to enhance shine, refine tone, and extend longevity between color appointments.</p></div>
+            <button class="service-link" data-open-modal="Color Gloss">Request this service &rarr;</button>
+          </div>
+          <div class="service-item">
+            <div><h3>Root Retouch</h3><p>Customized organic root color for gray coverage or regrowth at the scalp, ideal for up to 1 to 1.5 inches of new growth.</p></div>
+            <button class="service-link" data-open-modal="Root Retouch">Request this service &rarr;</button>
+          </div>
+          <div class="service-item">
+            <div><h3>All Over Color</h3><p>A roots-to-ends ammonia-free color service for an even, luminous, refreshed look throughout your hair.</p></div>
+            <button class="service-link" data-open-modal="All Over Color">Request this service &rarr;</button>
+          </div>
+          <div class="service-item">
+            <div><h3>Partial &amp; Full Highlight</h3><p>Custom highlights through the top and sides or throughout the entire head for brightness and dimension. Includes a gloss.</p></div>
+            <button class="service-link" data-open-modal="Highlight">Request this service &rarr;</button>
+          </div>
+        </div>
+
+        <div class="service-panel" id="panel-livedin">
+          <div class="service-item">
+            <div><h3>Face Frame / Money Piece</h3><p>A maintenance-focused mini highlight designed to refresh brightness around the face between full lived-in appointments.</p></div>
+            <button class="service-link" data-open-modal="Face Frame / Mini Highlight">Request this service &rarr;</button>
+          </div>
+          <div class="service-item">
+            <div><h3>Partial Lived-In Color</h3><p>Custom blonding or dimensional brunette focused through the top and sides for soft, effortless grow-out. Includes gloss and root shadow.</p></div>
+            <button class="service-link" data-open-modal="Partial Lived-In Color">Request this service &rarr;</button>
+          </div>
+          <div class="service-item">
+            <div><h3>Full Lived-In Color</h3><p>Fully customized dimension throughout the entire head for maximum depth, brightness, and seamless grow-out. Includes gloss and root shadow.</p></div>
+            <button class="service-link" data-open-modal="Full Lived-In Color">Request this service &rarr;</button>
+          </div>
+        </div>
+
+        <div class="service-panel" id="panel-extensions">
+          <div class="service-item">
+            <div><h3>Hand-Tied Extensions</h3><p>A low-profile extension method designed for fullness, length, and natural movement for guests seeking a seamless, long-term result.</p></div>
+            <button class="service-link" data-open-modal="Hand-Tied Extensions Consultation">Book extension consultation &rarr;</button>
+          </div>
+          <div class="service-item">
+            <div><h3>Custom Consultation &amp; Color Match</h3><p>Extension pricing and placement are customized around your individual hair goals and reviewed together during your complimentary consultation.</p></div>
+            <button class="service-link" data-open-modal="Complimentary Consultation">Schedule consultation &rarr;</button>
+          </div>
+        </div>
+
+        <div class="service-note">
+          Final service timing and pricing depend on hair length, density, and your desired result. Let us know when you book if you have longer or thicker hair so your stylist can reserve the right time for you.
+        </div>
+      </div>
+    </section>
+
+    <section id="founder" class="pillars-band">
+      <div class="container story-grid">
+        <div class="story-photos">
+          <img class="p1" src="../assets/wair-studio-salon/interior.jpg" alt="Daylit styling stations at a modern organic hair salon">
+          <img class="p2" src="../assets/wair-studio-salon/detail.jpg" alt="Minimalist salon mirror and organic styling studio detail">
+        </div>
+        <div>
+          <div class="eyebrow">Meet Our Founder &amp; Team</div>
+          <h2>Led by Hope Doms, built on mentorship and elevated craft.</h2>
+          <p style="color: var(--muted); font-size: 15px; margin-top: 14px;">Founder and on-site owner Hope Doms brings more than 20 years of beauty industry experience to Wair Studio Salon in Marlton. Her work has appeared on television, in national hair and fashion publications, and on industry stages nationwide.</p>
+          <ul class="cred-list">
+            <li>North American Hairstylist of the Year (NAHA) Nominee</li>
+            <li>Wella Colorist of the Year Nominee</li>
+            <li>National educator training stylists in precision cutting and organic color</li>
+            <li>Collaborative Marlton team dedicated to continuous education and healthy hair</li>
+          </ul>
+          <button class="btn btn-primary" data-open-modal="Consultation with Team">Meet the Team &amp; Book</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews-band">
+      <div class="container">
+        <div class="eyebrow">Kind Words from Marlton Guests</div>
+        <h2>What our clients say.</h2>
+        <div class="reviews-grid">
+          <div class="review-card">
+            <p>"I'm in love with this salon! It turned out so beautifully. The haircut is just the way I wanted."</p>
+            <span>Kateryna C. &middot; Google Review</span>
+          </div>
+          <div class="review-card">
+            <p>"I've been here twice now and both times everyone was very chill and friendly. The place is really clean and well kept."</p>
+            <span>Quinton B. &middot; Google Review</span>
+          </div>
+          <div class="review-card">
+            <p>"Great stuff, very professional and pleasant atmosphere. I'm a returning customer and always happy with the service!"</p>
+            <span>Returning Guest &middot; Google Review</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="visit">
+      <div class="container visit-grid">
+        <div class="visit-card">
+          <div class="eyebrow">Visit Wair Studio Salon</div>
+          <h3>795 East Route 70, Suite H</h3>
+          <p style="color: var(--muted); font-size: 14px; margin-bottom: 22px;">Marlton, NJ 08053 &middot; <a href="tel:+18563348231" style="color: var(--olive); font-weight: 600;">(856) 334-8231</a> &middot; <a href="mailto:hope@wairstudiosalon.com" style="color: var(--bronze); font-weight: 500;">hope@wairstudiosalon.com</a></p>
+          <ul class="hours-list">
+            <li><span>Monday</span><span>Closed</span></li>
+            <li><span>Tuesday &amp; Wednesday</span><span>9:00 am to 6:00 pm</span></li>
+            <li><span>Thursday</span><span>9:00 am to 7:00 pm</span></li>
+            <li><span>Friday</span><span>9:00 am to 6:00 pm</span></li>
+            <li><span>Saturday</span><span>9:00 am to 4:00 pm</span></li>
+            <li><span>Sunday</span><span>10:00 am to 3:00 pm</span></li>
+          </ul>
+          <div style="display:flex; gap:12px; flex-wrap:wrap;">
+            <button class="btn btn-primary" data-open-modal="Signature Haircut">Request Appointment</button>
+            <a href="tel:+18563348231" class="btn btn-outline">Call (856) 334-8231</a>
+          </div>
+        </div>
+        <div class="visit-photo">
+          <img src="../assets/wair-studio-salon/studio.jpg" alt="Calm modern hair salon wash and styling area">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>Wair Studio Salon &middot; 795 East Route 70, Suite H, Marlton, NJ 08053</div>
+      <div>Homepage concept preview prepared for Wair Studio Salon</div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="bookingModal" aria-hidden="true">
+    <div class="modal" role="dialog" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" aria-label="Close">&times;</button>
+      <h3 id="modalTitle">Request an Appointment</h3>
+      <p class="sub">Tell us your hair goals and preferred day. Our Marlton front desk will confirm your time.</p>
+      <form id="bookingForm">
+        <div class="field">
+          <label for="w-name">Your Name</label>
+          <input id="w-name" type="text" required placeholder="First and last name">
+        </div>
+        <div class="field">
+          <label for="w-contact">Phone or Email</label>
+          <input id="w-contact" type="text" required placeholder="(856) 555-0192 or you@email.com">
+        </div>
+        <div class="field">
+          <label for="w-service">Service Interest</label>
+          <select id="w-service">
+            <option>Signature Haircut</option>
+            <option>Luxury Haircut Experience</option>
+            <option>Calligraphy Cut</option>
+            <option>Date Night Blowout</option>
+            <option>Color Gloss</option>
+            <option>Root Retouch</option>
+            <option>All Over Color</option>
+            <option>Highlight</option>
+            <option>Face Frame / Mini Highlight</option>
+            <option>Partial Lived-In Color</option>
+            <option>Full Lived-In Color</option>
+            <option>Hand-Tied Extensions Consultation</option>
+            <option>Complimentary Consultation</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="w-notes">Hair Length, Density or Notes</label>
+          <textarea id="w-notes" rows="2" placeholder="Preferred days or anything your stylist should know"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Send Request</button>
+      </form>
+      <div class="modal-done" id="bookingDone">
+        <h3 style="margin-bottom:8px;">Request Received<span id="w-who"></span></h3>
+        <p style="font-size:14px; color:var(--muted); margin-bottom:18px;">This interactive preview shows how guests can request a Wair Studio Salon visit directly from your homepage. For a live booking today, call (856) 334-8231.</p>
+        <button class="btn btn-outline" id="doneClose">Back to Preview</button>
+      </div>
+    </div>
+  </div>
+
+<script>
+(function(){
+  var tabs = document.querySelectorAll('.tab-btn');
+  tabs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tabs.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-selected','false'); });
+      document.querySelectorAll('.service-panel').forEach(function(p){ p.classList.remove('active'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-selected','true');
+      var panel = document.getElementById('panel-' + btn.getAttribute('data-tab'));
+      if (panel) panel.classList.add('active');
+    });
+  });
+
+  var modal = document.getElementById('bookingModal');
+  var form = document.getElementById('bookingForm');
+  var done = document.getElementById('bookingDone');
+  var select = document.getElementById('w-service');
+
+  function openModal(svc){
+    if (svc && select) {
+      for (var i = 0; i < select.options.length; i++) {
+        if (select.options[i].text.toLowerCase().indexOf(svc.toLowerCase()) !== -1) {
+          select.selectedIndex = i; break;
+        }
+      }
+    }
+    form.style.display = 'block';
+    done.classList.remove('show');
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+  }
+  document.querySelectorAll('[data-open-modal]').forEach(function(el){
+    el.addEventListener('click', function(){ openModal(el.getAttribute('data-open-modal')); });
+  });
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  document.getElementById('doneClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if (e.target === modal) closeModal(); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = document.getElementById('w-name').value.trim();
+    document.getElementById('w-who').textContent = n ? ', ' + n.split(' ')[0] : '';
+    form.style.display = 'none';
+    done.classList.add('show');
+  });
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-wair-studio-salon',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/wair-studio-salon',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>
