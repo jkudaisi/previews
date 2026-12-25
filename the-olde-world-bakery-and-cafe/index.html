@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%239E3B24'/></svg>">
+<title>The Olde World Bakery &amp; Cafe | Brick Oven Breads &amp; Cafe in Eastampton, NJ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #FAF5EC;
+    --paper: #FFFDF9;
+    --wheat: #EFE4D2;
+    --crust: #2C1B12;
+    --terracotta: #9E3B24;
+    --terracotta-dark: #7D2C19;
+    --sage: #4F5D46;
+    --muted: #665548;
+    --line: rgba(44, 27, 18, 0.13);
+    --radius: 16px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--cream);
+    color: var(--crust);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+
+  .top-strip {
+    background: var(--crust);
+    color: #F4E9D8;
+    font-size: 0.82rem;
+    text-align: center;
+    padding: 0.55rem 1rem;
+    letter-spacing: 0.02em;
+  }
+  .top-strip a { text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(250, 245, 236, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-wrap {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0.95rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .brand {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+  }
+  .brand-name {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--crust);
+  }
+  .brand-sub {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--terracotta);
+    font-weight: 600;
+    margin-top: 2px;
+  }
+  nav {
+    display: flex;
+    align-items: center;
+    gap: 1.6rem;
+    font-size: 0.92rem;
+    font-weight: 500;
+  }
+  nav a:hover { color: var(--terracotta); }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    padding: 0.72rem 1.35rem;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.92rem;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+    font-family: inherit;
+  }
+  .btn-primary {
+    background: var(--terracotta);
+    color: #FFFDF9;
+  }
+  .btn-primary:hover { background: var(--terracotta-dark); transform: translateY(-1px); }
+  .btn-outline {
+    background: transparent;
+    color: var(--crust);
+    border: 1.5px solid rgba(44, 27, 18, 0.28);
+  }
+  .btn-outline:hover { border-color: var(--terracotta); color: var(--terracotta); }
+
+  .container {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 1.25rem;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 3.5rem 0 4.5rem;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 3rem;
+    align-items: center;
+  }
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: var(--terracotta);
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+  .eyebrow::before {
+    content: "";
+    width: 24px;
+    height: 2px;
+    background: var(--terracotta);
+  }
+  h1, h2, h3 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 700;
+    line-height: 1.15;
+  }
+  .hero h1 {
+    font-size: clamp(2.35rem, 4.4vw, 3.65rem);
+    margin-bottom: 1.2rem;
+    letter-spacing: -0.01em;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--terracotta);
+    font-weight: 600;
+  }
+  .hero p {
+    color: var(--muted);
+    font-size: 1.06rem;
+    max-width: 52ch;
+    margin-bottom: 1.85rem;
+  }
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    margin-bottom: 2.2rem;
+  }
+  .hero-facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
+  }
+  .fact strong {
+    display: block;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.35rem;
+    color: var(--crust);
+  }
+  .fact span {
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+  .hero-media {
+    position: relative;
+  }
+  .hero-photo {
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 24px 50px rgba(44, 27, 18, 0.14);
+    aspect-ratio: 4 / 3;
+  }
+  .hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .hero-badge {
+    position: absolute;
+    bottom: -18px;
+    left: 22px;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 0.9rem 1.15rem;
+    box-shadow: 0 12px 28px rgba(44, 27, 18, 0.1);
+  }
+  .hero-badge strong {
+    display: block;
+    font-size: 0.88rem;
+    color: var(--terracotta);
+  }
+  .hero-badge span {
+    font-size: 0.82rem;
+    color: var(--muted);
+  }
+
+  /* Rituals Strip */
+  section { padding: 4.5rem 0; }
+  .section-head {
+    max-width: 650px;
+    margin-bottom: 2.5rem;
+  }
+  .section-head h2 {
+    font-size: clamp(1.85rem, 3vw, 2.55rem);
+    margin-bottom: 0.7rem;
+  }
+  .section-head p { color: var(--muted); }
+
+  .rituals {
+    background: var(--paper);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  .ritual-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+  .ritual-card {
+    background: var(--cream);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+  .ritual-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+  }
+  .ritual-body {
+    padding: 1.35rem;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .ritual-tag {
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--sage);
+    margin-bottom: 0.45rem;
+  }
+  .ritual-body h3 { font-size: 1.3rem; margin-bottom: 0.55rem; }
+  .ritual-body p { font-size: 0.92rem; color: var(--muted); }
+
+  /* Interactive Menu */
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-bottom: 2rem;
+  }
+  .tab-btn {
+    padding: 0.62rem 1.2rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--crust);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.18s ease;
+  }
+  .tab-btn.active, .tab-btn:hover {
+    background: var(--terracotta);
+    color: #FFFDF9;
+    border-color: var(--terracotta);
+  }
+  .menu-panel { display: none; }
+  .menu-panel.active { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.15rem; }
+  .menu-item {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 1.2rem 1.3rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+  .menu-item h4 {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.08rem;
+    margin-bottom: 0.25rem;
+  }
+  .menu-item p { font-size: 0.88rem; color: var(--muted); }
+  .price {
+    font-weight: 700;
+    color: var(--terracotta);
+    white-space: nowrap;
+    font-size: 0.95rem;
+  }
+  .menu-note {
+    margin-top: 1.5rem;
+    padding: 1rem 1.25rem;
+    background: var(--wheat);
+    border-radius: 12px;
+    font-size: 0.88rem;
+    color: var(--crust);
+  }
+
+  /* Story */
+  .story {
+    background: var(--crust);
+    color: #F8EFE2;
+  }
+  .story-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+  }
+  .story .eyebrow { color: #E4B263; }
+  .story .eyebrow::before { background: #E4B263; }
+  .story h2 { font-size: clamp(1.9rem, 3vw, 2.6rem); margin-bottom: 1.1rem; }
+  .story p { color: rgba(248, 239, 226, 0.84); margin-bottom: 1rem; }
+  .story-img {
+    border-radius: 18px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+  }
+  .story-img img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* Catering */
+  .catering-box {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 2.5rem;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 2rem;
+    align-items: center;
+  }
+  .catering-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem 1.2rem;
+    margin: 1.25rem 0 1.6rem;
+    font-size: 0.93rem;
+  }
+  .catering-list li::before {
+    content: "+ ";
+    color: var(--terracotta);
+    font-weight: 700;
+  }
+  .catering-card {
+    background: var(--wheat);
+    border-radius: 16px;
+    padding: 1.6rem;
+  }
+  .catering-card h3 { font-size: 1.3rem; margin-bottom: 0.6rem; }
+  .catering-card p { font-size: 0.9rem; color: var(--muted); margin-bottom: 1.2rem; }
+
+  /* Visit & Hours */
+  .visit-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+  .visit-card {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1.8rem;
+  }
+  .visit-card h3 { font-size: 1.35rem; margin-bottom: 1rem; }
+  .hours-table { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+  .hours-table td { padding: 0.5rem 0; border-bottom: 1px solid var(--line); }
+  .hours-table td:last-child { text-align: right; font-weight: 600; }
+  .hours-table tr:last-child td { border-bottom: none; }
+  .contact-line { margin-bottom: 0.85rem; font-size: 0.96rem; }
+  .contact-line strong { display: block; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 2.2rem 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .foot-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  /* Modal */
+  .modal-bg {
+    position: fixed;
+    inset: 0;
+    background: rgba(28, 17, 10, 0.56);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    z-index: 100;
+  }
+  .modal-bg.open { display: flex; }
+  .modal {
+    background: var(--paper);
+    border-radius: 18px;
+    max-width: 480px;
+    width: 100%;
+    padding: 1.8rem;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+    position: relative;
+  }
+  .modal-close {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--muted);
+  }
+  .modal h3 { font-size: 1.45rem; margin-bottom: 0.35rem; }
+  .modal p.sub { font-size: 0.88rem; color: var(--muted); margin-bottom: 1.2rem; }
+  .field { margin-bottom: 0.9rem; }
+  .field label { display: block; font-size: 0.82rem; font-weight: 600; margin-bottom: 0.3rem; }
+  .field input, .field select, .field textarea {
+    width: 100%;
+    padding: 0.65rem 0.8rem;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 0.92rem;
+    background: #FFFFFF;
+  }
+  .done-box { display: none; text-align: center; padding: 1.2rem 0; }
+  .done-box.show { display: block; }
+
+  @media (max-width: 900px) {
+    nav { display: none; }
+    .hero-grid, .ritual-grid, .story-grid, .catering-box, .visit-grid, .menu-panel.active {
+      grid-template-columns: 1fr;
+    }
+    .hero { padding: 2.2rem 0 3.2rem; }
+    .hero-badge { position: static; margin-top: 1rem; }
+    .catering-list { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="top-strip">
+  1000 Smithville Rd, Eastampton / Mount Holly, NJ 08060 &middot; BYOB Dining Room &middot; Call <a href="tel:+16092651270">(609) 265-1270</a>
+</div>
+
+<header>
+  <div class="nav-wrap">
+    <a href="#" class="brand">
+      <span class="brand-name">The Olde World Bakery &amp; Cafe</span>
+      <span class="brand-sub">Hearth Baked Since 1997</span>
+    </a>
+    <nav>
+      <a href="#rituals">Daily Cafe</a>
+      <a href="#menu">Menu</a>
+      <a href="#story">Our Story</a>
+      <a href="#catering">Catering</a>
+      <a href="#visit">Hours &amp; Visit</a>
+    </nav>
+    <button class="btn btn-primary" data-open-modal="Bakery &amp; Custom Order">Order / Inquire</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">Eastampton &amp; Mount Holly, NJ</div>
+        <h1>Brick-oven breads, <em>fine pastries</em>, and neighborhood cafe dining.</h1>
+        <p>Hand-shaped artisan loaves baked daily in our custom brick ovens, paired with homemade pastries, custom cakes, Wednesday through Friday BYOB dinners, and our Sunday Brunch.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">Explore the Menu</a>
+          <a href="tel:+16092651270" class="btn btn-outline">Call (609) 265-1270</a>
+        </div>
+        <div class="hero-facts">
+          <div class="fact"><strong>Since 1997</strong><span>Family-run in Eastampton</span></div>
+          <div class="fact"><strong>BYOB Dinner</strong><span>Wed - Fri, 4pm - 8pm</span></div>
+          <div class="fact"><strong>Sunday Brunch</strong><span>Sundays, 9am - 2pm</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <div class="hero-photo">
+          <img src="../assets/the-olde-world-bakery-and-cafe/hero-bread.jpg" alt="Freshly baked artisan brick-oven bread loaves">
+        </div>
+        <div class="hero-badge">
+          <strong>Open Tuesday - Sunday</strong>
+          <span>Fresh hearth loaves &amp; pastry cases starting at 7am</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rituals" class="rituals">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">From Morning Loaves to Evening Pizza</div>
+        <h2>Three ways neighbors gather at The Olde World</h2>
+        <p>Step inside and you will see our custom brick ovens firing daily loaves alongside full pastry and cookie cases.</p>
+      </div>
+      <div class="ritual-grid">
+        <article class="ritual-card">
+          <img src="../assets/the-olde-world-bakery-and-cafe/pastries.jpg" alt="Fresh pastries and eclairs in the bakery case">
+          <div class="ritual-body">
+            <div class="ritual-tag">Bakery Counter</div>
+            <h3>Artisan Breads &amp; Pastries</h3>
+            <p>Hearth-baked rolls, sourdough loaves, eclairs, cream puffs, almond horns, and custom occasion cakes made to order with 48 hours notice.</p>
+          </div>
+        </article>
+        <article class="ritual-card">
+          <img src="../assets/the-olde-world-bakery-and-cafe/pizza.jpg" alt="Brick oven pizza fresh from the hearth">
+          <div class="ritual-body">
+            <div class="ritual-tag">Wed - Fri Dinner &middot; BYOB</div>
+            <h3>Brick-Oven Pizza &amp; Pasta</h3>
+            <p>Join us Wednesday through Friday from 4pm to 8pm with waitress service for brick-oven pizzas, traditional Italian pasta dishes, and hot sandwiches.</p>
+          </div>
+        </article>
+        <article class="ritual-card">
+          <img src="../assets/the-olde-world-bakery-and-cafe/brunch.jpg" alt="Sunday brunch plates at the cafe">
+          <div class="ritual-body">
+            <div class="ritual-tag">Sundays 9am - 2pm &middot; BYOB</div>
+            <h3>Famous Sunday Brunch</h3>
+            <p>Bring your favorite morning bottle and relax with waitress service, 2-egg specials, brunch burritos, quesadillas, and warm bakery toast.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Baked &amp; Cooked Fresh</div>
+        <h2>Bakery &amp; Cafe Menu</h2>
+        <p>Browse our signature hearth rolls, brick-oven pizzas, pastry case favorites, and Sunday brunch plates. Call the store at (609) 265-1270 for daily specials or custom orders.</p>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="breads">Hearth Breads &amp; Rolls</button>
+        <button class="tab-btn" data-tab="pizza">Brick Oven Pizza</button>
+        <button class="tab-btn" data-tab="pastries">Pastry Case</button>
+        <button class="tab-btn" data-tab="brunch">Sunday Brunch</button>
+      </div>
+
+      <div class="menu-panel active" id="panel-breads">
+        <div class="menu-item"><div><h4>Dinner Rolls</h4><p>Hand-shaped and baked daily in our custom brick oven.</p></div><span class="price">$0.35 / $3.99 dz</span></div>
+        <div class="menu-item"><div><h4>Torpedo Rolls</h4><p>Crisp crust and tender crumb for classic sandwiches.</p></div><span class="price">$0.45 / $4.99 dz</span></div>
+        <div class="menu-item"><div><h4>Kaiser Rolls</h4><p>Golden hearth-baked kaiser rolls, fresh every morning.</p></div><span class="price">$0.70 / $7.99 dz</span></div>
+        <div class="menu-item"><div><h4>Brioche Rolls</h4><p>Rich, soft brioche rolls crafted with quality grains and flours.</p></div><span class="price">$0.75 / $8.99 dz</span></div>
+        <div class="menu-item"><div><h4>Round Rolls</h4><p>Traditional bakery round rolls for lunch and dinner tables.</p></div><span class="price">$0.75 / $8.99 dz</span></div>
+        <div class="menu-item"><div><h4>Hoagie Rolls</h4><p>Full-size artisan hoagie rolls baked fresh for local deli trays.</p></div><span class="price">$0.85 / $8.99 dz</span></div>
+      </div>
+
+      <div class="menu-panel" id="panel-pizza">
+        <div class="menu-item"><div><h4>Cheese Brick-Oven Pizza</h4><p>House tomato sauce with melted mozzarella cheese (12" / 14").</p></div><span class="price">$14 / $17</span></div>
+        <div class="menu-item"><div><h4>White Brick-Oven Pizza</h4><p>Creamy ricotta cheese with fresh garlic and mozzarella.</p></div><span class="price">Ask Daily</span></div>
+        <div class="menu-item"><div><h4>Classic Toppings</h4><p>Pepperoni, mushrooms, crumbled sausage, roasted peppers, Gaeta olives, roasted eggplant, artichoke, fresh mozzarella.</p></div><span class="price">$1.50 / $3.00</span></div>
+        <div class="menu-item"><div><h4>Specialty Toppings</h4><p>Steak, grilled chicken, prosciutto, baby clams, bacon, meatballs, hot or sweet cappocollo.</p></div><span class="price">$2.50 / $4.00</span></div>
+      </div>
+
+      <div class="menu-panel" id="panel-pastries">
+        <div class="menu-item"><div><h4>Chocolate Eclair</h4><p>Pate choux pastry filled with white pastry cream and dipped in chocolate ganache.</p></div><span class="price">$2.75</span></div>
+        <div class="menu-item"><div><h4>Cream Puff</h4><p>Light pate choux pastry filled with house white pastry cream.</p></div><span class="price">$2.25</span></div>
+        <div class="menu-item"><div><h4>Creme Brulee</h4><p>Traditional custard base topped with caramelized sugar. Ask about seasonal flavors.</p></div><span class="price">$4.50</span></div>
+        <div class="menu-item"><div><h4>Plain Ganache Brownie</h4><p>Traditional rich chocolate brownie finished with smooth ganache icing.</p></div><span class="price">$3.75</span></div>
+        <div class="menu-item"><div><h4>Almond Horn</h4><p>Almond paste pastry rolled in sliced almonds, glazed in apricot, and dipped in chocolate.</p></div><span class="price">In Case Daily</span></div>
+        <div class="menu-item"><div><h4>Custom Celebration Cakes</h4><p>Birthdays, weddings, anniversaries, religious milestones, and baby showers (48-hour notice).</p></div><span class="price">Made to Order</span></div>
+      </div>
+
+      <div class="menu-panel" id="panel-brunch">
+        <div class="menu-item"><div><h4>2 Egg Special</h4><p>Two eggs any style served with seasoned potatoes, choice of breakfast meat, and bakery toast.</p></div><span class="price">$8</span></div>
+        <div class="menu-item"><div><h4>Brunch Burrito</h4><p>Scrambled eggs, chorizo, onions, green peppers, and Colby Jack cheese with green salsa.</p></div><span class="price">$13</span></div>
+        <div class="menu-item"><div><h4>Brunch Quesadilla</h4><p>Flour tortilla filled with scrambled eggs, grilled chicken, and melted cheese.</p></div><span class="price">Sunday Special</span></div>
+        <div class="menu-item"><div><h4>Breakfast Sides</h4><p>Bacon, sausage patty, ham, pork roll, or turkey bacon ($4). Parma prosciutto, steak, or Italian sausage ($5).</p></div><span class="price">$4 / $5</span></div>
+      </div>
+
+      <div class="menu-note">
+        <strong>Ordering &amp; Allergen Advisory:</strong> All pastries and catering items can be ordered with 48 hours notice by calling <a href="tel:+16092651270" style="text-decoration:underline;font-weight:700;">(609) 265-1270</a>. Food may contain or come into contact with dairy, eggs, wheat, soybeans, tree nuts, peanuts, or shellfish.
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="story">
+    <div class="container story-grid">
+      <div>
+        <div class="eyebrow">Nearly 30 Years in Burlington County</div>
+        <h2>A family bakery built around custom brick ovens</h2>
+        <p>We established our bakery in Eastampton, NJ in 1997 after outgrowing our Browns Mills location. Over the past 28 years, our family worked together to build both a retail and wholesale bakery paired with a welcoming neighborhood cafe.</p>
+        <p>What started with hearth-baked breads, pastries, and celebration cakes grew to include breakfast sandwiches and lunches daily, Wednesday through Friday BYOB dinners with brick-oven pizza and pasta, and our Sunday Brunch.</p>
+        <button class="btn btn-primary" data-open-modal="Custom Cake or Special Order" style="margin-top:0.6rem;">Plan a Special Occasion Order</button>
+      </div>
+      <div class="story-img">
+        <img src="../assets/the-olde-world-bakery-and-cafe/hero-bread.jpg" alt="Artisan hearth loaves from The Olde World Bakery">
+      </div>
+    </div>
+  </section>
+
+  <section id="catering">
+    <div class="container">
+      <div class="catering-box">
+        <div>
+          <div class="eyebrow">To-Go Catering &amp; Events</div>
+          <h2>Hoagie trays, Italian entrees, and bakery platters</h2>
+          <p style="color:var(--muted);margin-top:0.6rem;">Let us cater your next family gathering or outdoor event. All hoagies and deli platters are made with Boar's Head cold cuts on our own hearth-baked rolls.</p>
+          <ul class="catering-list">
+            <li>Boar's Head Hoagie Trays</li>
+            <li>Traditional Italian Entrees</li>
+            <li>Appetizer &amp; Salad Trays</li>
+            <li>Cookie &amp; Pastry Platters</li>
+            <li>Custom Celebration Cakes</li>
+            <li>Dietary Customizations (48 hr)</li>
+          </ul>
+          <button class="btn btn-primary" data-open-modal="Catering Inquiry">Request Catering Details</button>
+        </div>
+        <div class="catering-card">
+          <h3>48-Hour Custom Notice</h3>
+          <p>With at least 48 hours notice, our kitchen and bakery team can customize menu items for your event and dietary requests. Call the store directly to confirm your pickup date.</p>
+          <a href="tel:+16092651270" class="btn btn-outline" style="width:100%;">Call (609) 265-1270</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Plan Your Visit</div>
+        <h2>Hours &amp; Location</h2>
+      </div>
+      <div class="visit-grid">
+        <div class="visit-card">
+          <h3>Hours of Operation</h3>
+          <table class="hours-table">
+            <tr><td>Monday</td><td>Closed</td></tr>
+            <tr><td>Tuesday</td><td>7:00 am - 4:00 pm</td></tr>
+            <tr><td>Wednesday (BYOB Dinner)</td><td>7:00 am - 8:00 pm</td></tr>
+            <tr><td>Thursday (BYOB Dinner)</td><td>7:00 am - 8:00 pm</td></tr>
+            <tr><td>Friday (BYOB Dinner)</td><td>7:00 am - 8:00 pm</td></tr>
+            <tr><td>Saturday</td><td>7:00 am - 4:00 pm</td></tr>
+            <tr><td>Sunday (Brunch 9am - 2pm)</td><td>7:00 am - 4:00 pm</td></tr>
+          </table>
+        </div>
+        <div class="visit-card">
+          <h3>Find Us in Eastampton</h3>
+          <div class="contact-line">
+            <strong>Address</strong>
+            1000 Smithville Road, Eastampton / Mount Holly, NJ 08060
+          </div>
+          <div class="contact-line">
+            <strong>Store Phone (Orders &amp; Inquiries)</strong>
+            <a href="tel:+16092651270" style="color:var(--terracotta);font-weight:700;">(609) 265-1270</a>
+          </div>
+          <div class="contact-line">
+            <strong>Email</strong>
+            <a href="mailto:gio@theoldeworldbakery.com">gio@theoldeworldbakery.com</a>
+          </div>
+          <button class="btn btn-primary" data-open-modal="General Inquiry" style="margin-top:0.5rem;">Send an Inquiry Note</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container foot-wrap">
+    <span>The Olde World Bakery &amp; Cafe &middot; 1000 Smithville Rd, Eastampton, NJ 08060</span>
+    <span>Concept preview prepared for The Olde World Bakery &amp; Cafe</span>
+  </div>
+</footer>
+
+<div class="modal-bg" id="orderModal" aria-hidden="true">
+  <div class="modal">
+    <button class="modal-close" id="closeModal" aria-label="Close">&times;</button>
+    <h3>Order &amp; Catering Inquiry</h3>
+    <p class="sub">Share what you are planning. For same-day orders, please call the store at (609) 265-1270.</p>
+    <form id="orderForm">
+      <div class="field">
+        <label for="ow-name">Your Name</label>
+        <input id="ow-name" type="text" required placeholder="First and last name">
+      </div>
+      <div class="field">
+        <label for="ow-phone">Phone Number</label>
+        <input id="ow-phone" type="tel" required placeholder="(609) 555-0199">
+      </div>
+      <div class="field">
+        <label for="ow-type">Inquiry Type</label>
+        <select id="ow-type">
+          <option>Bakery &amp; Custom Order</option>
+          <option>Custom Cake or Special Order</option>
+          <option>Catering Inquiry</option>
+          <option>Dinner or Sunday Brunch Table</option>
+          <option>General Inquiry</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="ow-notes">Details &amp; Pickup Date</label>
+        <textarea id="ow-notes" rows="3" placeholder="Tell us your guest count, cake flavor, or catering items"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" style="width:100%;">Submit Inquiry</button>
+    </form>
+    <div class="done-box" id="orderDone">
+      <h3>Thank you<span id="ow-who"></span>!</h3>
+      <p style="color:var(--muted);margin:0.6rem 0 1.2rem;">Your inquiry note is ready. In the live site, this goes straight to the bakery team, or you can call (609) 265-1270 anytime.</p>
+      <button class="btn btn-outline" id="doneClose">Back to Page</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var tabs = document.querySelectorAll('.tab-btn');
+  var panels = document.querySelectorAll('.menu-panel');
+  tabs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tabs.forEach(function(b){ b.classList.remove('active'); });
+      panels.forEach(function(p){ p.classList.remove('active'); });
+      btn.classList.add('active');
+      var target = document.getElementById('panel-' + btn.getAttribute('data-tab'));
+      if (target) target.classList.add('active');
+    });
+  });
+
+  var modal = document.getElementById('orderModal');
+  var form = document.getElementById('orderForm');
+  var done = document.getElementById('orderDone');
+  var select = document.getElementById('ow-type');
+
+  function openModal(type){
+    if (type && select) {
+      for (var i = 0; i < select.options.length; i++) {
+        if (select.options[i].text.toLowerCase().indexOf(type.toLowerCase()) !== -1) {
+          select.selectedIndex = i; break;
+        }
+      }
+    }
+    form.style.display = 'block';
+    done.classList.remove('show');
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
+  }
+  document.querySelectorAll('[data-open-modal]').forEach(function(el){
+    el.addEventListener('click', function(){ openModal(el.getAttribute('data-open-modal')); });
+  });
+  document.getElementById('closeModal').addEventListener('click', closeModal);
+  document.getElementById('doneClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if (e.target === modal) closeModal(); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = document.getElementById('ow-name').value.trim();
+    document.getElementById('ow-who').textContent = n ? ', ' + n.split(' ')[0] : '';
+    form.style.display = 'none';
+    done.classList.add('show');
+  });
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-the-olde-world-bakery-and-cafe',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/the-olde-world-bakery-and-cafe',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>

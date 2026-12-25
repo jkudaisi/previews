@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='8' fill='%231D2C24'/></svg>">
+<title>Alchemy Massage &amp; Skin | Holistic Massage &amp; Facial Suite in Medford, NJ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --linen: #F4F1EA;
+    --white: #FFFFFF;
+    --mist: #E4EAE3;
+    --moss: #1D2C24;
+    --moss-soft: #2E4237;
+    --sand: #B5925B;
+    --ink: #1F2521;
+    --muted: #5C655F;
+    --border: rgba(29, 44, 36, 0.12);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--linen);
+    color: var(--ink);
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    background: rgba(244, 241, 234, 0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 1rem 1.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .logo {
+    font-family: 'Fraunces', Georgia, serif;
+    font-size: 1.35rem;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    color: var(--moss);
+  }
+  .logo span {
+    display: block;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--sand);
+    font-weight: 600;
+  }
+  nav {
+    display: flex;
+    gap: 1.8rem;
+    font-size: 0.88rem;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  nav a:hover { color: var(--moss); }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.72rem 1.4rem;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.2s ease;
+  }
+  .btn-moss { background: var(--moss); color: #F7F4EE; }
+  .btn-moss:hover { background: var(--moss-soft); transform: translateY(-1px); }
+  .btn-ghost { background: transparent; border: 1px solid rgba(29, 44, 36, 0.26); color: var(--moss); }
+  .btn-ghost:hover { border-color: var(--moss); background: rgba(29, 44, 36, 0.04); }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+
+  /* Centered Sanctuary Hero */
+  .hero {
+    padding: 4rem 0 4.5rem;
+    text-align: center;
+  }
+  .kicker {
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: var(--sand);
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+  h1, h2, h3 {
+    font-family: 'Fraunces', Georgia, serif;
+    font-weight: 500;
+    line-height: 1.15;
+    color: var(--moss);
+  }
+  .hero h1 {
+    font-size: clamp(2.4rem, 4.6vw, 3.8rem);
+    max-width: 16ch;
+    margin: 0 auto 1.2rem;
+  }
+  .hero h1 em { font-style: italic; color: var(--sand); font-weight: 400; }
+  .hero p.lead {
+    max-width: 56ch;
+    margin: 0 auto 2rem;
+    color: var(--muted);
+    font-size: 1.02rem;
+  }
+  .hero-btns {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.85rem;
+    margin-bottom: 3rem;
+  }
+  .arch-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1.35fr 1fr;
+    gap: 1.5rem;
+    align-items: end;
+  }
+  .arch-card {
+    border-radius: 180px 180px 16px 16px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    background: var(--white);
+  }
+  .arch-card.side { aspect-ratio: 3 / 4; }
+  .arch-card.center { aspect-ratio: 4 / 3; border-radius: 24px; }
+  .arch-card img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* Philosophy */
+  section { padding: 4.5rem 0; }
+  .philosophy {
+    background: var(--white);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  .phil-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 3.5rem;
+    align-items: center;
+  }
+  .phil-photo {
+    border-radius: 20px;
+    overflow: hidden;
+    aspect-ratio: 4 / 5;
+  }
+  .phil-photo img { width: 100%; height: 100%; object-fit: cover; }
+  .phil-text h2 { font-size: clamp(1.9rem, 3vw, 2.5rem); margin-bottom: 1.1rem; }
+  .phil-text p { color: var(--muted); margin-bottom: 1rem; font-size: 0.97rem; }
+  .pillars {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    margin-top: 1.8rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+  }
+  .pillar strong { display: block; font-family: 'Fraunces', serif; font-size: 1.05rem; color: var(--moss); margin-bottom: 0.25rem; }
+  .pillar span { font-size: 0.82rem; color: var(--muted); }
+
+  /* Service Menu */
+  .sec-head {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 1.2rem;
+    margin-bottom: 2.2rem;
+  }
+  .sec-head h2 { font-size: clamp(1.9rem, 3vw, 2.55rem); }
+  .tab-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .s-tab {
+    padding: 0.58rem 1.15rem;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--white);
+    color: var(--moss);
+    font-size: 0.86rem;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: inherit;
+    transition: all 0.18s ease;
+  }
+  .s-tab.active, .s-tab:hover {
+    background: var(--moss);
+    color: #F7F4EE;
+    border-color: var(--moss);
+  }
+  .s-panel { display: none; }
+  .s-panel.active { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+  .service-row {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 1.5rem 1.65rem;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 1.5rem;
+    align-items: start;
+  }
+  .service-row h3 { font-size: 1.25rem; margin-bottom: 0.45rem; }
+  .service-row p { font-size: 0.92rem; color: var(--muted); max-width: 68ch; }
+  .service-meta {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.65rem;
+  }
+  .service-price {
+    font-family: 'Fraunces', serif;
+    font-size: 1.12rem;
+    color: var(--moss);
+    font-weight: 600;
+  }
+  .service-dur { font-size: 0.78rem; color: var(--sand); font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; }
+
+  /* Botanical Band */
+  .botanical {
+    background: var(--moss);
+    color: #EEF1EC;
+  }
+  .botanical h2 { color: #F7F4EE; font-size: clamp(1.85rem, 3vw, 2.45rem); margin-bottom: 1rem; }
+  .bot-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 3rem;
+    align-items: center;
+  }
+  .bot-grid p { color: rgba(238, 241, 236, 0.82); margin-bottom: 1rem; }
+  .bot-list {
+    list-style: none;
+    display: grid;
+    gap: 0.65rem;
+    margin-top: 1.2rem;
+    font-size: 0.93rem;
+  }
+  .bot-list li {
+    padding-left: 1.25rem;
+    position: relative;
+  }
+  .bot-list li::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--sand);
+    position: absolute;
+    left: 0;
+    top: 0.55rem;
+  }
+  .bot-img {
+    border-radius: 18px;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+  }
+  .bot-img img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* Location */
+  .loc-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 2rem;
+  }
+  .loc-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 2rem;
+  }
+  .loc-card h3 { font-size: 1.35rem; margin-bottom: 0.9rem; }
+  .loc-note {
+    background: var(--mist);
+    border-radius: 12px;
+    padding: 1rem 1.15rem;
+    font-size: 0.88rem;
+    color: var(--moss);
+    margin-top: 1.1rem;
+  }
+  .detail-item { margin-bottom: 0.9rem; font-size: 0.94rem; }
+  .detail-item span { display: block; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--sand); font-weight: 600; }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2.2rem 0;
+    font-size: 0.84rem;
+    color: var(--muted);
+  }
+  .foot-flex { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+
+  /* Slide-over Booking Drawer */
+  .drawer-bg {
+    position: fixed;
+    inset: 0;
+    background: rgba(20, 31, 25, 0.52);
+    display: none;
+    justify-content: flex-end;
+    z-index: 100;
+  }
+  .drawer-bg.open { display: flex; }
+  .drawer {
+    background: var(--white);
+    width: 100%;
+    max-width: 440px;
+    height: 100%;
+    padding: 2rem 1.65rem;
+    overflow-y: auto;
+    position: relative;
+  }
+  .drawer-close {
+    position: absolute;
+    top: 16px;
+    right: 18px;
+    background: none;
+    border: none;
+    font-size: 1.6rem;
+    cursor: pointer;
+    color: var(--muted);
+  }
+  .drawer h3 { font-size: 1.5rem; margin-bottom: 0.4rem; }
+  .drawer p.sub { font-size: 0.88rem; color: var(--muted); margin-bottom: 1.4rem; }
+  .f-group { margin-bottom: 1rem; }
+  .f-group label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--moss); margin-bottom: 0.3rem; }
+  .f-group input, .f-group select, .f-group textarea {
+    width: 100%;
+    padding: 0.68rem 0.82rem;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 0.92rem;
+    background: var(--linen);
+  }
+  .drawer-done { display: none; padding: 2rem 0; text-align: center; }
+  .drawer-done.show { display: block; }
+
+  @media (max-width: 860px) {
+    nav { display: none; }
+    .arch-gallery { grid-template-columns: 1fr; }
+    .arch-card.side { display: none; }
+    .phil-grid, .bot-grid, .loc-grid, .pillars { grid-template-columns: 1fr; }
+    .service-row { grid-template-columns: 1fr; }
+    .service-meta { align-items: flex-start; text-align: left; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      Alchemy Massage &amp; Skin
+      <span>Medford, New Jersey</span>
+    </a>
+    <nav>
+      <a href="#sanctuary">Sanctuary</a>
+      <a href="#services">Services</a>
+      <a href="#holistic">Holistic Care</a>
+      <a href="#visit">Visit Suite</a>
+    </nav>
+    <button class="btn btn-moss" data-open-drawer="Intuitive Swedish Massage">Request Appointment</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="kicker">Intimate Massage &amp; Skincare Suite &middot; Medford, NJ</div>
+      <h1>A quiet sanctuary where <em>transformation</em> occurs.</h1>
+      <p class="lead">Step away from everyday noise into a heart-centered massage and skin suite. Customized therapeutic bodywork, Himalayan salt stone rituals, and lymphatic facial treatments designed around your wellness goals.</p>
+      <div class="hero-btns">
+        <button class="btn btn-moss" data-open-drawer="Coleen's Signature Facial">Book a Treatment</button>
+        <a href="#services" class="btn btn-ghost">View Treatment Menu</a>
+      </div>
+      <div class="arch-gallery">
+        <div class="arch-card side">
+          <img src="../assets/alchemy-massage-and-skin/stones.jpg" alt="Warm Himalayan salt stones and botanical oils">
+        </div>
+        <div class="arch-card center">
+          <img src="../assets/alchemy-massage-and-skin/hero-massage.jpg" alt="Restorative therapeutic massage treatment">
+        </div>
+        <div class="arch-card side">
+          <img src="../assets/alchemy-massage-and-skin/facial.jpg" alt="Holistic lymphatic facial treatment">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sanctuary" class="philosophy">
+    <div class="wrap phil-grid">
+      <div class="phil-photo">
+        <img src="../assets/alchemy-massage-and-skin/sanctuary.jpg" alt="Peaceful botanical spa suite atmosphere">
+      </div>
+      <div class="phil-text">
+        <div class="kicker">A Place to Rest, Renew, and Escape</div>
+        <h2>Seen, heard, and unhurried from the moment you arrive.</h2>
+        <p>Alchemy is an intimate hideaway massage and skin suite in Medford, NJ. Every session is thoughtfully curated with a heart-centered approach that supports your mind, body, and spirit.</p>
+        <p>With decades of hands-on skincare and bodywork experience, Coleen pairs clinical-grade, organic, cruelty-free products with intuitive massage modalities. Aromatherapy and hot towel treatments are always complimentary.</p>
+        <div class="pillars">
+          <div class="pillar"><strong>100% Natural Oils</strong><span>Organic jojoba &amp; essential oil sensory journey</span></div>
+          <div class="pillar"><strong>Heated Table</strong><span>Cocooned in soft bedding for deep rest</span></div>
+          <div class="pillar"><strong>By Appointment</strong><span>Private one-on-one suite in Medford</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Curated Treatments</div>
+          <h2>Massage &amp; Facial Menu</h2>
+        </div>
+        <div class="tab-bar" role="tablist">
+          <button class="s-tab active" data-tab="massage">Massage &amp; Journeys</button>
+          <button class="s-tab" data-tab="facials">Facials &amp; Lymphatic</button>
+          <button class="s-tab" data-tab="policies">First Visit &amp; Policies</button>
+        </div>
+      </div>
+
+      <div class="s-panel active" id="panel-massage">
+        <div class="service-row">
+          <div>
+            <h3>Intuitive Swedish Massage</h3>
+            <p>Begins with an organic aromatherapy sensory journey blended into jojoba oil. Relaxing Swedish techniques with light to medium pressure, tailored intuitively to your body's needs.</p>
+          </div>
+          <div class="service-meta">
+            <span class="service-dur">60 Min / 90 Min</span>
+            <span class="service-price">$95 / $125</span>
+            <button class="btn btn-ghost" data-open-drawer="Intuitive Swedish Massage">Request</button>
+          </div>
+        </div>
+        <div class="service-row">
+          <div>
+            <h3>Nature's Healer for Anxiety or Insomnia</h3>
+            <p>Hand-carved warm Himalayan salt crystal stones paired with organic scented or unscented oils and an extended scalp massage to calm the nervous system and support restorative sleep.</p>
+          </div>
+          <div class="service-meta">
+            <span class="service-dur">60 Min / 90 Min</span>
+            <span class="service-price">$110 / $140</span>
+            <button class="btn btn-ghost" data-open-drawer="Nature's Healer for Anxiety or Insomnia">Request</button>
+          </div>
+        </div>
+        <div class="service-row">
+          <div>
+            <h3>Advanced Medical Deep Tissue</h3>
+            <p>Slow, deliberate myofascial release and trigger point therapy blended with Swedish relaxation, arnica salves, and therapeutic heated salt stones to release chronic pain and knots.</p>
+          </div>
+          <div class="service-meta">
+            <span class="service-dur">60 Min / 90 Min</span>
+            <span class="service-price">$105 / $135</span>
+            <button class="btn btn-ghost" data-open-drawer="Advanced Medical Deep Tissue">Request</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="s-panel" id="panel-facials">
+        <div class="service-row">
+          <div>
+            <h3>Coleen's Signature Facial: The Dermazen</h3>
+            <p>Four-phase luxury treatment combining lymphatic facial massage, accelerated exfoliation, Rezenerate product infusion, 20-minute light therapy, and scalp, neck, and arm massage.</p>
+          </div>
+          <div class="service-meta">
+            <span class="service-dur">90 Minutes</span>
+            <span class="service-price">$185 (Reg. $210)</span>
+            <button class="btn btn-ghost" data-open-drawer="Coleen's Signature Facial: The Dermazen">Request</button>
+          </div>
+        </div>
+        <div class="service-row">
+          <div>
+            <h3>European Classic Facial</h3>
+            <p>European facial meets sculpting lymphatic face and neck massage, complete with gentle exfoliation and a deeply hydrating masque for a radiant glow.</p>
+          </div>
+          <div class="service-meta">
+            <span class="service-dur">60 Minutes</span>
+            <span class="service-price">$95</span>
+            <button class="btn btn-ghost" data-open-drawer="European Classic Facial">Request</button>
+          </div>
+        </div>
+        <div class="service-row">
+          <div>
+            <h3>Customized Facial</h3>
+            <p>Tailored to your skin goals with detailed skin analysis, clean clinical-grade double cleansing, deep exfoliation, and an optional simple home skincare plan.</p>
+          </div>
+          <div class="service-meta">
+            <span class="service-dur">75 Minutes</span>
+            <span class="service-price">From $130</span>
+            <button class="btn btn-ghost" data-open-drawer="Customized Facial">Request</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="s-panel" id="panel-policies">
+        <div class="service-row">
+          <div>
+            <h3>Before Your First Appointment</h3>
+            <p>All services are by appointment only (no walk-ins). Please bring your completed intake and office policy forms to your first visit. All services are subject to New Jersey sales tax.</p>
+          </div>
+          <div class="service-meta"><span class="service-dur">First Visit</span></div>
+        </div>
+        <div class="service-row">
+          <div>
+            <h3>Cancellation &amp; Rescheduling Notice</h3>
+            <p>Weekday cancellations require 24 hours notice; evening and weekend appointments require 48 hours notice. Late cancellations are subject to half the service price. Rescheduled visits must be booked within 7 days.</p>
+          </div>
+          <div class="service-meta"><span class="service-dur">24h / 48h Policy</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="holistic" class="botanical">
+    <div class="wrap bot-grid">
+      <div>
+        <div class="kicker">The Alchemy Method</div>
+        <h2>Clinical-grade clean skincare meets restorative touch.</h2>
+        <p>There is no overnight fix for healthy skin or lasting calm. Together, we build a thoughtful, noninvasive rhythm of care that feels good and delivers visible results.</p>
+        <ul class="bot-list">
+          <li>Cruelty-free, organic, clean-beauty certified skincare formulas</li>
+          <li>Connective tissue and lymphatic facial massage to reduce puffiness</li>
+          <li>Complimentary aromatherapy sensory journey and hot towels with every visit</li>
+          <li>Serving Medford, Marlton, Mount Laurel, Cherry Hill, Tabernacle, and South Jersey</li>
+        </ul>
+      </div>
+      <div class="bot-img">
+        <img src="../assets/alchemy-massage-and-skin/facial.jpg" alt="Gentle lymphatic facial massage">
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap">
+      <div class="loc-grid">
+        <div class="loc-card">
+          <div class="kicker">Location &amp; Arrival</div>
+          <h3>Ironstone Office Complex</h3>
+          <div class="detail-item">
+            <span>Suite Address</span>
+            520 Stokes Road, Building D, Suite 5D, Medford, NJ 08055
+          </div>
+          <div class="detail-item">
+            <span>Finding Building D</span>
+            The brick building with a white steeple directly behind CVS on Stokes Road.
+          </div>
+          <div class="loc-note">
+            Please note: Our private suite is located on the second floor and stairs are used to access the suite. All visits are by appointment only.
+          </div>
+        </div>
+        <div class="loc-card">
+          <div class="kicker">Direct Contact</div>
+          <h3>Schedule with Coleen</h3>
+          <div class="detail-item">
+            <span>Phone</span>
+            <a href="tel:+16097522961" style="font-weight:600;color:var(--moss);">(609) 752-2961</a>
+          </div>
+          <div class="detail-item">
+            <span>Email</span>
+            <a href="mailto:Alchemybycoleen@gmail.com">Alchemybycoleen@gmail.com</a>
+          </div>
+          <div class="detail-item">
+            <span>Hours</span>
+            By appointment (typical daytime hours 9:00 am - 3:30 pm; select evenings/weekends)
+          </div>
+          <button class="btn btn-moss" data-open-drawer="Intuitive Swedish Massage" style="margin-top:0.6rem;width:100%;">Request an Appointment</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-flex">
+    <span>&copy; 2026 Alchemy Massage &amp; Skin &middot; 520 Stokes Rd, Suite 5D, Medford, NJ</span>
+    <span>Concept preview prepared for Alchemy Massage &amp; Skin</span>
+  </div>
+</footer>
+
+<div class="drawer-bg" id="bookDrawer" aria-hidden="true">
+  <div class="drawer">
+    <button class="drawer-close" id="closeDrawer" aria-label="Close">&times;</button>
+    <h3>Request an Appointment</h3>
+    <p class="sub">Share your preferred treatment and window. Coleen will confirm availability by phone or email.</p>
+    <form id="bookForm">
+      <div class="f-group">
+        <label for="a-name">Full Name</label>
+        <input id="a-name" type="text" required placeholder="Your name">
+      </div>
+      <div class="f-group">
+        <label for="a-phone">Phone or Email</label>
+        <input id="a-phone" type="text" required placeholder="(609) 555-0142 or email">
+      </div>
+      <div class="f-group">
+        <label for="a-service">Treatment</label>
+        <select id="a-service">
+          <option>Intuitive Swedish Massage ($95 / $125)</option>
+          <option>Nature's Healer for Anxiety or Insomnia ($110 / $140)</option>
+          <option>Advanced Medical Deep Tissue ($105 / $135)</option>
+          <option>Coleen's Signature Facial: The Dermazen ($185)</option>
+          <option>European Classic Facial ($95)</option>
+          <option>Customized Facial (From $130)</option>
+        </select>
+      </div>
+      <div class="f-group">
+        <label for="a-notes">Preferred Day / Wellness Notes</label>
+        <textarea id="a-notes" rows="3" placeholder="Any pressure preferences, skin goals, or preferred days"></textarea>
+      </div>
+      <button type="submit" class="btn btn-moss" style="width:100%;">Send Request</button>
+    </form>
+    <div class="drawer-done" id="bookDone">
+      <h3>Request received<span id="a-who"></span></h3>
+      <p style="color:var(--muted);margin:0.7rem 0 1.4rem;">Thank you for reaching out to Alchemy Massage &amp; Skin. You can also call (609) 752-2961 directly for scheduling.</p>
+      <button class="btn btn-ghost" id="doneDrawer">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var tabs = document.querySelectorAll('.s-tab');
+  var panels = document.querySelectorAll('.s-panel');
+  tabs.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tabs.forEach(function(b){ b.classList.remove('active'); });
+      panels.forEach(function(p){ p.classList.remove('active'); });
+      btn.classList.add('active');
+      var el = document.getElementById('panel-' + btn.getAttribute('data-tab'));
+      if (el) el.classList.add('active');
+    });
+  });
+
+  var drawer = document.getElementById('bookDrawer');
+  var form = document.getElementById('bookForm');
+  var done = document.getElementById('bookDone');
+  var sel = document.getElementById('a-service');
+
+  function openDrawer(svc){
+    if (svc && sel) {
+      for (var i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].text.toLowerCase().indexOf(svc.toLowerCase()) !== -1) {
+          sel.selectedIndex = i; break;
+        }
+      }
+    }
+    form.style.display = 'block';
+    done.classList.remove('show');
+    drawer.classList.add('open');
+    drawer.setAttribute('aria-hidden', 'false');
+  }
+  function closeDrawer(){
+    drawer.classList.remove('open');
+    drawer.setAttribute('aria-hidden', 'true');
+  }
+  document.querySelectorAll('[data-open-drawer]').forEach(function(el){
+    el.addEventListener('click', function(){ openDrawer(el.getAttribute('data-open-drawer')); });
+  });
+  document.getElementById('closeDrawer').addEventListener('click', closeDrawer);
+  document.getElementById('doneDrawer').addEventListener('click', closeDrawer);
+  drawer.addEventListener('click', function(e){ if (e.target === drawer) closeDrawer(); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = document.getElementById('a-name').value.trim();
+    document.getElementById('a-who').textContent = n ? ', ' + n.split(' ')[0] : '';
+    form.style.display = 'none';
+    done.classList.add('show');
+  });
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-alchemy-massage-and-skin',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/alchemy-massage-and-skin',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>
