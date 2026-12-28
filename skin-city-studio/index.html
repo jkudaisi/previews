@@ -1,41 +1,426 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Skin City Studio | homepage concept by Jed</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--bg:#f7f5f2;--ink:#1d1b1a;--acc:#9c6b5a;--acc2:#c9b28f;--soft:#ece6df;--on:#ffffff;--on2:#1b1b1b;--f1:"Playfair Display",serif;--f2:"DM Sans",sans-serif;--photo:url(../assets/spa.jpg) center/cover}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Skin City Studio | Skincare concept by Jed</title>
+<meta name="description" content="Concept homepage for Skin City Studio, 5501 Rt 42 Unit 9, Turnersville, NJ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tenor+Sans&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ivory:#f7f4ef;--stone:#ece6dd;--sand:#e2d8cb;--ink:#23211f;--ink2:#4a4540;--clay:#b9826a;--clay-d:#9a6750;--sage:#8a9a86;--line:#d9d0c4}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:var(--f2),system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}ul{list-style:none}
-.tag{position:fixed;right:12px;bottom:12px;font:600 11px/1 system-ui,sans-serif;letter-spacing:.04em;background:rgba(255,255,255,.95);color:#444;padding:7px 11px;border-radius:99px;box-shadow:0 1px 8px rgba(0,0,0,.25);z-index:99}
-.note{font:12px/1.55 system-ui,sans-serif;color:var(--ink);opacity:.62;padding:26px clamp(18px,5vw,56px) 64px;text-align:center;max-width:860px;margin:0 auto}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;background:var(--acc);color:var(--on);padding:14px 26px;border-radius:99px;font-weight:700;font-size:15px;transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.2)}
-.btn.g{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
-.hrow{display:flex;justify-content:space-between;gap:14px;font-size:14.5px;padding:4px 0;border-bottom:1px solid rgba(128,128,128,.25)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,5vw,56px)}
-.ph{background:var(--photo)}
+body{background:var(--ivory);color:var(--ink);font-family:"Figtree",system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+ul{list-style:none}
+.nowrap{white-space:nowrap}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(18px,4vw,52px)}
+h1,h2,h3,.serif{font-family:"Tenor Sans",Georgia,serif;font-weight:400}
 
-.shell{display:flex;min-height:100vh}
-aside{width:300px;flex:none;background:var(--acc);color:var(--on);padding:44px 32px;display:flex;flex-direction:column;position:sticky;top:0;height:100vh;overflow:auto}
-.logo{font:700 clamp(30px,3vw,40px)/1.03 var(--f1)}
-.kind{margin-top:14px;font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;opacity:.88}
-aside nav{margin-top:44px;display:flex;flex-direction:column;gap:16px;font-size:18px;font-weight:500}
-aside nav a{border-bottom:1px solid rgba(255,255,255,.3);padding-bottom:10px}
-.bk{margin-top:30px;background:var(--on);color:var(--acc);text-align:center;padding:14px;font-weight:700;border-radius:4px}
-.addr{margin-top:auto;padding-top:30px;font-size:14px;line-height:1.6}
-.addr b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:4px;opacity:.85}
-main{flex:1;min-width:0;padding:clamp(18px,4vw,44px)}
-.top{display:grid;grid-template-columns:1.25fr 1fr;min-height:340px}
-.pic{background:var(--photo);border-radius:4px 0 0 4px;min-height:240px}
-.ttl{background:var(--soft);padding:clamp(22px,3vw,34px);display:flex;flex-direction:column;justify-content:center;border-radius:0 4px 4px 0}
-h1{font:700 clamp(28px,3.4vw,44px)/1.1 var(--f1);letter-spacing:-.01em}
-.sub{margin-top:14px;font-size:16.5px;opacity:.85}
-.sl{font:700 13px var(--f2);letter-spacing:.14em;text-transform:uppercase;margin:34px 0 12px;color:var(--acc)}
-.svc{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
-.svc li{border:1.5px solid var(--ink);border-radius:4px;padding:18px;min-height:110px}
-.svc i{font:italic 500 15px var(--f1);color:var(--acc);display:block;margin-bottom:6px}
-.svc b{font:700 19px/1.2 var(--f1)}
-.svc span{display:block;font-size:13.5px;margin-top:6px;opacity:.75}
-.visit{margin-top:34px;border-top:2px solid var(--ink);padding-top:20px;max-width:520px}
-.visit h2{font:700 13px var(--f2);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
-.visit p{font-weight:500}
-@media(max-width:860px){.shell{display:block}aside{position:static;width:auto;height:auto;padding:22px clamp(18px,5vw,40px)}aside nav{flex-direction:row;flex-wrap:wrap;gap:8px 20px;margin-top:18px;font-size:15px}aside nav a{border:0;padding:0}.bk{display:inline-block;padding:12px 22px;margin-top:18px}.addr{display:none}.top{grid-template-columns:1fr}.pic{border-radius:4px 4px 0 0}.ttl{border-radius:0 0 4px 4px}}
-</style></head><body><div class="shell"><aside id="top"><div class="logo">Skin City Studio</div><div class="kind">Facial and skincare studio &middot; Turnersville</div><nav><a href="#top">Home</a><a href="#services">About Me</a><a href="#visit">Services</a><a href="#visit">Shop</a></nav><a class="bk" href="#visit">Reserve an appointment</a><div class="addr"><b>Visit</b><div>5501 NJ-42, Suite 9, Turnersville, NJ 08012</div><div>(856) 315-1900</div></div></aside><main><div class="top"><div class="pic ph"></div><div class="ttl"><h1>Your best skin starts with a plan</h1><p class="sub">HydraFacial, guided skin plans and customized facials in Turnersville, from Tina, a NJ licensed esthetician. Quality treatments, attainable skincare, real results.</p></div></div><div class="sl" id="services">Services</div><ul class="svc"><li><i>01</i><b>HydraFacial</b></li><li><i>02</i><b>Guided skin plans</b></li><li><i>03</i><b>Customized facials</b></li><li><i>04</i><b>Loyalty membership</b></li><li><i>05</i><b>Gift cards</b></li></ul><div class="visit" id="visit"><h2>Visit</h2><p>5501 NJ-42, Suite 9, Turnersville, NJ 08012</p><p>(856) 315-1900</p></div></main></div><p class="note">This is an unofficial homepage concept for Skin City Studio, designed by Jed (Jedidiah Kudaisi) as a free idea. It is not their live website. Details come from their public site (skincitystudio.com). Photos are placeholders. <a href="https://jkudaisi.github.io/jedidiah-kudaisi/" style="text-decoration:underline">About Jed</a>.</p><div class="tag">Concept by Jed</div><script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-skin-city-studio',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/skin-city-studio',{keepalive:true}).catch(function(){})}catch(e){}})();</script></body></html>
+.announce{background:var(--ink);color:#f1ebe3;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;text-align:center;padding:9px 16px}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(247,244,239,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:16px;padding-bottom:16px}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo b{font-family:"Tenor Sans",serif;font-weight:400;font-size:24px;letter-spacing:.22em;text-transform:uppercase}
+.logo span{font-size:10.5px;letter-spacing:.42em;text-transform:uppercase;color:var(--clay-d);margin-top:5px}
+nav.links{display:flex;align-items:center;gap:clamp(14px,2.2vw,32px);font-size:14px;font-weight:600;letter-spacing:.04em}
+nav.links a:hover{color:var(--clay-d)}
+.btn{display:inline-block;padding:14px 26px;font-weight:600;font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;transition:background .2s,color .2s}
+.btn.dark{background:var(--ink);color:#f7f4ef}
+.btn.dark:hover{background:var(--clay-d)}
+.btn.ghost{box-shadow:inset 0 0 0 1px var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#f7f4ef}
+.btn.light{background:var(--ivory);color:var(--ink)}
+nav.links .btn{padding:11px 18px}
+
+.hero{padding:clamp(28px,4vw,56px) 0 clamp(40px,6vw,80px)}
+.hero-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(12px,1.6vw,20px);align-items:stretch}
+.hero .copy{grid-column:span 5;display:flex;flex-direction:column;justify-content:center;padding:clamp(10px,2vw,30px) clamp(6px,2vw,30px) clamp(10px,2vw,30px) 0}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--clay-d)}
+h1{font-size:clamp(42px,5.6vw,76px);line-height:1.02;margin:16px 0 20px;letter-spacing:-.005em}
+h1 em{font-style:normal;color:var(--clay-d)}
+.hero .lead{font-size:clamp(16px,1.4vw,18px);color:var(--ink2);max-width:440px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero .p1{grid-column:span 4;position:relative;overflow:hidden}
+.hero .p2{grid-column:span 3;display:grid;grid-template-rows:1.25fr .75fr;gap:clamp(12px,1.6vw,20px)}
+.hero .p1 img{width:100%;height:100%;object-fit:cover;object-position:center 20%;min-height:520px}
+.hero .p2 img{width:100%;height:100%;object-fit:cover}
+.hero .p2 .cap{position:relative;overflow:hidden;background:var(--sand)}
+.hero .label{position:absolute;left:14px;bottom:14px;background:rgba(247,244,239,.92);padding:6px 12px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.hero .p1{position:relative}
+
+.pillars{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--stone)}
+.pillars .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.pillars div{padding:30px clamp(14px,2.4vw,34px);border-left:1px solid var(--line)}
+.pillars div:first-child{border-left:0;padding-left:0}
+.pillars h3{font-size:24px;margin-bottom:6px}
+.pillars p{font-size:15px;color:var(--ink2)}
+
+section.block{padding:clamp(60px,8vw,110px) 0}
+.sec-head{max-width:700px;margin-bottom:clamp(28px,4vw,48px)}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head h2{font-size:clamp(34px,4.6vw,56px);line-height:1.06;margin:12px 0 12px}
+.sec-head p{color:var(--ink2);font-size:17px}
+
+.svc-layout{display:grid;grid-template-columns:300px 1fr;gap:clamp(22px,4vw,56px);align-items:start}
+.tabs{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.tab{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:18px 4px;border-bottom:1px solid var(--line);font-family:"Tenor Sans",serif;font-size:21px;color:var(--ink2);transition:color .15s,padding .15s}
+.tab small{font-family:"Figtree",sans-serif;font-size:12px;letter-spacing:.16em;color:var(--clay-d)}
+.tab[aria-selected="true"]{color:var(--ink);padding-left:14px;box-shadow:inset 3px 0 0 var(--clay)}
+.panel{display:none}
+.panel.active{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,3vw,44px);align-items:stretch;background:#fff;border:1px solid var(--line)}
+.panel .body{padding:clamp(24px,3.4vw,48px)}
+.panel .num{font-size:12px;letter-spacing:.24em;color:var(--clay-d);font-weight:700}
+.panel h3{font-size:clamp(30px,3.6vw,44px);line-height:1.05;margin:10px 0 14px}
+.panel p{color:var(--ink2)}
+.panel ul{margin-top:18px;display:grid;gap:8px}
+.panel li{padding-left:22px;position:relative;font-size:15.5px}
+.panel li::before{content:"";position:absolute;left:0;top:10px;width:10px;height:1px;background:var(--clay)}
+.panel figure{min-height:360px;background:var(--sand)}
+.panel figure img{width:100%;height:100%;object-fit:cover}
+.panel .btn{margin-top:24px}
+
+.featured{background:var(--ink);color:#f3ede5}
+.featured .eyebrow{color:#d9a98f}
+.featured .sec-head p{color:#cfc5b9}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feat{border:1px solid rgba(243,237,229,.18);overflow:hidden;background:#2b2826}
+.feat figure{aspect-ratio:4/4.6;overflow:hidden}
+.feat img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.feat:hover img{transform:scale(1.04)}
+.feat .txt{padding:22px 22px 26px}
+.feat .txt small{font-size:12px;letter-spacing:.22em;color:#d9a98f}
+.feat h3{font-size:26px;margin:6px 0 6px}
+.feat p{color:#cfc5b9;font-size:15px}
+
+.about{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(26px,5vw,72px);align-items:center}
+.about figure{position:relative}
+.about figure img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 30%}
+.about .tag{position:absolute;left:-14px;bottom:24px;background:var(--clay);color:#fff;padding:12px 18px}
+.about .tag b{display:block;font-family:"Tenor Sans",serif;font-weight:400;font-size:20px}
+.about .tag span{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase}
+.about h2{font-size:clamp(34px,4.6vw,54px);line-height:1.06;margin:12px 0 16px}
+.about p+p{margin-top:12px}
+.about p{color:var(--ink2)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.three div{border-top:1px solid var(--clay);padding-top:12px}
+.three b{display:block;font-family:"Tenor Sans",serif;font-weight:400;font-size:19px;color:var(--ink)}
+.three span{font-size:14px;color:var(--ink2)}
+
+.member{background:var(--stone)}
+.mem-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.mem{background:var(--ivory);padding:clamp(26px,3.4vw,46px);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;min-height:260px}
+.mem.clay{background:var(--clay);color:#fff;border-color:var(--clay)}
+.mem h3{font-size:clamp(28px,3.2vw,38px);line-height:1.08;margin:10px 0 10px}
+.mem p{color:var(--ink2)}
+.mem.clay p{color:#fbeee7}
+.mem.clay .eyebrow{color:#fbeee7}
+.mem .btn{align-self:flex-start;margin-top:22px}
+
+.addons{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.addons span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 20px;font-size:15px;font-weight:600}
+
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);background:#fff}
+.visit .info{padding:clamp(26px,4vw,56px)}
+.visit h2{font-size:clamp(34px,4.4vw,52px);line-height:1.05;margin:12px 0 20px}
+.vrow{display:grid;grid-template-columns:110px 1fr;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.vrow b{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--clay-d);padding-top:4px;font-weight:700}
+.visit figure img{width:100%;height:100%;object-fit:cover;min-height:380px}
+.big-phone{font-family:"Tenor Sans",serif;font-size:28px}
+
+footer{padding:44px 0 86px;text-align:center;border-top:1px solid var(--line)}
+footer .logo{align-items:center}
+.concept{margin:16px auto 0;max-width:780px;font-size:12.5px;padding:0 18px;color:#6d655d}
+.concept a{text-decoration:underline}
+.tag-fixed{position:fixed;right:12px;bottom:12px;font:700 11px/1 "Figtree",sans-serif;letter-spacing:.08em;background:#fff;color:var(--ink);padding:8px 12px;border:1px solid var(--line);z-index:60}
+
+.modal{position:fixed;inset:0;background:rgba(35,33,31,.6);display:none;align-items:center;justify-content:center;padding:18px;z-index:100}
+.modal.open{display:flex}
+.dialog{background:var(--ivory);max-width:540px;width:100%;padding:clamp(24px,4vw,40px);position:relative;max-height:92vh;overflow:auto;border-top:4px solid var(--clay)}
+.dialog h3{font-size:34px;line-height:1.05;margin-bottom:6px}
+.dialog .sub{font-size:14px;color:var(--ink2);margin-bottom:16px}
+.close{position:absolute;right:16px;top:12px;font-size:30px;line-height:1}
+.field{display:block;margin-bottom:12px}
+.field span{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--clay-d);margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;padding:11px 12px;border:1px solid var(--line);font:inherit;background:#fff;color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dialog .btn{width:100%;margin-top:4px}
+.done{display:none;text-align:center;padding:16px 0}
+.done.show{display:block}
+.done b{display:block;font-family:"Tenor Sans",serif;font-weight:400;font-size:34px;color:var(--clay-d);margin-bottom:8px}
+
+@media (max-width:980px){
+  .hero .copy{grid-column:span 12;padding-right:0}
+  .hero .p1{grid-column:span 7}
+  .hero .p2{grid-column:span 5}
+  .hero .p1 img{min-height:420px}
+  .svc-layout{grid-template-columns:1fr}
+  .tabs{flex-direction:row;overflow-x:auto;gap:8px;border-top:0;padding-bottom:6px}
+  .tab{white-space:nowrap;border:1px solid var(--line);padding:9px 16px;font-size:17px;background:#fff}
+  .tab small{display:none}
+  .tab[aria-selected="true"]{background:var(--ink);color:#fff;padding-left:16px;box-shadow:none}
+  .about,.mem-grid,.visit{grid-template-columns:1fr}
+  .feat-grid{grid-template-columns:1fr 1fr}
+  nav.links a:not(.btn){display:none}
+}
+@media (max-width:640px){
+  .panel.active{grid-template-columns:1fr}
+  .panel figure{min-height:0;aspect-ratio:4/3}
+  .pillars .wrap{grid-template-columns:1fr}
+  .pillars div{border-left:0;border-top:1px solid var(--line);padding:20px 0}
+  .pillars div:first-child{border-top:0}
+  .feat-grid{grid-template-columns:1fr}
+  .three{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr}
+  .hero .p1 img{min-height:320px}
+  .vrow{grid-template-columns:1fr;gap:2px}
+  .about .tag{left:10px}
+  .logo b{font-size:20px}
+}
+</style>
+</head>
+<body>
+<div class="announce">HydraFacial &middot; Guided skin plans &middot; Customized facials &middot; Turnersville, NJ</div>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><b>Skin City</b><span>Aesthetics Studio</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#featured">Featured</a>
+      <a href="#tina">Meet Tina</a>
+      <a href="#membership">Membership</a>
+      <a href="#visit">Visit</a>
+      <button class="btn dark" data-open>Reserve</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="copy">
+      <div class="eyebrow">Turnersville, New Jersey</div>
+      <h1>Your best skin starts with <em>a plan.</em></h1>
+      <p class="lead">South Jersey's trusted destination for HydraFacial, guided skin plans and customized facials, with Tina, a NJ licensed esthetician.</p>
+      <div class="btns">
+        <button class="btn dark" data-open>Reserve an appointment</button>
+        <a class="btn ghost" href="#services">Explore services</a>
+      </div>
+    </div>
+    <div class="p1">
+      <img src="../assets/skin-city-studio/tina-hydrafacial.jpg" alt="Tina standing beside the Hydrafacial Syndeo machine">
+      <span class="label">Syndeo HydraFacial</span>
+    </div>
+    <div class="p2">
+      <div class="cap"><img src="../assets/skin-city-studio/tina-treatment.jpg" alt="Tina performing a skin treatment"></div>
+      <div class="cap"><img src="../assets/skin-city-studio/led-mask.jpg" alt="Client wearing an LED light therapy mask"></div>
+    </div>
+  </div>
+</section>
+
+<div class="pillars">
+  <div class="wrap">
+    <div><h3>Quality Treatments</h3><p>Advanced treatments, innovative technology and professional-grade skincare products.</p></div>
+    <div><h3>Attainable Skincare</h3><p>Affordable skincare, so you can achieve effective results. Consistency is the key.</p></div>
+    <div><h3>Real Results</h3><p>A personalized approach that creates a plan tailored specifically to you.</p></div>
+  </div>
+</div>
+
+<section class="block" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Services</div>
+      <h2>A skincare menu of both modern and timeless</h2>
+      <p>Choose a category to see how each treatment supports your skin.</p>
+    </div>
+    <div class="svc-layout">
+      <div class="tabs" role="tablist" aria-label="Service categories">
+        <button class="tab" role="tab" id="t-hydra" aria-controls="p-hydra" aria-selected="true">HydraFacial <small>01</small></button>
+        <button class="tab" role="tab" id="t-facial" aria-controls="p-facial" aria-selected="false">Customized Facials <small>02</small></button>
+        <button class="tab" role="tab" id="t-corr" aria-controls="p-corr" aria-selected="false">Corrective Treatments <small>03</small></button>
+        <button class="tab" role="tab" id="t-lift" aria-controls="p-lift" aria-selected="false">Microcurrent &amp; Lift <small>04</small></button>
+        <button class="tab" role="tab" id="t-consult" aria-controls="p-consult" aria-selected="false">Skin Consultations <small>05</small></button>
+      </div>
+      <div>
+        <div class="panel active" role="tabpanel" id="p-hydra" aria-labelledby="t-hydra">
+          <div class="body">
+            <div class="num">01 / HydraFacial</div>
+            <h3>Syndeo: HydraFacial elevated</h3>
+            <p>Focused on skin health and guided by results. A deep cleaning facial customizable for all skin types.</p>
+            <ul><li>Cleanse</li><li>Exfoliate</li><li>Peel</li><li>Extract</li><li>Replenish</li></ul>
+            <button class="btn dark" data-open data-svc="HydraFacial">Reserve HydraFacial</button>
+          </div>
+          <figure><img src="../assets/skin-city-studio/hydrafacial-client.jpg" alt="Client receiving a HydraFacial"></figure>
+        </div>
+        <div class="panel" role="tabpanel" id="p-facial" aria-labelledby="t-facial" hidden>
+          <div class="body">
+            <div class="num">02 / Customized Facials</div>
+            <h3>Skin City Facial</h3>
+            <p>A fully customized facial designed for your skin, built around your skin type and concerns.</p>
+            <ul><li>Personalized to your skin</li><li>Professional-grade products</li><li>Enhancements available as add-ons</li></ul>
+            <button class="btn dark" data-open data-svc="Skin City Facial">Reserve a facial</button>
+          </div>
+          <figure><img src="../assets/skin-city-studio/facial-treatment.jpg" alt="Esthetician giving a facial treatment"></figure>
+        </div>
+        <div class="panel" role="tabpanel" id="p-corr" aria-labelledby="t-corr" hidden>
+          <div class="body">
+            <div class="num">03 / Corrective Treatments</div>
+            <h3>Correct, calm and renew</h3>
+            <p>The first step in the path to maintaining healthier skin. Microchannel therapy is the next generation of microneedling, focused on stimulation, not inflammation.</p>
+            <ul><li>Acne facials</li><li>Chemical peels</li><li>Microdermabrasion</li><li>Microchannel therapy with peptides and growth factors, for skin tightening and acne scarring</li></ul>
+            <button class="btn dark" data-open data-svc="Corrective treatment">Reserve a treatment</button>
+          </div>
+          <figure><img src="../assets/skin-city-studio/facial-client.jpg" alt="Client during a facial treatment"></figure>
+        </div>
+        <div class="panel" role="tabpanel" id="p-lift" aria-labelledby="t-lift" hidden>
+          <div class="body">
+            <div class="num">04 / Microcurrent</div>
+            <h3>24K Gold Luxury Lift Facial</h3>
+            <p>An FDA cleared, non-invasive face lift. Sculpt, tone and tighten the face and neck to stimulate collagen and rejuvenate skin, like a workout for the face.</p>
+            <ul><li>Microcurrent lifting</li><li>Face and neck</li><li>Collagen stimulation</li></ul>
+            <button class="btn dark" data-open data-svc="24K Gold Luxury Lift Facial">Reserve the lift facial</button>
+          </div>
+          <figure><img src="../assets/skin-city-studio/led-therapy.jpg" alt="Client relaxing during LED light therapy"></figure>
+        </div>
+        <div class="panel" role="tabpanel" id="p-consult" aria-labelledby="t-consult" hidden>
+          <div class="body">
+            <div class="num">05 / Skincare Consultations</div>
+            <h3>Personalized skin assessments</h3>
+            <p>A complete skin analysis and a custom skincare protocol that is right for you, with expert esthetician advice to keep your skin healthy.</p>
+            <ul><li>Complete skin analysis</li><li>Custom skincare protocol</li><li>Guided regimen</li></ul>
+            <button class="btn dark" data-open data-svc="Skincare consultation">Book a consultation</button>
+          </div>
+          <figure><img src="../assets/skin-city-studio/products.jpg" alt="Hydrafacial machine with skincare products"></figure>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block featured" id="featured">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Featured services</div>
+      <h2>Client favorites</h2>
+    </div>
+    <div class="feat-grid">
+      <article class="feat"><figure><img src="../assets/skin-city-studio/tina-hydrafacial.jpg" alt="Hydrafacial Syndeo"></figure><div class="txt"><small>01</small><h3>Syndeo: HydraFacial Elevated</h3><p>Focused on skin health and guided by results.</p></div></article>
+      <article class="feat"><figure><img src="../assets/skin-city-studio/facial-treatment.jpg" alt="Customized facial"></figure><div class="txt"><small>02</small><h3>Skin City Facial</h3><p>A fully customized facial designed for your skin.</p></div></article>
+      <article class="feat"><figure><img src="../assets/skin-city-studio/facial-client.jpg" alt="Lift facial treatment"></figure><div class="txt"><small>03</small><h3>24K Gold Luxury Lift Facial</h3><p>Sculpt, tone and tighten the face like a workout.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="tina">
+  <div class="wrap about">
+    <figure>
+      <img src="../assets/skin-city-studio/tina-treatment.jpg" alt="Tina, NJ licensed esthetician, treating a client">
+      <div class="tag"><b>Tina</b><span>NJ Licensed Esthetician</span></div>
+    </figure>
+    <div>
+      <div class="eyebrow">About me</div>
+      <h2>My dedication. Your skin commitment. Our journey.</h2>
+      <p>Hi, my name is Tina, a NJ Licensed Esthetician active in the aesthetics world since 2012. Starting my career as a surgical assistant in dermatology, I found a true passion for skin. This inspired me to continue education, attend advanced trainings and stay current with the ever-evolving technology trends in skincare.</p>
+      <p>Professional treatment and a guided regimen are key. I have had the opportunity to provide skincare for all ages, skin types and skin conditions. Healthy skin is essential, and my goal is to help you achieve it.</p>
+      <div class="three">
+        <div><b>Committed to Quality</b><span>Never compromise on treatments and products.</span></div>
+        <div><b>Attainable Skincare</b><span>Consistency is the key.</span></div>
+        <div><b>Results Driven</b><span>For all ages, skin types and skin conditions.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="eyebrow">Enhancements</div>
+      <h2>Personalize any treatment</h2>
+      <p>Great add-ons are available to personalize any skincare treatment.</p>
+    </div>
+    <div class="addons"><span>LED Light Therapy</span><span>Eye &amp; Lip Perk</span><span>HF Boosters</span><span>Lymphatic Therapy</span><span>Brow Design</span></div>
+  </div>
+</section>
+
+<section class="block member" id="membership">
+  <div class="wrap mem-grid">
+    <div class="mem">
+      <div><div class="eyebrow">Loyalty program</div><h3>A Membership that Matters</h3><p>Explore Skin City's loyalty program and keep your skin plan consistent.</p></div>
+      <button class="btn ghost" data-open data-svc="Loyalty membership">Ask about membership</button>
+    </div>
+    <div class="mem clay">
+      <div><div class="eyebrow">Gift cards</div><h3>A perfect gift for someone special</h3><p>Skin City gift cards are available online and in-store.</p></div>
+      <button class="btn light" data-open data-svc="Gift card">Ask about gift cards</button>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="visit">
+  <div class="wrap">
+    <div class="visit">
+      <div class="info">
+        <div class="eyebrow">Visit the studio</div>
+        <h2>Come visit Skin City</h2>
+        <div class="vrow"><b>Studio</b><span>Skin City Studio<br>5501 Rt 42 Unit 9, Turnersville, NJ 08012</span></div>
+        <div class="vrow"><b>Phone</b><span><a class="big-phone nowrap" href="tel:8563151900">856-315-1900</a></span></div>
+        <div class="vrow"><b>Email</b><span><a href="mailto:tina@skincitystudio.com">tina@skincitystudio.com</a></span></div>
+        <div class="vrow"><b>Serving</b><span>Turnersville, Washington Twp, Sewell and surrounding South Jersey communities</span></div>
+        <div class="btns"><button class="btn dark" data-open>Reserve an appointment</button></div>
+      </div>
+      <figure><img src="../assets/skin-city-studio/led-mask.jpg" alt="LED light therapy at Skin City Studio"></figure>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="logo"><b>Skin City</b><span>Aesthetics Studio</span></div>
+  <p class="concept">This is an unofficial homepage concept for Skin City Studio, designed by Jed (Jedidiah Kudaisi) as a free idea. It is not their live website. Details and photos come from their public site, skincitystudio.com. <a href="https://jkudaisi.github.io/jedidiah-kudaisi/">About Jed</a>.</p>
+</footer>
+<div class="tag-fixed">Concept by Jed</div>
+
+<div class="modal" id="reserve" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+  <div class="dialog">
+    <button class="close" aria-label="Close" data-close>&times;</button>
+    <form id="rform">
+      <h3 id="mtitle">Reserve an appointment</h3>
+      <p class="sub">Concept form. Nothing is sent. To book for real, call <a class="nowrap" href="tel:8563151900">856-315-1900</a>.</p>
+      <label class="field"><span>Name</span><input name="name" required autocomplete="name"></label>
+      <div class="two">
+        <label class="field"><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+        <label class="field"><span>Phone</span><input name="phone" type="tel" autocomplete="tel"></label>
+      </div>
+      <label class="field"><span>Service</span>
+        <select name="svc" id="svc"><option>HydraFacial</option><option>Skin City Facial</option><option>Corrective treatment</option><option>24K Gold Luxury Lift Facial</option><option>Skincare consultation</option><option>Loyalty membership</option><option>Gift card</option></select>
+      </label>
+      <label class="field"><span>Preferred date</span><input name="date" type="date"></label>
+      <label class="field"><span>Skin goals or questions</span><textarea name="notes" rows="3"></textarea></label>
+      <button class="btn dark" type="submit">Send request</button>
+    </form>
+    <div class="done" id="done"><b>Thank you</b><p>Your request is noted in this concept preview. Nothing was sent. Call <a class="nowrap" href="tel:8563151900">856-315-1900</a> to book with Skin City.</p><p style="margin-top:16px"><button class="btn ghost" data-close>Close</button></p></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function select(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');var p=document.getElementById(x.getAttribute('aria-controls'));p.classList.toggle('active',on);if(on){p.removeAttribute('hidden')}else{p.setAttribute('hidden','')}})}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){select(t)});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();select(n)}})});
+  var modal=document.getElementById('reserve'),form=document.getElementById('rform'),done=document.getElementById('done'),last=null;
+  function open(e){if(e)e.preventDefault();last=document.activeElement;var s=e&&e.currentTarget&&e.currentTarget.getAttribute('data-svc');if(s){document.getElementById('svc').value=s}form.style.display='';done.classList.remove('show');modal.classList.add('open');document.body.style.overflow='hidden';var f=form.querySelector('input');if(f)f.focus()}
+  function close(){modal.classList.remove('open');document.body.style.overflow='';if(last&&last.focus)last.focus()}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',open)});
+  document.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',close)});
+  modal.addEventListener('click',function(e){if(e.target===modal)close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});
+  form.addEventListener('submit',function(e){e.preventDefault();form.style.display='none';done.classList.add('show')});
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-skin-city-studio',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/skin-city-studio',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>

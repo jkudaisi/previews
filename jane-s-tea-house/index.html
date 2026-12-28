@@ -1,38 +1,493 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Jane&#x27;s Tea House | homepage concept by Jed</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,700;1,400&family=Outfit:wght@400;500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--bg:#fbf4f4;--ink:#2b1418;--acc:#a63d57;--acc2:#6c8f6a;--soft:#f3e1e3;--on:#ffffff;--on2:#ffffff;--f1:"Fraunces",serif;--f2:"Outfit",sans-serif;--photo:url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%27600%27%20height%3D%27600%27%3E%3Ctext%20x%3D%2750%25%27%20y%3D%2758%25%27%20text-anchor%3D%27middle%27%20dominant-baseline%3D%27middle%27%20font-family%3D%27Georgia%2Cserif%27%20font-size%3D%27360%27%20font-weight%3D%27700%27%20fill%3D%27white%27%20fill-opacity%3D%27.25%27%3EJT%3C/text%3E%3C/svg%3E") center/70% no-repeat, linear-gradient(135deg,var(--acc),var(--acc2))}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Jane's Tea House | Afternoon tea concept by Jed</title>
+<meta name="description" content="Concept homepage for Jane's Tea House, 602 Station Ave, Haddon Heights, NJ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fbf6ef;--paper:#fffdf9;--blush:#f6e3e1;--rose:#b8506a;--rose-d:#8e3a51;--plum:#4a2a35;--ink:#3a2a2e;--gold:#b9965a;--sage:#7d8f72;--line:#e8d9cf}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:var(--f2),system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}ul{list-style:none}
-.tag{position:fixed;right:12px;bottom:12px;font:600 11px/1 system-ui,sans-serif;letter-spacing:.04em;background:rgba(255,255,255,.95);color:#444;padding:7px 11px;border-radius:99px;box-shadow:0 1px 8px rgba(0,0,0,.25);z-index:99}
-.note{font:12px/1.55 system-ui,sans-serif;color:var(--ink);opacity:.62;padding:26px clamp(18px,5vw,56px) 64px;text-align:center;max-width:860px;margin:0 auto}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;background:var(--acc);color:var(--on);padding:14px 26px;border-radius:99px;font-weight:700;font-size:15px;transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.2)}
-.btn.g{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
-.hrow{display:flex;justify-content:space-between;gap:14px;font-size:14.5px;padding:4px 0;border-bottom:1px solid rgba(128,128,128,.25)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,5vw,56px)}
-.ph{background:var(--photo)}
+body{background:var(--cream);color:var(--ink);font-family:"Nunito Sans",system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.nowrap{white-space:nowrap}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
 
-header{display:flex;align-items:center;justify-content:space-between;gap:14px 24px;padding:24px 0;flex-wrap:wrap}
-.logo{font:700 clamp(22px,3vw,30px)/1.05 var(--f1);color:var(--acc)}
-nav{display:flex;gap:clamp(14px,2.5vw,32px);font-weight:500;flex-wrap:wrap}
-.hero{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,5vw,60px);align-items:center;padding:10px 0 56px}
-.eyebrow{display:inline-block;background:var(--soft);padding:8px 16px;border-radius:99px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-h1{font:700 clamp(34px,5.2vw,64px)/1.05 var(--f1);letter-spacing:-.02em;margin:20px 0 18px}
-.sub{font-size:clamp(16px,1.6vw,19px);max-width:540px;opacity:.85}
-.hero .btns{margin-top:26px}
-.vis{position:relative;min-height:440px}
-.arch{position:absolute;inset:0 0 34px 34px;border-radius:999px 999px 28px 28px;background:var(--photo)}
-.sun{position:absolute;left:0;top:56px;width:110px;height:110px;border-radius:50%;background:var(--acc2)}
-.sec{padding:20px 0 40px}
-.sec h2,.visit h2{font:700 13px var(--f2);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:18px}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px}
-.cards li{border-top:2px solid var(--ink);padding-top:12px}
-.cards b{display:block;font:700 14px var(--f1);color:var(--acc);margin-bottom:4px}
-.cards span{font-weight:700;font-size:17px;line-height:1.3}
-.cards em{display:block;font-style:normal;font-size:14px;opacity:.72;margin-top:4px}
-.visit{background:var(--soft);border-radius:24px;padding:28px clamp(20px,4vw,40px);margin:10px 0 0;display:grid;gap:4px}
-.visit p{font-size:16.5px;font-weight:500}
-.visit .hrs{max-width:420px;margin-top:10px}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.vis{min-height:300px;order:-1}}
-</style></head><body><div class="wrap" id="top"><header><div class="logo">Jane&#x27;s Tea House</div><nav><a href="#top">Menus</a><a href="#services">Reservations</a><a href="#visit">Catering</a><a href="#visit">Events</a></nav></header><section class="hero"><div><span class="eyebrow">Afternoon tea and tea bar &middot; Haddon Heights, NJ</span><h1>Reinventing tea time</h1><p class="sub">Named after our mother Jane. Book a curated afternoon tea, plan a Par-Tea, or stop by the tea bar, then snap a photo at the selfie station with hats and props.</p><div class="btns"><a class="btn " href="#visit">Book your table</a><a class="btn g" href="#services">Plan a Par-Tea</a></div></div><div class="vis"><div class="sun"></div><div class="arch ph"></div></div></section><section class="sec" id="services"><h2>Tea time</h2><ul class="cards"><li><b>01</b><span>Curated afternoon tea</span></li><li><b>02</b><span>Tea bar</span></li><li><b>03</b><span>Par-Teas and events</span></li><li><b>04</b><span>Catering</span></li><li><b>05</b><span>Order to go</span></li></ul></section><div class="visit" id="visit"><h2>Visit</h2><p>602 Station Ave, Haddon Heights, NJ 08035</p><p>856-508-0080</p><div class="hrs"><div class="hrow"><span>Tea bar Wed to Fri 10am to 3pm, tea by reservation Wed to Sun</span></div></div></div></div><p class="note">This is an unofficial homepage concept for Jane&#x27;s Tea House, designed by Jed (Jedidiah Kudaisi) as a free idea. It is not their live website. Details come from their public site (janesteahouse.com). Photos are placeholders. <a href="https://jkudaisi.github.io/jedidiah-kudaisi/" style="text-decoration:underline">About Jed</a>.</p><div class="tag">Concept by Jed</div><script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-jane-s-tea-house',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/jane-s-tea-house',{keepalive:true}).catch(function(){})}catch(e){}})();</script></body></html>
+.ribbon{background:var(--plum);color:#f8ece6;font-size:12.5px;letter-spacing:.08em;text-align:center;padding:9px 16px}
+.ribbon span{opacity:.9}
+.ribbon b{color:#f3d3a6;font-weight:700}
+
+.mast{padding:26px 0 10px;text-align:center}
+.mast img{width:92px;height:92px;border-radius:50%;margin:0 auto 10px;box-shadow:0 0 0 6px var(--paper),0 0 0 7px var(--line)}
+.mast .name{font:600 clamp(34px,5vw,52px)/1 "Cormorant Garamond",serif;letter-spacing:.02em;color:var(--plum)}
+.mast .tag{font:italic 500 18px "Cormorant Garamond",serif;color:var(--rose);margin-top:4px}
+nav.main{display:flex;justify-content:center;gap:clamp(14px,3vw,38px);flex-wrap:wrap;padding:14px 0 18px;border-bottom:1px solid var(--line);font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--plum)}
+nav.main a:hover{color:var(--rose)}
+nav.main .book{color:var(--rose)}
+
+.hero{padding:clamp(24px,4vw,44px) 0 0}
+.hero-grid{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:clamp(12px,2vw,22px);align-items:end;padding-bottom:clamp(36px,5vw,64px)}
+.hero-grid figure{position:relative;overflow:hidden;background:var(--blush)}
+.hero-grid .side{border-radius:220px 220px 14px 14px;aspect-ratio:3/3.7}
+.hero-grid .mid{border-radius:320px 320px 18px 18px;aspect-ratio:3/3.5}
+.hero-grid img{width:100%;height:100%;object-fit:cover}
+.hero-copy{max-width:760px;margin:0 auto clamp(24px,3.5vw,40px);text-align:center}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--rose)}
+.kicker::before,.kicker::after{content:"";width:34px;height:1px;background:var(--gold)}
+h1{font:600 clamp(40px,6.4vw,78px)/1.02 "Cormorant Garamond",serif;color:var(--plum);margin:14px 0 16px}
+h1 em{font-style:italic;color:var(--rose)}
+.lead{font-size:clamp(16px,1.5vw,18.5px);max-width:620px;margin:0 auto;color:#5a454b}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:800;font-size:14px;letter-spacing:.06em;transition:transform .15s,box-shadow .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.solid{background:var(--rose);color:#fff;box-shadow:0 10px 24px rgba(184,80,106,.25)}
+.btn.solid:hover{background:var(--rose-d)}
+.btn.line{box-shadow:inset 0 0 0 1.5px var(--plum);color:var(--plum)}
+
+.band{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.facts div{padding:26px 18px;text-align:center;border-left:1px solid var(--line)}
+.facts div:first-child{border-left:0}
+.facts b{display:block;font:600 30px/1 "Cormorant Garamond",serif;color:var(--rose)}
+.facts span{display:block;font-size:13.5px;margin-top:6px;color:#5a454b}
+
+section.block{padding:clamp(56px,8vw,96px) 0}
+.sec-head{text-align:center;max-width:680px;margin:0 auto clamp(28px,4vw,46px)}
+.sec-head h2{font:600 clamp(32px,4.4vw,50px)/1.05 "Cormorant Garamond",serif;color:var(--plum);margin:10px 0 12px}
+.sec-head p{color:#5a454b}
+
+.tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tier{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:30px 26px;position:relative}
+.tier.feature{background:var(--plum);color:#f8ece6;border-color:var(--plum)}
+.tier .lvl{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.tier h3{font:600 34px/1 "Cormorant Garamond",serif;margin:8px 0 14px}
+.tier ul{list-style:none}
+.tier li{padding:8px 0 8px 22px;position:relative;border-bottom:1px dashed rgba(150,120,110,.3);font-size:15px}
+.tier li::before{content:"";position:absolute;left:2px;top:16px;width:8px;height:8px;border-radius:50%;border:1.5px solid var(--rose)}
+.tier.feature li::before{border-color:#f3d3a6}
+.tier .plus{font:italic 500 17px "Cormorant Garamond",serif;margin-bottom:6px;color:var(--rose)}
+.tier.feature .plus{color:#f3d3a6}
+.tiers-note{text-align:center;margin-top:22px;font-size:14px;color:#6b555b}
+
+.menu{background:var(--blush)}
+.tabs{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:30px}
+.tab{padding:11px 22px;border-radius:999px;background:var(--paper);border:1px solid var(--line);font-weight:800;font-size:13.5px;letter-spacing:.06em;color:var(--plum)}
+.tab[aria-selected="true"]{background:var(--rose);border-color:var(--rose);color:#fff}
+.panel{display:none;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:clamp(22px,4vw,44px)}
+.panel.active{display:grid;grid-template-columns:1.4fr .8fr;gap:clamp(22px,4vw,48px);align-items:start}
+.panel h3{font:600 32px/1.1 "Cormorant Garamond",serif;color:var(--plum);margin-bottom:6px}
+.panel .sub{font-size:14.5px;color:#6b555b;margin-bottom:18px}
+.mgroup{margin-top:18px}
+.mgroup h4{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--rose);margin-bottom:6px}
+.mrow{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15.5px}
+.mrow span:last-child{font-weight:800;color:var(--plum);white-space:nowrap}
+.mrow small{display:block;color:#7a646a;font-size:13px}
+.panel figure{border-radius:180px 180px 16px 16px;overflow:hidden;aspect-ratio:3/4;background:var(--blush)}
+.panel figure img{width:100%;height:100%;object-fit:cover}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{background:var(--blush);border-radius:999px;padding:6px 13px;font-size:13.5px;font-weight:600;color:var(--plum)}
+
+.story{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(26px,5vw,64px);align-items:center}
+.story figure{position:relative}
+.story figure img{border-radius:260px 260px 20px 20px;width:100%}
+.story .stamp{position:absolute;right:-10px;bottom:26px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font-size:13px;box-shadow:0 12px 30px rgba(74,42,53,.12)}
+.story .stamp b{display:block;font:600 20px "Cormorant Garamond",serif;color:var(--rose)}
+.story h2{font:600 clamp(32px,4.4vw,50px)/1.05 "Cormorant Garamond",serif;color:var(--plum);margin:10px 0 16px}
+.story p+p{margin-top:12px}
+.story .who{margin-top:18px;font-weight:800;color:var(--plum)}
+.vals{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.vals span{border:1px solid var(--gold);color:var(--plum);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700}
+
+.events{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,52px);align-items:center}
+.ev-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ev{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px}
+.ev b{display:block;font:600 22px/1.1 "Cormorant Garamond",serif;color:var(--plum);margin-bottom:6px}
+.ev p{font-size:14px;color:#5a454b}
+.events .photos{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.events .photos img{border-radius:16px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.events .photos img:first-child{grid-row:span 2;aspect-ratio:auto;height:100%}
+
+.selfie{background:var(--plum);color:#f8ece6}
+.selfie-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
+.selfie h2{font:600 clamp(32px,4.4vw,50px)/1.05 "Cormorant Garamond",serif;margin:10px 0 14px}
+.selfie .kicker{color:#f3d3a6}
+.selfie p{color:#ecdcd6}
+.selfie figure img{border-radius:20px;width:100%;max-height:560px;object-fit:cover}
+.byob{display:inline-block;margin-top:18px;border:1px solid #f3d3a6;color:#f3d3a6;border-radius:999px;padding:8px 18px;font-weight:800;letter-spacing:.12em;font-size:13px}
+
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.gal img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px}
+.gal img:nth-child(1),.gal img:nth-child(6){grid-column:span 2;aspect-ratio:2/1}
+
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,52px)}
+.visit figure img{border-radius:20px;width:100%;aspect-ratio:4/3.4;object-fit:cover}
+.hours{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:clamp(22px,3vw,36px)}
+.hours h2{font:600 clamp(30px,4vw,44px)/1.05 "Cormorant Garamond",serif;color:var(--plum);margin-bottom:16px}
+.hrow{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.hrow b{color:var(--plum);text-align:right}
+.hours address{font-style:normal;margin-top:16px;font-size:15.5px}
+.hours .phone{display:inline-block;margin-top:6px;font:600 28px "Cormorant Garamond",serif;color:var(--rose)}
+
+footer{padding:40px 0 90px;text-align:center;border-top:1px solid var(--line)}
+footer .name{font:600 28px "Cormorant Garamond",serif;color:var(--plum)}
+.concept{margin-top:14px;font-size:12.5px;color:#7a646a;max-width:760px;margin-left:auto;margin-right:auto;padding:0 18px}
+.concept a{text-decoration:underline}
+.tag-fixed{position:fixed;right:12px;bottom:12px;font:700 11px/1 "Nunito Sans",sans-serif;letter-spacing:.06em;background:#fff;color:#4a2a35;padding:8px 12px;border-radius:99px;box-shadow:0 2px 10px rgba(0,0,0,.18);z-index:60}
+
+.modal{position:fixed;inset:0;background:rgba(58,34,42,.55);display:none;align-items:center;justify-content:center;padding:18px;z-index:100}
+.modal.open{display:flex}
+.dialog{background:var(--paper);border-radius:22px;max-width:520px;width:100%;padding:clamp(22px,4vw,36px);position:relative;max-height:92vh;overflow:auto}
+.dialog h3{font:600 34px/1 "Cormorant Garamond",serif;color:var(--plum);margin-bottom:6px}
+.dialog .sub{font-size:14px;color:#6b555b;margin-bottom:16px}
+.close{position:absolute;right:14px;top:12px;font-size:28px;line-height:1;color:var(--plum)}
+.field{display:block;margin-bottom:12px}
+.field span{display:block;font-size:12.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--plum);margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;padding:12px 13px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff;color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dialog .btn{width:100%;margin-top:6px}
+.done{display:none;text-align:center;padding:20px 0}
+.done.show{display:block}
+.done b{display:block;font:600 30px "Cormorant Garamond",serif;color:var(--rose);margin-bottom:8px}
+
+@media (max-width:900px){
+  .tiers{grid-template-columns:1fr}
+  .panel.active{grid-template-columns:1fr}
+  .panel figure{display:none}
+  .story,.events,.selfie-grid,.visit{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div:nth-child(3){border-left:0}
+  .facts div{border-top:1px solid var(--line)}
+  .facts div:nth-child(-n+2){border-top:0}
+  .gal{grid-template-columns:repeat(3,1fr)}
+  .story .stamp{right:8px}
+}
+@media (max-width:600px){
+  .hero-copy .kicker{letter-spacing:.14em;gap:8px}
+  .hero-copy .kicker::before,.hero-copy .kicker::after{width:20px}
+  .hero-grid{grid-template-columns:1fr 1fr;align-items:end}
+  .hero-grid .mid{grid-column:1/-1;grid-row:1;aspect-ratio:4/4.4;border-radius:200px 200px 16px 16px}
+  .hero-grid .side{aspect-ratio:3/3.6;border-radius:120px 120px 12px 12px}
+  .mast img{width:76px;height:76px}
+  nav.main{gap:10px 16px;font-size:12px}
+  .ev-cards{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr}
+  .ribbon{font-size:11.5px}
+}
+</style>
+</head>
+<body>
+<div class="ribbon"><span>Tea bar <b>Wed to Fri, 10 AM to 3 PM</b></span> &nbsp;&middot;&nbsp; <span>Afternoon tea by reservation <b>Wed to Sun</b></span> &nbsp;&middot;&nbsp; <span>BYOB</span></div>
+
+<header class="mast wrap">
+  <img src="../assets/jane-s-tea-house/logo.jpg" alt="Jane's Tea House logo" width="92" height="92">
+  <div class="name">Jane's Tea House</div>
+  <div class="tag">and Tea Bar &middot; Haddon Heights, NJ</div>
+</header>
+<nav class="main wrap" aria-label="Main">
+  <a href="#tea">Afternoon Tea</a>
+  <a href="#menu">Tea Bar Menu</a>
+  <a href="#story">Our Story</a>
+  <a href="#parties">Par-Teas</a>
+  <a href="#visit">Visit</a>
+  <a href="#reserve" class="book" data-open>Reserve</a>
+</nav>
+
+<section class="hero">
+  <div class="wrap hero-copy">
+    <div class="kicker">Named after our mother Jane</div>
+    <h1>Reinventing <em>tea time</em></h1>
+    <p class="lead">A curated afternoon tea, a walk-in tea bar, and Par-Teas for every celebration, served by sisters Maggie Pajak and Jenny Bellizia in downtown Haddon Heights.</p>
+    <div class="btns">
+      <button class="btn solid" data-open>Book your table</button>
+      <a class="btn line" href="#menu">See the tea bar menu</a>
+    </div>
+  </div>
+<div class="wrap hero-grid">
+    <figure class="side"><img src="../assets/jane-s-tea-house/macaron-tower.jpg" alt="Macaron tower at Jane's Tea House"></figure>
+    <figure class="mid"><img src="../assets/jane-s-tea-house/interior-table.jpg" alt="Tea table set inside Jane's Tea House"></figure>
+    <figure class="side"><img src="../assets/jane-s-tea-house/storefront.jpg" alt="Jane's Tea House storefront on Station Ave"></figure>
+  </div>
+  </section>
+
+<div class="band">
+  <div class="wrap facts">
+    <div><b>20+</b><span>premium loose-leaf teas</span></div>
+    <div><b>5</b><span>daily scone flavors, 3 sweet and 2 savory</span></div>
+    <div><b>65</b><span>indoor seats, plus a patio for 16</span></div>
+    <div><b>2020</b><span>opened in August, named for Jane</span></div>
+  </div>
+</div>
+
+<section class="block" id="tea">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Curated afternoon tea</div>
+      <h2>Three ways to take tea</h2>
+      <p>Every experience is built around seasonal tea sandwiches, fresh mini scones and mini desserts. BYOB is welcome at all experiences.</p>
+    </div>
+    <div class="tiers">
+      <article class="tier">
+        <div class="lvl">Tier one</div>
+        <h3>Classic</h3>
+        <ul>
+          <li>Seasonal side salad</li>
+          <li>Seasonal pot of tea</li>
+          <li>4 seasonal tea sandwiches (3 for kids)</li>
+          <li>2 seasonal mini scones (1 for kids)</li>
+          <li>4 mini seasonal desserts (3 for kids)</li>
+          <li>Selfie station experience</li>
+        </ul>
+      </article>
+      <article class="tier feature">
+        <div class="lvl">Tier two</div>
+        <h3>Signature</h3>
+        <p class="plus">Everything in the Classic, plus:</p>
+        <ul>
+          <li>Charcuterie Martini starter with crackers, artisan cheeses, meat, olives, candied pecans and a fresh strawberry</li>
+        </ul>
+      </article>
+      <article class="tier">
+        <div class="lvl">Tier three</div>
+        <h3>Royal</h3>
+        <p class="plus">Everything in the Signature, plus:</p>
+        <ul>
+          <li>Tea flight tasting of 3 teas of your choice</li>
+          <li>Cup of homemade seasonal soup</li>
+          <li>Scone to go in the famous pink box</li>
+        </ul>
+      </article>
+    </div>
+    <p class="tiers-note">Holiday Curated Tea Experience runs Dec. 2 to Jan. 3. Reserve online or call <a class="nowrap" href="tel:8565080080">856-508-0080</a>.</p>
+  </div>
+</section>
+
+<section class="block menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Tea bar</div>
+      <h2>Sip, stay and steep a while</h2>
+      <p>No reservation needed Wednesday to Friday, 10 AM to 3 PM. Saturday and Sunday the tea bar is to-go only, 10 AM to 3 PM.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Tea bar menu">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="p-drinks" id="t-drinks">Drinks</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-scones" id="t-scones">Scones</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-bites" id="t-bites">Bites and Treats</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-cater" id="t-cater">Catering</button>
+    </div>
+
+    <div class="panel active" role="tabpanel" id="p-drinks" aria-labelledby="t-drinks">
+      <div>
+        <h3>Handcrafted drinks</h3>
+        <p class="sub">Loose-leaf teas, specialty lattes and flights.</p>
+        <div class="mrow"><span>Hot Teas<small>12 oz cup, 20+ premium loose-leaf varieties</small></span><span>$3.50</span></div>
+        <div class="mrow"><span>Specialty Lattes<small>16 oz cup. Matcha, chai and rotating seasonal flavors</small></span><span>$6.75</span></div>
+        <div class="mrow"><span>Tea Flight Tasting<small>Pick any three teas</small></span><span>$8.00</span></div>
+        <div class="mgroup"><h4>Holiday iced chais</h4></div>
+        <div class="mrow"><span>Gingerbread Cottage<small>Gingerbread and molasses spice</small></span><span></span></div>
+        <div class="mrow"><span>Candy Cane Lane<small>Peppermint white chocolate</small></span><span></span></div>
+        <div class="mrow"><span>Santa's Cookie Jar<small>Sugar cookie and vanilla</small></span><span></span></div>
+        <div class="mrow"><span>Nog-ty or Nice<small>Eggnog and nutmeg</small></span><span></span></div>
+        <div class="mrow"><span>Jingle Chai Iced Flight<small>All four holiday chais</small></span><span>$20</span></div>
+        <div class="mrow"><span>Keepsake Ornament Cup<small>Any holiday chai in a 16 oz ornament cup</small></span><span>$10.95</span></div>
+        <div class="mgroup"><h4>From the tea shelf</h4></div>
+        <div class="chips"><span>English Breakfast</span><span>Buckingham Palace Garden Party</span><span>Vanilla Cream</span><span>Mango Mist</span><span>Ginger Peach</span><span>Blueberry</span><span>Apple Spice</span><span>Bohemian Raspberry</span><span>Oolong Sweet Watermelon</span><span>Peach Apricot Decaf</span></div>
+      </div>
+      <figure><img src="../assets/jane-s-tea-house/tea-service.jpg" alt="Tea service at Jane's Tea House"></figure>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-scones" aria-labelledby="t-scones" hidden>
+      <div>
+        <h3>Our famous daily scones</h3>
+        <p class="sub">Baked fresh every day and packed to go in the signature pink box.</p>
+        <div class="mrow"><span>Daily Scone<small>Each</small></span><span>$5.00</span></div>
+        <div class="mgroup"><h4>Sweet, served with jam and clotted cream</h4></div>
+        <div class="chips"><span>Lemon Blueberry</span><span>Queen's Vanilla</span><span>Chocolate Chip</span></div>
+        <div class="mgroup"><h4>Savory, served with butter</h4></div>
+        <div class="chips"><span>Cheddar, Garlic and Herb</span><span>Bacon Gouda</span></div>
+        <div class="mrow" style="margin-top:14px"><span>Seasonal Mini Scones<small>Two minis with butter, jam and clotted cream</small></span><span>$5.95</span></div>
+        <div class="mrow"><span>Scone Sampler Box<small>8 mini scones, 1 of each flavor</small></span><span>$20</span></div>
+        <p class="sub" style="margin-top:14px">Gluten-free, vegan and dairy-free options available. Jane's also bakes scones wholesale for cafes and caterers across South Jersey.</p>
+      </div>
+      <figure><img src="../assets/jane-s-tea-house/pink-box.jpg" alt="Jane's Tea House pink to-go box"></figure>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-bites" aria-labelledby="t-bites" hidden>
+      <div>
+        <h3>Bites and treats</h3>
+        <p class="sub">Breakfast, lunch and something sweet.</p>
+        <div class="mgroup"><h4>Breakfast</h4></div>
+        <div class="mrow"><span>Breakfast Scone-wich</span><span>$12.95</span></div>
+        <div class="mrow"><span>Bacon and Cheddar Quiche</span><span>$7.95</span></div>
+        <div class="mrow"><span>Spinach and Goat Cheese Quiche</span><span>$7.95</span></div>
+        <div class="mgroup"><h4>Lunch and light bites</h4></div>
+        <div class="mrow"><span>Scone Slider</span><span>$12.95</span></div>
+        <div class="mrow"><span>House Salad</span><span>$10.95</span></div>
+        <div class="mrow"><span>Soup of the Day<small>Cup</small></span><span>$5.95</span></div>
+        <div class="mrow"><span>Charcuterie Martini</span><span>$12.00</span></div>
+        <div class="mgroup"><h4>Desserts</h4></div>
+        <div class="mrow"><span>Cupcake of the Month</span><span>$5.00</span></div>
+        <div class="mrow"><span>Macarons<small>6</small></span><span>$14.00</span></div>
+      </div>
+      <figure><img src="../assets/jane-s-tea-house/quiche.jpg" alt="Spinach quiche"></figure>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-cater" aria-labelledby="t-cater" hidden>
+      <div>
+        <h3>Catering and boxes</h3>
+        <p class="sub">Finger sandwiches, quiches, handmade scones and bite-sized desserts.</p>
+        <div class="mrow"><span>Sandwich Trays<small>Small serves 12, medium serves 20, large serves 50</small></span><span></span></div>
+        <div class="mrow"><span>Brunch Box<small>Serves 4 to 6</small></span><span></span></div>
+        <div class="mrow"><span>Breakfast Box<small>Serves 6 to 8</small></span><span></span></div>
+        <div class="mrow"><span>Comfort Box<small>Serves 2 to 4</small></span><span></span></div>
+        <div class="mrow"><span>Birthday Box<small>Serves 2 to 4, with a gourmet cupcake and candle</small></span><span></span></div>
+        <div class="mrow"><span>Premium Bistro Box</span><span></span></div>
+        <div class="mgroup"><h4>Sweet finishes</h4></div>
+        <div class="chips"><span>Pecan pies</span><span>Chocolate caramel tarts</span><span>Fruit tarts</span><span>Strawberry shortcake</span></div>
+        <p style="margin-top:16px"><button class="btn solid" data-open data-type="Catering order">Request a catering quote</button></p>
+      </div>
+      <figure><img src="../assets/jane-s-tea-house/chocolate-caramel-tart.jpg" alt="Chocolate caramel tarts"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="story">
+  <div class="wrap story">
+    <figure>
+      <img src="../assets/jane-s-tea-house/maggie-jenny.jpg" alt="Illustration of sisters Maggie Pajak and Jenny Bellizia">
+      <div class="stamp"><b>Maggie and Jenny</b>Sisters and co-founders</div>
+    </figure>
+    <div>
+      <div class="kicker" style="justify-content:flex-start">Our story</div>
+      <h2>Born from love, named after our mother</h2>
+      <p>In March 2020, sisters Maggie Pajak and Jenny Bellizia, along with their husbands, signed the lease for their dream tea house in downtown Haddon Heights. They named it after their mother, Jane, who taught them the beauty of gathering around the table.</p>
+      <p>The lease was signed on Friday, March 13, 2020, just as the world shut down. They opened in August 2020 with outdoor seating only, and decided to reinvent tea time.</p>
+      <p class="who">Female-owned. Military-owned. Family-owned.</p>
+      <div class="vals"><span>Fresh-baked scones daily</span><span>20+ premium teas</span><span>Gluten-free and vegan options</span><span>BYOB</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="block band" id="parties">
+  <div class="wrap events">
+    <div>
+      <div class="kicker" style="justify-content:flex-start">Par-Teas and events</div>
+      <h2 class="serif" style="font-size:clamp(32px,4.4vw,50px);line-height:1.05;color:var(--plum);margin:10px 0 18px;font-weight:600">Come Par-Tea with us</h2>
+      <div class="ev-cards">
+        <div class="ev"><b>Private Par-Teas</b><p>A 3-hour tea party with a printed menu, unlimited tea service, tea sandwiches, a scone, desserts and the selfie station.</p></div>
+        <div class="ev"><b>Showers and birthdays</b><p>Bridal showers, baby showers, birthdays and celebrations in semi-private areas or the whole tea house.</p></div>
+        <div class="ev"><b>Themed monthly events</b><p>Wicked Par-Teas, Frozen celebrations, Tea With Santa and more on the event calendar.</p></div>
+        <div class="ev"><b>Kids spa parties</b><p>Plus the Divine Dessert Par-Tea, business meetings and hands-on workshops.</p></div>
+      </div>
+      <p style="margin-top:20px"><button class="btn solid" data-open data-type="Par-Tea or private event">Plan a Par-Tea</button></p>
+    </div>
+    <div class="photos">
+      <img src="../assets/jane-s-tea-house/tea-table.jpg" alt="Guests dressed for tea at Jane's Tea House">
+      <img src="../assets/jane-s-tea-house/baby-shower.jpg" alt="Baby shower dessert table">
+      <img src="../assets/jane-s-tea-house/cheers.jpg" alt="Guests raising glasses at tea">
+    </div>
+  </div>
+</section>
+
+<section class="block selfie">
+  <div class="wrap selfie-grid">
+    <figure><img src="../assets/jane-s-tea-house/selfie-station.jpg" alt="Guests at the Jane's Tea House selfie station"></figure>
+    <div>
+      <div class="kicker" style="justify-content:flex-start">The selfie station</div>
+      <h2>Strike a pose, keep the memory</h2>
+      <p>Jane's built-in selfie station lets you snap shots with an assortment of hats and props, and the photos are sent instantly to your phone or email.</p>
+      <span class="byob">We're BYOB</span>
+    </div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">From our kitchen</div>
+      <h2>Small bites, made with care</h2>
+    </div>
+    <div class="gal">
+      <img src="../assets/jane-s-tea-house/outdoor.jpg" alt="Outdoor seating at Jane's Tea House">
+      <img src="../assets/jane-s-tea-house/pecan-pie.jpg" alt="Pecan pies">
+      <img src="../assets/jane-s-tea-house/fruit-tart.jpg" alt="Fruit tarts">
+      <img src="../assets/jane-s-tea-house/strawberry-shortcake.jpg" alt="Strawberry shortcake">
+      <img src="../assets/jane-s-tea-house/tea-cookie.jpg" alt="Jane's signature tea cookies">
+      <img src="../assets/jane-s-tea-house/meringue.jpg" alt="Pink meringue roses">
+    </div>
+  </div>
+</section>
+
+<section class="block band" id="visit">
+  <div class="wrap visit">
+    <figure><img src="../assets/jane-s-tea-house/storefront.jpg" alt="Front of Jane's Tea House"></figure>
+    <div class="hours">
+      <h2>Visit Jane's</h2>
+      <div class="hrow"><span>Tea bar, walk-ins welcome</span><b>Wed to Fri<br>10 AM to 3 PM</b></div>
+      <div class="hrow"><span>Tea bar, to-go only</span><b>Sat and Sun<br>10 AM to 3 PM</b></div>
+      <div class="hrow"><span>Afternoon tea, Wed to Fri</span><b>11 AM, 11:30 AM, 1:30 PM</b></div>
+      <div class="hrow"><span>Afternoon tea, Sat and Sun</span><b>11 AM, 11:30 AM, 1:30 PM, 2 PM</b></div>
+      <address>602 Station Avenue, Haddon Heights, NJ 08035<br>Free street parking on Station and Atlantic Avenues<br><a href="mailto:info@janesteahouse.com">info@janesteahouse.com</a> &middot; <a href="https://www.instagram.com/reinventingteatime/">@reinventingteatime</a></address>
+      <a class="phone nowrap" href="tel:8565080080">856-508-0080</a>
+      <div class="btns" style="justify-content:flex-start"><button class="btn solid" data-open>Reserve afternoon tea</button></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="name">Jane's Tea House</div>
+  <p class="concept">This is an unofficial homepage concept for Jane's Tea House, designed by Jed (Jedidiah Kudaisi) as a free idea. It is not their live website. Details and photos come from their public site, janesteahouse.com. <a href="https://jkudaisi.github.io/jedidiah-kudaisi/">About Jed</a>.</p>
+</footer>
+<div class="tag-fixed">Concept by Jed</div>
+
+<div class="modal" id="reserve" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+  <div class="dialog">
+    <button class="close" aria-label="Close" data-close>&times;</button>
+    <form id="rform">
+      <h3 id="mtitle">Book your table</h3>
+      <p class="sub">Concept form. Nothing is sent. To reserve for real, call <a class="nowrap" href="tel:8565080080">856-508-0080</a>.</p>
+      <label class="field"><span>Name</span><input name="name" required autocomplete="name"></label>
+      <div class="two">
+        <label class="field"><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+        <label class="field"><span>Guests</span><input name="guests" type="number" min="1" value="2"></label>
+      </div>
+      <label class="field"><span>Occasion</span>
+        <select name="type" id="rtype"><option>Afternoon tea</option><option>Par-Tea or private event</option><option>Catering order</option><option>Tea bar visit</option></select>
+      </label>
+      <div class="two">
+        <label class="field"><span>Date</span><input name="date" type="date"></label>
+        <label class="field"><span>Experience</span><select name="tier"><option>Classic</option><option>Signature</option><option>Royal</option></select></label>
+      </div>
+      <label class="field"><span>Notes</span><textarea name="notes" rows="3"></textarea></label>
+      <button class="btn solid" type="submit">Send request</button>
+    </form>
+    <div class="done" id="done"><b>Thank you!</b><p>Your request is noted in this concept preview. Nothing was sent. Call <a class="nowrap" href="tel:8565080080">856-508-0080</a> to book with Jane's.</p><p style="margin-top:14px"><button class="btn line" data-close>Close</button></p></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function select(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');var p=document.getElementById(x.getAttribute('aria-controls'));p.classList.toggle('active',on);if(on){p.removeAttribute('hidden')}else{p.setAttribute('hidden','')}})}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){select(t)});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();select(n)}})});
+  var modal=document.getElementById('reserve'),form=document.getElementById('rform'),done=document.getElementById('done'),last=null;
+  function open(e){if(e)e.preventDefault();last=document.activeElement;var t=e&&e.currentTarget&&e.currentTarget.getAttribute('data-type');if(t){document.getElementById('rtype').value=t}form.style.display='';done.classList.remove('show');modal.classList.add('open');document.body.style.overflow='hidden';var f=form.querySelector('input');if(f)f.focus()}
+  function close(){modal.classList.remove('open');document.body.style.overflow='';if(location.hash==='#reserve'){history.replaceState(null,'',location.pathname+location.search)}if(last&&last.focus)last.focus()}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',open)});
+  document.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',close)});
+  modal.addEventListener('click',function(e){if(e.target===modal)close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});
+  form.addEventListener('submit',function(e){e.preventDefault();form.style.display='none';done.classList.add('show')});
+  if(location.hash==='#reserve')open();
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-jane-s-tea-house',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/jane-s-tea-house',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>

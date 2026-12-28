@@ -1,34 +1,468 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Italian Street Restaurant &amp; Pizza | homepage concept by Jed</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;600;800&family=Manrope:wght@400;500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--bg:#f9f5ee;--ink:#1d1b16;--acc:#a12a2a;--acc2:#2e6b3a;--soft:#efe6d6;--on:#ffffff;--on2:#ffffff;--f1:"Bitter",serif;--f2:"Manrope",sans-serif;--photo:url(../assets/restaurant.jpg) center/cover}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Italian Street Restaurant &amp; Pizza | Concept by Jed</title>
+<meta name="description" content="Concept homepage for Italian Street Restaurant &amp; Pizza, 268 New Rd, Somers Point, NJ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Assistant:wght@400;500;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4ecdc;--paper2:#fbf7ee;--ink:#221c17;--tomato:#b8352a;--tomato-d:#8e261e;--olive:#4d5a34;--basil:#6f7f4a;--gold:#c9a35a;--line:#dccfb8}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:var(--f2),system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}ul{list-style:none}
-.tag{position:fixed;right:12px;bottom:12px;font:600 11px/1 system-ui,sans-serif;letter-spacing:.04em;background:rgba(255,255,255,.95);color:#444;padding:7px 11px;border-radius:99px;box-shadow:0 1px 8px rgba(0,0,0,.25);z-index:99}
-.note{font:12px/1.55 system-ui,sans-serif;color:var(--ink);opacity:.62;padding:26px clamp(18px,5vw,56px) 64px;text-align:center;max-width:860px;margin:0 auto}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;background:var(--acc);color:var(--on);padding:14px 26px;border-radius:99px;font-weight:700;font-size:15px;transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.2)}
-.btn.g{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
-.hrow{display:flex;justify-content:space-between;gap:14px;font-size:14.5px;padding:4px 0;border-bottom:1px solid rgba(128,128,128,.25)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,5vw,56px)}
-.ph{background:var(--photo)}
+body{background:var(--paper);color:var(--ink);font-family:"Assistant",system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+ul{list-style:none}
+.nowrap{white-space:nowrap}
+.wrap{max-width:1220px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
+.display{font-family:"Italiana",Georgia,serif;font-weight:400}
+.script{font-family:"Caveat",cursive}
 
-.strip{background:var(--ink);color:var(--bg);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;padding:9px clamp(18px,5vw,56px);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:500}
-header{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:22px clamp(18px,5vw,56px)}
-header nav{display:flex;gap:clamp(12px,2.4vw,30px);font-weight:600;font-size:14px;letter-spacing:.04em;text-transform:uppercase;flex-wrap:wrap}
-header nav.r{justify-content:flex-end}
-.logo{font:700 clamp(26px,4vw,38px)/1.05 var(--f1);text-align:center}
-.band{min-height:clamp(300px,42vw,400px);margin:0 clamp(12px,5vw,56px);border-radius:8px;position:relative;background:linear-gradient(rgba(0,0,0,.4),rgba(0,0,0,.6)),var(--photo);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:30px clamp(18px,8vw,120px) 50px}
-.band h1{font:700 clamp(30px,5vw,56px)/1.08 var(--f1);text-shadow:0 2px 18px rgba(0,0,0,.45)}
-.band p{margin-top:14px;font-size:clamp(15px,1.6vw,19px);max-width:720px;text-shadow:0 1px 10px rgba(0,0,0,.5)}
-.cta{position:absolute;bottom:-26px;left:50%;transform:translateX(-50%);background:var(--bg);padding:8px;border-radius:99px;white-space:nowrap}
-.cta .btns{flex-wrap:nowrap}.cta .btn.g{background:var(--soft)}
-.grid{display:grid;grid-template-columns:1fr 1fr 320px;gap:clamp(24px,4vw,44px);padding:64px clamp(18px,5vw,56px) 10px;max-width:1280px;margin:0 auto}
-h2{font:700 13px var(--f2);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:16px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
-.menu li{padding:11px 0;border-bottom:1px dotted rgba(128,128,128,.7);font:600 19px var(--f1)}
-.ds{display:block;font:400 14px var(--f2);opacity:.7;margin-top:3px}
-.visit{background:var(--soft);padding:24px;border-radius:8px;align-self:start}
-.visit p{font-size:16px;margin-bottom:6px;font-weight:500}
-@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}.visit{grid-column:1/3}}
-@media(max-width:620px){header{grid-template-columns:1fr}header nav,header nav.r{justify-content:center}.grid{grid-template-columns:1fr}.visit{grid-column:auto}.logo{order:-1}.cta{position:static;transform:none;margin-top:22px;background:none;padding:0}.band{padding-bottom:30px}.cta .btns{flex-wrap:wrap;justify-content:center}}
-</style></head><body><div id="top"><div class="strip"><span>268 New Rd, Somers Point, NJ 08244</span><span>(609) 926-5526</span></div><header><nav><a href="#services">Menu</a><a href="#services">Catering</a></nav><div class="logo">Italian Street Restaurant &amp; Pizza</div><nav class="r"><a href="#visit">About</a><a href="#visit">Contact</a></nav></header><section class="band"><h1>Our recipes come from Sicily and Tuscany</h1><p>Italian specialties, pizza and catering on New Road in Somers Point.</p><div class="cta"><div class="btns"><a class="btn " href="#visit">Order online</a><a class="btn g" href="#services">Catering menu</a></div></div></section><section class="grid" id="services"><div><h2>Italian specialties</h2><ul class="menu"><li>Bruschetta</li><li>Eggplant Rollatini</li><li>Arancini</li></ul></div><div><h2>&nbsp;</h2><ul class="menu"><li>Fried Calamari</li><li>Italian Mussels</li><li>Garlic Knots</li></ul></div><div class="visit" id="visit"><h2>Visit</h2><p>268 New Rd, Somers Point, NJ 08244</p><p>(609) 926-5526</p></div></section></div><p class="note">This is an unofficial homepage concept for Italian Street Restaurant &amp; Pizza, designed by Jed (Jedidiah Kudaisi) as a free idea. It is not their live website. Details come from their public site (italianstreet.us). Photos are placeholders. <a href="https://jkudaisi.github.io/jedidiah-kudaisi/" style="text-decoration:underline">About Jed</a>.</p><div class="tag">Concept by Jed</div><script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-italian-street-restaurant-pizza',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/italian-street-restaurant-pizza',{keepalive:true}).catch(function(){})}catch(e){}})();</script></body></html>
+.awning{height:26px;background:repeating-linear-gradient(90deg,var(--tomato) 0 44px,var(--paper2) 44px 88px);border-bottom:1px solid rgba(0,0,0,.12);position:relative}
+.awning::after{content:"";position:absolute;left:0;right:0;bottom:-10px;height:10px;background:repeating-linear-gradient(90deg,var(--tomato) 0 44px,var(--paper2) 44px 88px);-webkit-mask:radial-gradient(circle at 22px 0, #000 21px, transparent 22px) 0 0/44px 10px;mask:radial-gradient(circle at 22px 0, #000 21px, transparent 22px) 0 0/44px 10px}
+
+header.top{padding:22px 0 16px}
+.top .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px}
+.top .left,.top .right{font-size:13.5px;font-weight:600;letter-spacing:.04em}
+.top .right{text-align:right}
+.top .left span,.top .right span{display:block}
+.brand{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.brand img{width:74px;height:74px;border-radius:50%}
+.brand .n{font-family:"Italiana",serif;font-size:clamp(24px,3vw,34px);line-height:1;letter-spacing:.04em}
+.brand .s{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--olive);font-weight:700}
+nav.main{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);margin-top:6px}
+nav.main .wrap{display:flex;justify-content:center;gap:clamp(14px,3vw,40px);flex-wrap:wrap;padding:11px 0;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+nav.main a:hover{color:var(--tomato)}
+
+.hero{padding:clamp(34px,5vw,70px) 0 clamp(40px,6vw,80px)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(26px,5vw,70px);align-items:center}
+.hero .script{font-size:clamp(24px,3vw,34px);color:var(--tomato);line-height:1}
+h1{font-family:"Italiana",serif;font-weight:400;font-size:clamp(46px,7vw,92px);line-height:.98;margin:10px 0 20px;letter-spacing:.005em}
+h1 span{display:block}
+h1 .red{color:var(--tomato);font-style:italic}
+.hero p.lead{font-size:clamp(16px,1.5vw,19px);max-width:520px;color:#3d342c}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:14px 26px;font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;transition:background .15s,color .15s,transform .15s}
+.btn.solid{background:var(--tomato);color:#fff}
+.btn.solid:hover{background:var(--tomato-d)}
+.btn.line{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.line:hover{background:var(--ink);color:var(--paper)}
+.btn.light{background:var(--paper2);color:var(--ink)}
+.hero-photos{position:relative;display:grid;grid-template-columns:1.3fr .7fr;gap:14px;align-items:stretch}
+.hero-photos .big{grid-row:span 2;overflow:hidden}
+.hero-photos img{width:100%;height:100%;object-fit:cover}
+.hero-photos .big img{aspect-ratio:4/5}
+.hero-photos .sm img{aspect-ratio:1/1}
+.hero-photos .badge{position:absolute;left:-22px;bottom:28px;background:var(--olive);color:#f4ecdc;width:128px;height:128px;border-radius:50%;display:grid;place-items:center;text-align:center;padding:14px;border:4px solid var(--paper);transform:rotate(-8deg)}
+.hero-photos .badge span{font-family:"Italiana",serif;font-size:19px;line-height:1.1}
+
+.ticker{background:var(--ink);color:var(--paper);overflow:hidden;padding:14px 0}
+.ticker .track{display:flex;gap:40px;white-space:nowrap;width:max-content;animation:mv 30s linear infinite;font-family:"Italiana",serif;font-size:24px;letter-spacing:.06em}
+.ticker .track span::after{content:" \2731";margin-left:40px;color:var(--tomato);font-size:16px;vertical-align:middle}
+@keyframes mv{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker .track{animation:none}}
+
+section.block{padding:clamp(56px,8vw,100px) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:clamp(24px,4vw,40px);border-bottom:1px solid var(--ink);padding-bottom:18px}
+.sec-head h2{font-family:"Italiana",serif;font-weight:400;font-size:clamp(36px,5vw,62px);line-height:1}
+.sec-head p{max-width:420px;color:#4a3f35}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--tomato)}
+
+.menu-layout{display:grid;grid-template-columns:250px 1fr;gap:clamp(22px,4vw,50px);align-items:start}
+.tabs{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.tab{text-align:left;padding:15px 6px;border-bottom:1px solid var(--line);font-family:"Italiana",serif;font-size:24px;display:flex;justify-content:space-between;align-items:center;color:#5a4d41}
+.tab::after{content:"";width:8px;height:8px;border-radius:50%;background:transparent}
+.tab[aria-selected="true"]{color:var(--tomato)}
+.tab[aria-selected="true"]::after{background:var(--tomato)}
+.panel{display:none}
+.panel.active{display:block}
+.panel .ph{font-family:"Italiana",serif;font-size:30px;margin-bottom:4px}
+.panel .note{font-size:14px;color:#5a4d41;margin-bottom:14px;font-style:italic}
+.menu-cols{columns:2;column-gap:44px}
+.mi{break-inside:avoid;padding:11px 0;border-bottom:1px dotted #c9b99e}
+.mi .row{display:flex;align-items:baseline;gap:8px}
+.mi b{font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:15px}
+.mi .dots{flex:1;border-bottom:1px dotted #b7a68a;transform:translateY(-4px)}
+.mi .pr{font-weight:700;white-space:nowrap;color:var(--tomato-d)}
+.mi p{font-size:14px;color:#5a4d41}
+.mi .star{color:var(--tomato);margin-right:4px}
+
+.story{background:var(--paper2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.story-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(26px,5vw,70px);align-items:center}
+.story figure{position:relative}
+.story figure img{width:100%;aspect-ratio:4/4.6;object-fit:cover}
+.story figure::before{content:"";position:absolute;inset:16px -16px -16px 16px;border:1px solid var(--olive);z-index:0}
+.story figure img{position:relative;z-index:1}
+.story h2{font-family:"Italiana",serif;font-weight:400;font-size:clamp(36px,5vw,60px);line-height:1.02;margin:10px 0 18px}
+.story p+p{margin-top:12px}
+.quote{margin-top:22px;padding:18px 0 0;border-top:1px solid var(--line);font-family:"Italiana",serif;font-size:clamp(26px,3vw,36px);color:var(--olive)}
+
+.plates{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.plates figure{position:relative;overflow:hidden;background:#e6dcc8}
+.plates img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.plates figure:hover img{transform:scale(1.04)}
+.plates figcaption{position:absolute;left:12px;bottom:12px;background:var(--paper2);padding:5px 12px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.plates .p1{grid-column:span 5;aspect-ratio:4/4.6}
+.plates .p2{grid-column:span 4;aspect-ratio:4/4.6}
+.plates .p3{grid-column:span 3;aspect-ratio:3/4.6}
+.plates .p4{grid-column:span 4}
+.plates .p5{grid-column:span 4}
+.plates .p6{grid-column:span 4}
+.plates .p4,.plates .p5,.plates .p6{aspect-ratio:4/3}
+
+.cater{background:var(--olive);color:#f4ecdc}
+.cater .eyebrow{color:var(--gold)}
+.cater-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,5vw,64px);align-items:start}
+.cater h2{font-family:"Italiana",serif;font-weight:400;font-size:clamp(36px,5vw,60px);line-height:1.02;margin:10px 0 16px}
+.cater-list{border-top:1px solid rgba(244,236,220,.35)}
+.cater-list li{display:flex;justify-content:space-between;gap:14px;padding:12px 0;border-bottom:1px solid rgba(244,236,220,.35)}
+.cater-list b{font-weight:700;letter-spacing:.05em;text-transform:uppercase;font-size:14.5px}
+.cater-list span{white-space:nowrap;color:#f0dcae;font-weight:700}
+.cater-list small{display:block;font-weight:500;opacity:.8;text-transform:none;letter-spacing:0}
+
+.visit{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:stretch}
+.visit-card{border:1px solid var(--ink);padding:clamp(24px,4vw,44px);background:var(--paper2);position:relative}
+.visit-card::before{content:"";position:absolute;inset:8px;border:1px solid var(--line);pointer-events:none}
+.visit-card h2{font-family:"Italiana",serif;font-weight:400;font-size:clamp(34px,4.4vw,52px);line-height:1;margin-bottom:18px}
+.vrow{display:grid;grid-template-columns:130px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.vrow b{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--olive);padding-top:3px}
+.visit figure img{width:100%;height:100%;object-fit:cover;min-height:320px}
+.big-phone{font-family:"Italiana",serif;font-size:30px;color:var(--tomato)}
+
+footer{background:var(--ink);color:#e9dfcd;padding:40px 0 84px;text-align:center}
+footer img{width:84px;height:84px;border-radius:50%;margin:0 auto 12px}
+footer .n{font-family:"Italiana",serif;font-size:28px}
+.concept{margin:12px auto 0;max-width:780px;font-size:12.5px;padding:0 18px;color:#bfb29d}
+.concept a{text-decoration:underline}
+.tag-fixed{position:fixed;right:12px;bottom:12px;font:700 11px/1 "Assistant",sans-serif;letter-spacing:.08em;background:var(--paper2);color:var(--ink);padding:8px 12px;border:1px solid var(--ink);z-index:60}
+
+.modal{position:fixed;inset:0;background:rgba(34,28,23,.62);display:none;align-items:center;justify-content:center;padding:18px;z-index:100}
+.modal.open{display:flex}
+.dialog{background:var(--paper2);border:1px solid var(--ink);max-width:540px;width:100%;padding:clamp(24px,4vw,38px);position:relative;max-height:92vh;overflow:auto}
+.dialog::before{content:"";position:absolute;inset:7px;border:1px solid var(--line);pointer-events:none}
+.dialog h3{font-family:"Italiana",serif;font-weight:400;font-size:36px;line-height:1;margin-bottom:6px}
+.dialog .sub{font-size:14px;color:#5a4d41;margin-bottom:16px}
+.close{position:absolute;right:16px;top:10px;font-size:30px;line-height:1;z-index:2}
+.field{display:block;margin-bottom:12px;position:relative}
+.field span{display:block;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--olive);margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;padding:11px 12px;border:1px solid #c9b99e;font:inherit;background:#fff;color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dialog .btn{width:100%;margin-top:4px}
+.done{display:none;text-align:center;padding:16px 0;position:relative}
+.done.show{display:block}
+.done b{display:block;font-family:"Italiana",serif;font-weight:400;font-size:36px;color:var(--tomato);margin-bottom:8px}
+
+@media (max-width:940px){
+  .hero-grid,.story-grid,.cater-grid,.visit{grid-template-columns:1fr}
+  .menu-layout{grid-template-columns:1fr}
+  .tabs{flex-direction:row;flex-wrap:wrap;border-top:0;gap:6px;padding-bottom:6px}
+  .tab{white-space:nowrap;border:1px solid var(--line);padding:8px 14px;font-size:19px;background:var(--paper2)}
+  .tab::after{display:none}
+  .tab[aria-selected="true"]{background:var(--tomato);color:#fff;border-color:var(--tomato)}
+  .plates .p1,.plates .p2,.plates .p3{grid-column:span 6}
+  .plates .p3{grid-column:span 12;aspect-ratio:16/9}
+  .plates .p4,.plates .p5,.plates .p6{grid-column:span 4}
+  .top .wrap{grid-template-columns:1fr;justify-items:center;text-align:center}
+  .top .left,.top .right{text-align:center}
+  .hero-photos{max-width:600px}
+}
+@media (max-width:600px){
+  .menu-cols{columns:1}
+  .hero-photos .badge{left:8px;bottom:12px;width:104px;height:104px}
+  .hero-photos .badge span{font-size:16px}
+  .plates .p4,.plates .p5,.plates .p6{grid-column:span 6}
+  .plates .p6{grid-column:span 12}
+  .two{grid-template-columns:1fr}
+  .vrow{grid-template-columns:1fr;gap:2px}
+  .awning{height:20px}
+}
+</style>
+</head>
+<body>
+<div class="awning" aria-hidden="true"></div>
+<header class="top">
+  <div class="wrap">
+    <div class="left"><span>268 New Rd.</span><span>Somers Point, NJ 08244</span></div>
+    <a class="brand" href="#top">
+      <img src="../assets/italian-street-restaurant-pizza/logo.jpg" alt="Italian Street Restaurant &amp; Pizza logo">
+      <span class="n">Italian Street</span>
+      <span class="s">Restaurant &amp; Pizza</span>
+    </a>
+    <div class="right"><span>Open daily 11 AM to 7:45 PM</span><a class="nowrap" href="tel:6099265526">(609) 926-5526</a></div>
+  </div>
+</header>
+<nav class="main" aria-label="Main">
+  <div class="wrap">
+    <a href="#menu">Menu</a>
+    <a href="#story">Our Story</a>
+    <a href="#plates">From the Kitchen</a>
+    <a href="#catering">Catering</a>
+    <a href="#visit">Visit</a>
+    <a href="#reserve" data-open style="color:var(--tomato)">Book a Table</a>
+  </div>
+</nav>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="script">Benvenuti a Italian Street</div>
+      <h1><span>Recipes from</span><span class="red">Sicily &amp; Tuscany</span><span>on New Road</span></h1>
+      <p class="lead">Italian specialties, NY style and Grandma style pizza, homemade pasta and catering in Somers Point. Simple, tasty, humble and fresh Italian cuisine to share with family and friends.</p>
+      <div class="btns">
+        <a class="btn solid" href="#menu">View the menu</a>
+        <button class="btn line" data-open>Book a table</button>
+      </div>
+    </div>
+    <div class="hero-photos">
+      <div class="big"><img src="../assets/italian-street-restaurant-pizza/pizza-margherita.jpg" alt="Margherita pizza with fresh basil"></div>
+      <div class="sm"><img src="../assets/italian-street-restaurant-pizza/lasagna.jpg" alt="Slice of lasagna"></div>
+      <div class="sm"><img src="../assets/italian-street-restaurant-pizza/pasta-pan.jpg" alt="Pasta with sausage and peppers in a pan"></div>
+      <div class="badge"><span>#BUONO is never enough</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="track">
+    <span>Arancini</span><span>Grandma Nonna's Pizza</span><span>Gnocchi Sorrentino</span><span>Eggplant Rollatini</span><span>Tour of Italy</span><span>Hot Honey Pepperoni</span><span>Zeppole</span>
+    <span>Arancini</span><span>Grandma Nonna's Pizza</span><span>Gnocchi Sorrentino</span><span>Eggplant Rollatini</span><span>Tour of Italy</span><span>Hot Honey Pepperoni</span><span>Zeppole</span>
+  </div>
+</div>
+
+<section class="block" id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">The menu</div><h2>From the Italian Street kitchen</h2></div>
+      <p>A selection from the restaurant's menu. Starred dishes are marked as favorites on their menu.</p>
+    </div>
+    <div class="menu-layout">
+      <div class="tabs" role="tablist" aria-label="Menu categories">
+        <button class="tab" role="tab" id="t-anti" aria-controls="p-anti" aria-selected="true">Antipasti</button>
+        <button class="tab" role="tab" id="t-pasta" aria-controls="p-pasta" aria-selected="false">Pasta</button>
+        <button class="tab" role="tab" id="t-pizza" aria-controls="p-pizza" aria-selected="false">Pizza</button>
+        <button class="tab" role="tab" id="t-saute" aria-controls="p-saute" aria-selected="false">Sautéed &amp; Seafood</button>
+        <button class="tab" role="tab" id="t-subs" aria-controls="p-subs" aria-selected="false">Subs &amp; Steaks</button>
+        <button class="tab" role="tab" id="t-dolci" aria-controls="p-dolci" aria-selected="false">Dolci</button>
+      </div>
+      <div>
+        <div class="panel active" role="tabpanel" id="p-anti" aria-labelledby="t-anti">
+          <div class="ph">Italian Specialty Appetizers</div>
+          <p class="note">Plus salads: House Salad $11, Antipasto Salad $20, Caprese Salad $15, Caesar Salad $11.</p>
+          <div class="menu-cols">
+            <div class="mi"><div class="row"><b>Bruschetta (5)</b><span class="dots"></span><span class="pr">$8.50</span></div><p>Fresh tomato, garlic, basil and olive oil on toast bread.</p></div>
+            <div class="mi"><div class="row"><b><span class="star">&#9733;</span>Arancini (2)</b><span class="dots"></span><span class="pr">$13.50</span></div><p>Rice ball stuffed with meat sauce and peas.</p></div>
+            <div class="mi"><div class="row"><b><span class="star">&#9733;</span>Spinach Arancini (2)</b><span class="dots"></span><span class="pr">$13.50</span></div><p>Crispy rice balls stuffed with creamy spinach, mozzarella and pecorino, with marinara.</p></div>
+            <div class="mi"><div class="row"><b>Eggplant Rollatini</b><span class="dots"></span><span class="pr">$15.50</span></div><p>With side of focaccia bread.</p></div>
+            <div class="mi"><div class="row"><b>Fried Calamari</b><span class="dots"></span><span class="pr">$16</span></div><p>With side of marinara.</p></div>
+            <div class="mi"><div class="row"><b>Italian Mussels</b><span class="dots"></span><span class="pr">$14.50</span></div><p>White or red.</p></div>
+            <div class="mi"><div class="row"><b>Steamed Little Neck Clams</b><span class="dots"></span><span class="pr">$14.50</span></div><p>White or red.</p></div>
+            <div class="mi"><div class="row"><b>Broccoli Rabe</b><span class="dots"></span><span class="pr">$10</span></div><p>Garlic and oil. With sausage $14.</p></div>
+            <div class="mi"><div class="row"><b>Garlic Knots (6)</b><span class="dots"></span><span class="pr">$6</span></div><p>With side of tomato sauce.</p></div>
+            <div class="mi"><div class="row"><b>Homemade Soup of the Day</b><span class="dots"></span><span class="pr">from $5</span></div><p>Cup $5, bowl $7.</p></div>
+          </div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-pasta" aria-labelledby="t-pasta" hidden>
+          <div class="ph">Pasta</div>
+          <p class="note">Served with complimentary salad and bread. Choice of linguini, penne, spaghetti, or homemade gnocchi, ravioli, fettuccine or tortellini.</p>
+          <div class="menu-cols">
+            <div class="mi"><div class="row"><b>Tour of Italy</b><span class="dots"></span><span class="pr">$27</span></div><p>Ravioli, gnocchi, spaghetti, stuffed shells with one meatball and one sausage.</p></div>
+            <div class="mi"><div class="row"><b><span class="star">&#9733;</span>Gnocchi Sorrentino</b><span class="dots"></span><span class="pr">$27</span></div><p>Cherry tomatoes, garlic, fresh mozzarella, basil and EVOO.</p></div>
+            <div class="mi"><div class="row"><b>Napoletana</b><span class="dots"></span><span class="pr">$27</span></div><p>Fried eggplant in marinara, topped with melted fresh mozzarella and fresh basil over linguini.</p></div>
+            <div class="mi"><div class="row"><b>Homemade Lasagna</b><span class="dots"></span><span class="pr">$22</span></div><p>Made with ricotta and meat sauce, topped with mozzarella.</p></div>
+            <div class="mi"><div class="row"><b>Baked Gnocchi</b><span class="dots"></span><span class="pr">$24</span></div><p>With meat sauce and ricotta.</p></div>
+            <div class="mi"><div class="row"><b>Baked Penne</b><span class="dots"></span><span class="pr">$20</span></div><p>Meat sauce and mozzarella with ricotta.</p></div>
+            <div class="mi"><div class="row"><b>Chicken Parmigiana</b><span class="dots"></span><span class="pr">$24</span></div><p>With side of pasta.</p></div>
+            <div class="mi"><div class="row"><b>Eggplant Rollatini (2)</b><span class="dots"></span><span class="pr">$21.50</span></div><p>Hand breaded eggplant rolled with ricotta, sautéed spinach, marinara and melted mozzarella.</p></div>
+            <div class="mi"><div class="row"><b>Bolognese</b><span class="dots"></span><span class="pr">$21</span></div><p>Meat sauce. Also vodka, alfredo and pesto.</p></div>
+            <div class="mi"><div class="row"><b>Stuffed Shells</b><span class="dots"></span><span class="pr">$20</span></div><p>Manicotti also $20.</p></div>
+          </div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-pizza" aria-labelledby="t-pizza" hidden>
+          <div class="ph">Gourmet Pizza</div>
+          <p class="note">NY style and Grandma style (thin Sicilian crust). Prices shown for a small.</p>
+          <div class="menu-cols">
+            <div class="mi"><div class="row"><b><span class="star">&#9733;</span>Grandma Nonna's</b><span class="dots"></span><span class="pr">$20</span></div><p>Thin crust Sicilian with San Marzano tomato sauce, fresh mozzarella, EVOO, fresh basil, shredded mozzarella and parmigiano. Large $28.50.</p></div>
+            <div class="mi"><div class="row"><b><span class="star">&#9733;</span>Rustica</b><span class="dots"></span><span class="pr">$20</span></div><p>Thin crust Sicilian, mozzarella, sausage, garlic, sun-dried tomato, spinach and ricotta.</p></div>
+            <div class="mi"><div class="row"><b><span class="star">&#9733;</span>Artichoke</b><span class="dots"></span><span class="pr">$20</span></div><p>Thin crust Sicilian, artichoke, spinach, cream sauce, mozzarella and pecorino romano.</p></div>
+            <div class="mi"><div class="row"><b>Margherita</b><span class="dots"></span><span class="pr">$18</span></div><p>Fresh mozzarella, plum tomato sauce, basil and olive oil.</p></div>
+            <div class="mi"><div class="row"><b>Hot Honey Pepperoni</b><span class="dots"></span><span class="pr">$18</span></div><p>Garlic, pepperoni, creamy ricotta, hot honey.</p></div>
+            <div class="mi"><div class="row"><b>White Truffle</b><span class="dots"></span><span class="pr">$18</span></div><p>Alfredo sauce, mozzarella, white mushrooms, arugula, finished with white truffle oil.</p></div>
+            <div class="mi"><div class="row"><b>Works</b><span class="dots"></span><span class="pr">$19</span></div><p>Sauce, mozzarella, pepperoni, meatballs, sausage, mushrooms, green pepper, onion, black olives and garlic.</p></div>
+            <div class="mi"><div class="row"><b>Tomato Pie</b><span class="dots"></span><span class="pr">$18</span></div><p>Plum tomato sauce, basil and olive oil.</p></div>
+            <div class="mi"><div class="row"><b>Three Color</b><span class="dots"></span><span class="pr">$19</span></div><p>Mozzarella, garlic, fresh tomato, spinach and ricotta.</p></div>
+            <div class="mi"><div class="row"><b>Build Your Own, NY Style</b><span class="dots"></span><span class="pr">from $14</span></div><p>Small 12", medium 14" $16, large 16" $18.</p></div>
+          </div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-saute" aria-labelledby="t-saute" hidden>
+          <div class="ph">Sautéed Dishes &amp; Seafood</div>
+          <p class="note">Sautéed dishes served with complimentary salad, side of pasta and bread. Chicken $25, veal $32, shrimp $28, salmon $28.</p>
+          <div class="menu-cols">
+            <div class="mi"><div class="row"><b>Marsala</b><span class="dots"></span><span class="pr">from $25</span></div><p>Sautéed with mushrooms, onions, garlic, butter, herbs and Marsala wine.</p></div>
+            <div class="mi"><div class="row"><b>Piccante</b><span class="dots"></span><span class="pr">from $25</span></div><p>Sautéed with butter, lemon, capers, herbs and roasted red peppers.</p></div>
+            <div class="mi"><div class="row"><b>Cacciatore</b><span class="dots"></span><span class="pr">from $25</span></div><p>Butter, onion, roasted red peppers, mushrooms and Tuscany black olives in marinara.</p></div>
+            <div class="mi"><div class="row"><b>Francaise</b><span class="dots"></span><span class="pr">from $25</span></div><p>Sautéed in lemon and white wine.</p></div>
+            <div class="mi"><div class="row"><b><span class="star">&#9733;</span>Florentino</b><span class="dots"></span><span class="pr">from $25</span></div><p>Sautéed spinach, tomato and onion with melted provolone.</p></div>
+            <div class="mi"><div class="row"><b>Shrimp Scampi</b><span class="dots"></span><span class="pr">$27</span></div><p>Over pasta, with salad and bread.</p></div>
+            <div class="mi"><div class="row"><b>Shrimp Fra Diavolo</b><span class="dots"></span><span class="pr">$27</span></div><p>Over pasta.</p></div>
+            <div class="mi"><div class="row"><b>Linguini &amp; Clams</b><span class="dots"></span><span class="pr">$25</span></div><p>Red or white sauce.</p></div>
+            <div class="mi"><div class="row"><b><span class="star">&#9733;</span>Pescatora</b><span class="dots"></span><span class="pr">$31</span></div><p>Shrimp, clams, mussels. Red or white sauce.</p></div>
+          </div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-subs" aria-labelledby="t-subs" hidden>
+          <div class="ph">Hot Subs, Steaks &amp; Stromboli</div>
+          <p class="note">Subs and steaks served on your choice of hard Atlantic City bread or soft Philly bread.</p>
+          <div class="menu-cols">
+            <div class="mi"><div class="row"><b><span class="star">&#9733;</span>Holy Chicken Parm</b><span class="dots"></span><span class="pr">$13.50</span></div><p>Chicken cutlet, vodka sauce, parmigiano and melted mozzarella.</p></div>
+            <div class="mi"><div class="row"><b><span class="star">&#9733;</span>Holy Buffalo Chicken</b><span class="dots"></span><span class="pr">$13.50</span></div><p>Chicken cutlet, hot sauce, melted mozzarella and bleu cheese.</p></div>
+            <div class="mi"><div class="row"><b><span class="star">&#9733;</span>Rustico</b><span class="dots"></span><span class="pr">$13.50</span></div><p>Italian sausage, broccoli rabe, banana peppers and melted sharp provolone.</p></div>
+            <div class="mi"><div class="row"><b>Meatball Parmigiana</b><span class="dots"></span><span class="pr">$13.50</span></div><p>With sauce and mozzarella.</p></div>
+            <div class="mi"><div class="row"><b>Ribeye Cheese Steak</b><span class="dots"></span><span class="pr">$14</span></div><p>100% ribeye beef, topped with melted American cheese on a fresh Philly soft roll.</p></div>
+            <div class="mi"><div class="row"><b>The Steakhouse Cheesesteak</b><span class="dots"></span><span class="pr">$18.50</span></div><p>12 oz shaved ribeye with fried onions and creamy white Cooper Sharp on a seeded roll.</p></div>
+            <div class="mi"><div class="row"><b>Classic Stromboli</b><span class="dots"></span><span class="pr">$15</span></div><p>Sauce on side. Steak and chicken stromboli also $15.</p></div>
+            <div class="mi"><div class="row"><b>Italian Cold Sub</b><span class="dots"></span><span class="pr">$12.50</span></div><p>Ham, salami, capicollo, provolone, lettuce, tomato and onion.</p></div>
+            <div class="mi"><div class="row"><b>Prosciutto di Parma</b><span class="dots"></span><span class="pr">$12.50</span></div><p>Italian prosciutto, tomato, fresh mozzarella and extra virgin oil.</p></div>
+          </div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-dolci" aria-labelledby="t-dolci" hidden>
+          <div class="ph">Desserts</div>
+          <p class="note">Finish the meal the Italian way.</p>
+          <div class="menu-cols">
+            <div class="mi"><div class="row"><b>Cannoli</b><span class="dots"></span><span class="pr">$5.50</span></div></div>
+            <div class="mi"><div class="row"><b>NY Cheese Cake</b><span class="dots"></span><span class="pr">$6.75</span></div></div>
+            <div class="mi"><div class="row"><b><span class="star">&#9733;</span>Zeppole</b><span class="dots"></span><span class="pr">$7.50</span></div><p>With Nutella or caramel sauce.</p></div>
+            <div class="mi"><div class="row"><b>Tiramisu</b><span class="dots"></span><span class="pr">$8.75</span></div></div>
+            <div class="mi"><div class="row"><b>Chocolate Cake</b><span class="dots"></span><span class="pr">$8.75</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block story" id="story">
+  <div class="wrap story-grid">
+    <figure><img src="../assets/italian-street-restaurant-pizza/dining.jpg" alt="Italian dinner table with wine"></figure>
+    <div>
+      <div class="eyebrow">Meet Italian Street</div>
+      <h2>Passionate about life and food</h2>
+      <p>The culture in Italy is built on enjoying the moment, love, art, laughter, gestures, music and most of all eating with your friends and family. Life in Italy is full of passion, and that is what Italian Street is: passionate about life and food.</p>
+      <p>This passion guides Italian Street to choose and work with the best ingredients, to make simple, tasty, humble, and fresh Italian cuisine that you can share with family and friends. The recipes come from Sicily and Tuscany, Italy.</p>
+      <p>This Italian family cannot wait to welcome you to their authentic Italian dining experience.</p>
+      <div class="quote">#BUONOisNeverEnough</div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="plates">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">From the kitchen</div><h2>Pizza, pasta and more</h2></div>
+      <p>Illustrative food photography for this concept. Swap in photos of Italian Street's own dishes.</p>
+    </div>
+    <div class="plates">
+      <figure class="p1"><img src="../assets/italian-street-restaurant-pizza/pizza-board.jpg" alt="Sliced pizza on a wooden board"><figcaption>Pizza</figcaption></figure>
+      <figure class="p2"><img src="../assets/italian-street-restaurant-pizza/pasta-tomato.jpg" alt="Pasta plates"><figcaption>Pasta</figcaption></figure>
+      <figure class="p3"><img src="../assets/italian-street-restaurant-pizza/pizza-slice.jpg" alt="Pizza slices"><figcaption>NY Style</figcaption></figure>
+      <figure class="p4"><img src="../assets/italian-street-restaurant-pizza/penne.jpg" alt="Penne in tomato sauce"><figcaption>Penne</figcaption></figure>
+      <figure class="p5"><img src="../assets/italian-street-restaurant-pizza/spaghetti.jpg" alt="Spaghetti with meat sauce"><figcaption>Bolognese</figcaption></figure>
+      <figure class="p6"><img src="../assets/italian-street-restaurant-pizza/bruschetta.jpg" alt="Pizza topped with tomato and greens"><figcaption>Grandma Style</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="block cater" id="catering">
+  <div class="wrap cater-grid">
+    <div>
+      <div class="eyebrow">Catering</div>
+      <h2>Feed the whole table</h2>
+      <p>Party trays of appetizers, salads, baked dinners, pasta and desserts, sized for 4 to 6 or 10 to 12 guests. Call <a class="nowrap" href="tel:6099265526">(609) 926-5526</a> to book catering or an event.</p>
+      <div class="btns"><button class="btn light" data-open data-type="Catering">Request catering</button></div>
+    </div>
+    <ul class="cater-list">
+      <li><b>Bruschetta<small>Serves 4 to 6 / 10 to 12</small></b><span>$30 / $45</span></li>
+      <li><b>Arancini<small>Serves 4 to 6 / 10 to 12</small></b><span>$50 / $85</span></li>
+      <li><b>Antipasto Salad<small>Serves 4 to 6 / 10 to 12</small></b><span>$67 / $104</span></li>
+      <li><b>Lasagna<small>Serves 4 to 6 / 10 to 12</small></b><span>$50 / $85</span></li>
+      <li><b>Hot Sub Party Tray<small>32 pieces, serves 8 to 10</small></b><span>$75</span></li>
+      <li><b>Cold Sub Party Tray<small>32 pieces, serves 8 to 10</small></b><span>$65</span></li>
+      <li><b>Tiramisu<small>Serves 4 to 6 / 10 to 12</small></b><span>$32 / $58</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="visit">
+  <div class="wrap visit">
+    <div class="visit-card">
+      <div class="eyebrow">Visit</div>
+      <h2>Your table is waiting</h2>
+      <div class="vrow"><b>Address</b><span>268 New Rd., Somers Point, NJ 08244</span></div>
+      <div class="vrow"><b>Hours</b><span>Open daily, 11 AM to 7:45 PM</span></div>
+      <div class="vrow"><b>Phone</b><span><a class="big-phone nowrap" href="tel:6099265526">(609) 926-5526</a></span></div>
+      <div class="vrow"><b>Email</b><span><a href="mailto:info@italianstreet.us">info@italianstreet.us</a></span></div>
+      <div class="vrow"><b>Follow</b><span><a href="https://instagram.com/italianstreet">@italianstreet</a></span></div>
+      <div class="btns"><button class="btn solid" data-open>Book a table</button><a class="btn line" href="https://online.skytab.com/0ed281079dc995c17105c501bbd87bbc">Order online</a></div>
+    </div>
+    <figure><img src="../assets/italian-street-restaurant-pizza/pizza-margherita.jpg" alt="Fresh pizza"></figure>
+  </div>
+</section>
+</main>
+
+<footer>
+  <img src="../assets/italian-street-restaurant-pizza/logo.jpg" alt="">
+  <div class="n">Italian Street Restaurant &amp; Pizza</div>
+  <p class="concept">This is an unofficial homepage concept for Italian Street Restaurant &amp; Pizza, designed by Jed (Jedidiah Kudaisi) as a free idea. It is not their live website. Details come from their public site, italianstreet.us. Food photos are illustrative. <a href="https://jkudaisi.github.io/jedidiah-kudaisi/">About Jed</a>.</p>
+</footer>
+<div class="tag-fixed">Concept by Jed</div>
+
+<div class="modal" id="reserve" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+  <div class="dialog">
+    <button class="close" aria-label="Close" data-close>&times;</button>
+    <form id="rform">
+      <h3 id="mtitle">Book a table</h3>
+      <p class="sub">Concept form. Nothing is sent. To book for real, call <a class="nowrap" href="tel:6099265526">(609) 926-5526</a>.</p>
+      <label class="field"><span>Name</span><input name="name" required autocomplete="name"></label>
+      <div class="two">
+        <label class="field"><span>Phone</span><input name="phone" type="tel" autocomplete="tel"></label>
+        <label class="field"><span>Email</span><input name="email" type="email" autocomplete="email"></label>
+      </div>
+      <label class="field"><span>Request</span><select name="type" id="rtype"><option>Table reservation</option><option>Catering</option><option>Event</option></select></label>
+      <div class="two">
+        <label class="field"><span>Date</span><input name="date" type="date"></label>
+        <label class="field"><span>Party size</span><input name="party" type="number" min="1" value="2"></label>
+      </div>
+      <label class="field"><span>Notes</span><textarea name="notes" rows="3"></textarea></label>
+      <button class="btn solid" type="submit">Send request</button>
+    </form>
+    <div class="done" id="done"><b>Grazie!</b><p>Your request is noted in this concept preview. Nothing was sent. Call <a class="nowrap" href="tel:6099265526">(609) 926-5526</a> to book with Italian Street.</p><p style="margin-top:14px"><button class="btn line" data-close>Close</button></p></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function select(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');var p=document.getElementById(x.getAttribute('aria-controls'));p.classList.toggle('active',on);if(on){p.removeAttribute('hidden')}else{p.setAttribute('hidden','')}})}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){select(t)});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();select(n)}})});
+  var modal=document.getElementById('reserve'),form=document.getElementById('rform'),done=document.getElementById('done'),last=null;
+  function open(e){if(e)e.preventDefault();last=document.activeElement;var t=e&&e.currentTarget&&e.currentTarget.getAttribute('data-type');document.getElementById('rtype').value=t||'Table reservation';form.style.display='';done.classList.remove('show');modal.classList.add('open');document.body.style.overflow='hidden';var f=form.querySelector('input');if(f)f.focus()}
+  function close(){modal.classList.remove('open');document.body.style.overflow='';if(last&&last.focus)last.focus()}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',open)});
+  document.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',close)});
+  modal.addEventListener('click',function(e){if(e.target===modal)close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});
+  form.addEventListener('submit',function(e){e.preventDefault();form.style.display='none';done.classList.add('show')});
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-italian-street-restaurant-pizza',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/italian-street-restaurant-pizza',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>

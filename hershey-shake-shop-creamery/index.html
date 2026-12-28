@@ -1,38 +1,451 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Hershey Shake Shop Creamery | homepage concept by Jed</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet"><style>:root{--bg:#fff7f2;--ink:#3a1d10;--acc:#6b3a1f;--acc2:#f06595;--soft:#ffe8dc;--on:#ffffff;--on2:#1b1b1b;--f1:"Baloo 2",serif;--f2:"Nunito",sans-serif;--photo:url(../assets/icecream.jpg) center/cover}
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Hershey Shake Shop Creamery | Concept by Jed</title>
+<meta name="description" content="Concept homepage for Hershey Shake Shop Creamery, 809 Creek Rd, Bellmawr, NJ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fff7ea;--vanilla:#fffdf7;--choc:#3b2116;--choc2:#5a3422;--cherry:#e23b4a;--cherry-d:#b92636;--sky:#3aa7d8;--sky-l:#d8f0fb;--banana:#ffd24a;--mint:#8fe0b0;--pink:#ffd6df}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:var(--f2),system-ui,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}ul{list-style:none}
-.tag{position:fixed;right:12px;bottom:12px;font:600 11px/1 system-ui,sans-serif;letter-spacing:.04em;background:rgba(255,255,255,.95);color:#444;padding:7px 11px;border-radius:99px;box-shadow:0 1px 8px rgba(0,0,0,.25);z-index:99}
-.note{font:12px/1.55 system-ui,sans-serif;color:var(--ink);opacity:.62;padding:26px clamp(18px,5vw,56px) 64px;text-align:center;max-width:860px;margin:0 auto}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;background:var(--acc);color:var(--on);padding:14px 26px;border-radius:99px;font-weight:700;font-size:15px;transition:transform .15s,box-shadow .15s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.2)}
-.btn.g{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
-.hrow{display:flex;justify-content:space-between;gap:14px;font-size:14.5px;padding:4px 0;border-bottom:1px solid rgba(128,128,128,.25)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,5vw,56px)}
-.ph{background:var(--photo)}
+body{background:var(--cream);color:var(--choc);font-family:"Nunito",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+ul{list-style:none}
+.nowrap{white-space:nowrap}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(18px,4vw,44px)}
+.display{font-family:"Lilita One",Impact,sans-serif;font-weight:400;letter-spacing:.01em}
 
-body{position:relative}
-.bub{position:absolute;inset:0;overflow:hidden;z-index:-1;pointer-events:none}
-.b1{position:absolute;right:-120px;top:-120px;width:480px;height:480px;border-radius:50%;background:var(--acc2);opacity:.6}
-.b2{position:absolute;left:-90px;top:640px;width:380px;height:380px;border-radius:50%;background:var(--soft)}
-header{display:flex;justify-content:space-between;align-items:center;gap:14px 24px;padding:26px clamp(18px,5vw,60px);flex-wrap:wrap}
-.logo{font:700 clamp(26px,3.4vw,34px)/1 var(--f1);color:var(--acc)}
-nav{display:flex;gap:10px;font-weight:700;font-size:15px;flex-wrap:wrap}
-nav a{background:#fff;color:#222;padding:10px 20px;border-radius:99px;box-shadow:0 3px 0 rgba(0,0,0,.12)}
-.main{display:grid;grid-template-columns:1fr 440px;gap:30px;padding:16px clamp(18px,5vw,60px) 0;align-items:center}
-h1{font:700 clamp(36px,5.6vw,64px)/1.03 var(--f1);letter-spacing:-.01em}
-h1 em{font-style:normal;color:var(--acc)}
-.sub{font-size:clamp(16px,1.7vw,19px);margin-top:16px;max-width:560px;font-weight:600;opacity:.85}
-.main .btns{margin-top:24px}.btn{padding:16px 32px;font-weight:800;font-size:17px;box-shadow:0 5px 0 rgba(0,0,0,.18)}
-.pw{position:relative;height:440px}
-.pic{position:absolute;inset:10px 10px 10px 30px;border-radius:44px;transform:rotate(3deg);background:var(--photo);border:8px solid #fff;box-shadow:0 18px 40px rgba(0,0,0,.18)}
-.st{position:absolute;left:0;bottom:30px;width:124px;height:124px;border-radius:50%;background:var(--acc);color:var(--on);display:flex;align-items:center;justify-content:center;text-align:center;font:700 18px/1.1 var(--f1);transform:rotate(-10deg);padding:14px;box-shadow:0 8px 0 rgba(0,0,0,.14)}
-.chips{display:flex;flex-wrap:wrap;gap:12px;padding:34px clamp(18px,5vw,60px) 0;max-width:1100px}
-.chip{background:#fff;color:#222;border-radius:22px;padding:14px 22px;font:700 18px var(--f1);box-shadow:0 4px 0 rgba(0,0,0,.12);border:2px solid #222}
-.chip:nth-child(3n+2){background:var(--acc2);color:var(--on2)}.chip:nth-child(3n){background:var(--soft);color:var(--ink)}
-.info{display:flex;flex-wrap:wrap;gap:12px 18px;padding:34px clamp(18px,5vw,60px) 0;font-weight:700;font-size:15px}
-.info span{background:var(--ink);color:var(--bg);padding:11px 20px;border-radius:99px}
-@media(max-width:860px){.main{grid-template-columns:1fr}.pw{height:340px;order:-1}}
-</style></head><body><div class="bub"><div class="b1"></div><div class="b2"></div></div><div id="top"><header><div class="logo">Hershey Shake Shop Creamery</div><nav><a href="#top">Home</a><a href="#services">Menu</a><a href="#visit">Booking</a><a href="#visit">Order Now</a></nav></header><section class="main"><div><h1>Stuffed shakes and <em>sky high sundaes</em></h1><p class="sub">Shakes, sundaes, specialty cones and pastries on Creek Road, plus The Creamery Takeover for your workplace, school or party.</p><div class="btns"><a class="btn " href="#visit">See the menu</a><a class="btn g" href="#services">Book an event</a></div></div><div class="pw"><div class="pic ph"></div><div class="st">Bellmawr</div></div></section><div class="chips" id="services"><div class="chip">Stuffed shakes</div><div class="chip">Sky high sundaes</div><div class="chip">Specialty cones</div><div class="chip">The Creamery Takeover events</div></div><div class="info" id="visit"><span>809 Creek Rd, Bellmawr, NJ 08031</span><span>(856) 219-3063</span></div></div><p class="note">This is an unofficial homepage concept for Hershey Shake Shop Creamery, designed by Jed (Jedidiah Kudaisi) as a free idea. It is not their live website. Details come from their public site (hersheyshakeshopcreamery.com). Photos are placeholders. <a href="https://jkudaisi.github.io/jedidiah-kudaisi/" style="text-decoration:underline">About Jed</a>.</p><div class="tag">Concept by Jed</div><script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-hershey-shake-shop-creamery',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/hershey-shake-shop-creamery',{keepalive:true}).catch(function(){})}catch(e){}})();</script></body></html>
+.checker{height:14px;background:repeating-conic-gradient(var(--cherry) 0% 25%, #fff 0% 50%) 0 0/28px 28px}
+.top{background:var(--choc);color:#ffe9c9;font-size:13px;font-weight:700}
+.top .wrap{display:flex;justify-content:space-between;gap:10px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.top a{color:var(--banana)}
+
+header.bar{position:sticky;top:0;z-index:50;background:rgba(255,247,234,.95);backdrop-filter:blur(8px);border-bottom:3px solid var(--choc)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand .mark{width:46px;height:46px;border-radius:50%;background:var(--cherry);display:grid;place-items:center;border:3px solid var(--choc);flex:none}
+.brand .mark svg{width:26px;height:26px}
+.brand .t1{display:block;font-family:"Lilita One",sans-serif;font-size:22px;line-height:1;color:var(--cherry)}
+.brand .t2{display:block;font-size:11px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:var(--sky)}
+nav{display:flex;align-items:center;gap:clamp(12px,2vw,28px);font-weight:800;font-size:15px}
+nav a:hover{color:var(--cherry)}
+.btn{display:inline-block;padding:13px 24px;border-radius:14px;font-weight:900;font-size:15px;border:3px solid var(--choc);box-shadow:4px 4px 0 var(--choc);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 var(--choc)}
+.btn:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--choc)}
+.btn.red{background:var(--cherry);color:#fff}
+.btn.yellow{background:var(--banana);color:var(--choc)}
+.btn.white{background:#fff;color:var(--choc)}
+nav .btn{padding:9px 16px;font-size:14px}
+
+.hero{position:relative;padding:clamp(26px,4vw,50px) 0 clamp(36px,5vw,60px);overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(226,59,74,.13) 2px,transparent 2.5px);background-size:26px 26px;pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,60px);align-items:center}
+.pill{display:inline-block;background:var(--sky-l);border:2px solid var(--choc);border-radius:999px;padding:6px 14px;font-weight:900;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+h1{font-family:"Lilita One",sans-serif;font-weight:400;font-size:clamp(52px,7.6vw,100px);line-height:.92;margin:18px 0 18px;color:var(--choc)}
+h1 .a{display:block;color:var(--cherry);text-shadow:3px 3px 0 var(--banana)}
+h1 .b{display:block;color:var(--sky);text-shadow:3px 3px 0 #fff}
+.hero p.lead{font-size:clamp(16px,1.6vw,19px);max-width:520px;font-weight:600}
+.btns{display:flex;gap:16px;flex-wrap:wrap;margin-top:26px}
+.hero-art{position:relative}
+.hero-art .frame{border:4px solid var(--choc);border-radius:28px;overflow:hidden;box-shadow:12px 12px 0 var(--banana);background:#ddd;transform:rotate(2deg)}
+.hero-art .frame img{width:100%;aspect-ratio:4/4.2;object-fit:cover;object-position:center 62%}
+.sticker{position:absolute;background:#fff;border:3px solid var(--choc);border-radius:18px;padding:10px 14px;font-family:"Lilita One",sans-serif;box-shadow:4px 4px 0 var(--choc);line-height:1.05;text-align:center}
+.sticker.s1{left:-18px;top:26px;transform:rotate(-8deg);color:var(--cherry);font-size:20px}
+.sticker.s2{right:-10px;bottom:30px;transform:rotate(6deg);background:var(--sky);color:#fff;font-size:18px}
+.sticker small{display:block;font-family:"Nunito",sans-serif;font-weight:800;font-size:12px;color:var(--choc)}
+.sticker.s2 small{color:#fff}
+
+.marquee{background:var(--cherry);color:#fff;border-top:3px solid var(--choc);border-bottom:3px solid var(--choc);overflow:hidden;padding:10px 0}
+.marquee .track{display:flex;gap:36px;white-space:nowrap;animation:scroll 28s linear infinite;font-family:"Lilita One",sans-serif;font-size:22px;width:max-content}
+.marquee .track span::after{content:" \2022";margin-left:36px;color:var(--banana)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marquee .track{animation:none}}
+
+section.block{padding:clamp(56px,8vw,96px) 0}
+.head{max-width:720px;margin-bottom:clamp(26px,4vw,42px)}
+.head.center{margin-left:auto;margin-right:auto;text-align:center}
+.head h2{font-family:"Lilita One",sans-serif;font-weight:400;font-size:clamp(36px,5.4vw,64px);line-height:1;margin:12px 0 10px}
+.head p{font-weight:600;font-size:17px}
+.eyebrow{font-weight:900;letter-spacing:.18em;text-transform:uppercase;font-size:12.5px;color:var(--cherry)}
+
+.menuwrap{background:var(--vanilla);border-top:3px solid var(--choc);border-bottom:3px solid var(--choc)}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.tab{padding:10px 18px;border-radius:999px;border:3px solid var(--choc);background:#fff;font-weight:900;font-size:14.5px;box-shadow:3px 3px 0 var(--choc)}
+.tab[aria-selected="true"]{background:var(--choc);color:var(--banana)}
+.panel{display:none}
+.panel.active{display:block}
+.panel-top{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.panel-top h3{font-family:"Lilita One",sans-serif;font-weight:400;font-size:clamp(28px,3.6vw,40px);line-height:1}
+.panel-top p{font-weight:700;color:var(--choc2)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.item{background:#fff;border:3px solid var(--choc);border-radius:18px;padding:18px 18px 16px;position:relative;display:flex;flex-direction:column;gap:6px}
+.item:nth-child(3n+1){background:#fff}
+.item:nth-child(3n+2){background:#fff6f7}
+.item:nth-child(3n){background:#f2fbff}
+.item .top-row{display:flex;justify-content:space-between;gap:10px;align-items:start}
+.item h4{font-family:"Lilita One",sans-serif;font-weight:400;font-size:21px;line-height:1.1}
+.item .price{background:var(--banana);border:2px solid var(--choc);border-radius:10px;padding:2px 8px;font-weight:900;font-size:14px;white-space:nowrap}
+.item p{font-size:14.5px;font-weight:600;color:#5a3a2a}
+.item .star{position:absolute;top:-12px;left:14px;background:var(--cherry);color:#fff;border:2px solid var(--choc);border-radius:999px;font-size:11px;font-weight:900;padding:1px 9px;letter-spacing:.06em}
+.sizes{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:18px}
+.size{background:var(--sky);color:#fff;border:3px solid var(--choc);border-radius:18px;padding:18px;text-align:center;box-shadow:4px 4px 0 var(--choc)}
+.size b{display:block;font-family:"Lilita One",sans-serif;font-weight:400;font-size:30px;line-height:1}
+.size span{font-weight:800}
+.lists{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.list{background:#fff;border:3px solid var(--choc);border-radius:18px;padding:20px}
+.list h4{font-family:"Lilita One",sans-serif;font-weight:400;font-size:24px;display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.list h4 span{font-family:"Nunito",sans-serif;font-size:14px;font-weight:900;background:var(--banana);border:2px solid var(--choc);border-radius:10px;padding:2px 8px}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips span{background:var(--cream);border:2px solid #e7d3bd;border-radius:999px;padding:4px 11px;font-size:13.5px;font-weight:700}
+
+.feature{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,5vw,60px);align-items:center}
+.feature figure{border:4px solid var(--choc);border-radius:26px;overflow:hidden;box-shadow:-12px 12px 0 var(--cherry);transform:rotate(-2deg)}
+.feature figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.steps{display:grid;gap:12px;margin-top:20px}
+.step{display:flex;gap:14px;align-items:flex-start;background:#fff;border:3px solid var(--choc);border-radius:16px;padding:14px 16px}
+.step i{flex:none;width:38px;height:38px;border-radius:50%;background:var(--banana);border:3px solid var(--choc);display:grid;place-items:center;font-family:"Lilita One",sans-serif;font-style:normal;font-size:18px}
+.step b{display:block;font-size:16.5px}
+.step span{font-size:14.5px;font-weight:600;color:#5a3a2a}
+
+.takeover{background:var(--choc);color:#fff3e0}
+.takeover .eyebrow{color:var(--banana)}
+.take-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,60px);align-items:center}
+.takeover h2{font-family:"Lilita One",sans-serif;font-weight:400;font-size:clamp(38px,5.6vw,68px);line-height:.98;margin:12px 0 14px;color:#fff}
+.takeover h2 em{font-style:normal;color:var(--banana)}
+.price-card{display:flex;gap:14px;flex-wrap:wrap;margin:20px 0}
+.price-card div{background:rgba(255,255,255,.08);border:2px solid rgba(255,210,74,.6);border-radius:16px;padding:12px 16px}
+.price-card b{display:block;font-family:"Lilita One",sans-serif;font-weight:400;font-size:26px;color:var(--banana);line-height:1.1}
+.price-card span{font-size:13.5px;font-weight:700}
+.incl{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin:8px 0 22px}
+.incl li{padding-left:26px;position:relative;font-weight:700;font-size:15px}
+.incl li::before{content:"";position:absolute;left:0;top:7px;width:14px;height:14px;border-radius:50%;background:var(--mint);border:2px solid #fff3e0}
+.takeover figure{border:4px solid var(--banana);border-radius:26px;overflow:hidden;transform:rotate(2deg)}
+.takeover figure img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.perfect{margin-top:8px;font-weight:700;font-size:14.5px;color:#f3dcc0}
+
+.gallery{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+.gallery figure{border:3px solid var(--choc);border-radius:22px;overflow:hidden;background:#fff}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery .tall{grid-row:span 2}
+.gallery figcaption{padding:10px 14px;font-weight:800;font-size:14px;border-top:3px solid var(--choc)}
+
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:#fff;border:3px solid var(--choc);border-radius:22px;padding:clamp(22px,3vw,34px);box-shadow:6px 6px 0 var(--choc)}
+.card.blue{background:var(--sky-l)}
+.card h3{font-family:"Lilita One",sans-serif;font-weight:400;font-size:32px;margin-bottom:12px}
+.hrow{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:2px dashed #e2cdb6;font-weight:800}
+.card address{font-style:normal;margin-top:14px;font-weight:700}
+.big-phone{display:inline-block;margin-top:8px;font-family:"Lilita One",sans-serif;font-size:34px;color:var(--cherry)}
+
+footer{background:var(--cherry);color:#fff;border-top:3px solid var(--choc);padding:34px 0 80px;text-align:center}
+footer .display{font-size:30px}
+.concept{margin:10px auto 0;max-width:760px;font-size:12.5px;padding:0 18px;font-weight:600}
+.concept a{text-decoration:underline}
+.tag-fixed{position:fixed;right:12px;bottom:12px;font:900 11px/1 "Nunito",sans-serif;letter-spacing:.06em;background:#fff;color:var(--choc);padding:8px 12px;border-radius:99px;border:2px solid var(--choc);z-index:60}
+
+.modal{position:fixed;inset:0;background:rgba(59,33,22,.6);display:none;align-items:center;justify-content:center;padding:18px;z-index:100}
+.modal.open{display:flex}
+.dialog{background:var(--cream);border:4px solid var(--choc);border-radius:24px;box-shadow:10px 10px 0 var(--banana);max-width:540px;width:100%;padding:clamp(22px,4vw,34px);position:relative;max-height:92vh;overflow:auto}
+.dialog h3{font-family:"Lilita One",sans-serif;font-weight:400;font-size:34px;line-height:1;margin-bottom:6px}
+.dialog .sub{font-size:14px;font-weight:700;margin-bottom:16px}
+.close{position:absolute;right:14px;top:10px;font-size:30px;line-height:1}
+.field{display:block;margin-bottom:12px}
+.field span{display:block;font-size:12.5px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;margin-bottom:5px}
+.field input,.field select,.field textarea{width:100%;padding:11px 12px;border:3px solid var(--choc);border-radius:12px;font:inherit;font-weight:700;background:#fff;color:var(--choc)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.dialog .btn{width:100%;margin-top:4px}
+.done{display:none;text-align:center;padding:16px 0}
+.done.show{display:block}
+.done b{display:block;font-family:"Lilita One",sans-serif;font-weight:400;font-size:32px;color:var(--cherry);margin-bottom:8px}
+
+@media (max-width:920px){
+  .hero-grid,.feature,.take-grid,.visit{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr 1fr}
+  .lists{grid-template-columns:1fr}
+  .sizes{grid-template-columns:1fr 1fr}
+  .hero-art{max-width:520px;margin:10px auto 0;width:100%}
+  .feature figure{max-width:460px}
+  .takeover figure{max-width:460px}
+  nav a:not(.btn){display:none}
+}
+@media (max-width:560px){
+  nav .btn{white-space:nowrap;padding:9px 12px}
+  .brand .t2{letter-spacing:.12em}
+  .brand .t1{white-space:nowrap}
+  .brand .mark{width:40px;height:40px}
+  .grid{grid-template-columns:1fr}
+  .incl{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr}
+  .sticker.s1{left:4px}
+  .sticker.s2{right:4px}
+  .top .wrap{justify-content:center;text-align:center}
+  .brand .t1{font-size:18px}
+}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>809 Creek Rd, Bellmawr, NJ</span><span>Mon to Fri 2 PM to 10 PM &middot; Weekends 1 PM to 10 PM</span><a class="nowrap" href="tel:8562193063">(856) 219-3063</a></div></div>
+<div class="checker" aria-hidden="true"></div>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Hershey Shake Shop Creamery home">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10h10l-1.2 10H8.2z"/><path d="M6 10c0-3 2.5-5 6-5s6 2 6 5"/><path d="M14 5l3-3"/></svg></span>
+      <span><span class="t1">Hershey Shake Shop</span><span class="t2">Creamery &middot; Bellmawr</span></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#shakes">Stuffed Shakes</a>
+      <a href="#takeover">Events</a>
+      <a href="#visit">Visit</a>
+      <button class="btn yellow" data-open>Book an event</button>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">Hershey's Ice Cream &middot; Open every day</span>
+      <h1><span>Stuffed</span><span class="a">shakes</span><span class="b">and sky high sundaes</span></h1>
+      <p class="lead">Hand-dipped Hershey's ice cream, stuffed shakes, specialty cones and a wall of toppings on Creek Road in Bellmawr. Planning a party? The Creamery Takeover comes to you.</p>
+      <div class="btns">
+        <a class="btn red" href="#menu">See the menu</a>
+        <button class="btn white" data-open>Book the Takeover</button>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="frame"><img src="../assets/hershey-shake-shop-creamery/sundaes.jpg" alt="Four Hershey's sky high sundaes in cups"></div>
+      <div class="sticker s1">Stuffed shakes<small>$13.99 each</small></div>
+      <div class="sticker s2">Sky high sundaes<small>from $12.99</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Stuffed Shakes</span><span>Sky High Sundaes</span><span>Specialty Cones</span><span>Soda Floats</span><span>Banana Splits</span><span>The Creamery Takeover</span>
+    <span>Stuffed Shakes</span><span>Sky High Sundaes</span><span>Specialty Cones</span><span>Soda Floats</span><span>Banana Splits</span><span>The Creamery Takeover</span>
+  </div>
+</div>
+
+<section class="block menuwrap" id="menu">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">The menu</div>
+      <h2>Pick your treat</h2>
+      <p>Prices and descriptions come straight from the shop's menu.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Menu categories">
+      <button class="tab" role="tab" id="t-stuffed" aria-controls="p-stuffed" aria-selected="true">Stuffed Shakes</button>
+      <button class="tab" role="tab" id="t-shakes" aria-controls="p-shakes" aria-selected="false">Milkshakes</button>
+      <button class="tab" role="tab" id="t-sundae" aria-controls="p-sundae" aria-selected="false">Sundaes</button>
+      <button class="tab" role="tab" id="t-scoops" aria-controls="p-scoops" aria-selected="false">Scoops and Cones</button>
+      <button class="tab" role="tab" id="t-special" aria-controls="p-special" aria-selected="false">Specialty and Sweets</button>
+    </div>
+
+    <div class="panel active" role="tabpanel" id="p-stuffed" aria-labelledby="t-stuffed">
+      <div class="panel-top"><h3 id="shakes">Stuffed Shakes</h3><p>Every stuffed shake is $13.99</p></div>
+      <div class="grid">
+        <article class="item"><div class="top-row"><h4>Chocolate Banana Peanut Butter!</h4><span class="price">$13.99</span></div><p>A blend of Chocolate and Banana Pudding Ice Cream, Crushed Wafers, Bananas, Peanut Butter Sauce, and Whipped Cream.</p></article>
+        <article class="item"><div class="top-row"><h4>Bubblegum Birthday Cake!</h4><span class="price">$13.99</span></div><p>A blend of Strawberry and Birthday Cake Ice Cream, Icing, Strawberry Sauce, Cake Pieces, Rainbow Sprinkles, and Whipped Cream.</p></article>
+        <article class="item"><div class="top-row"><h4>Toasted S'mores!</h4><span class="price">$13.99</span></div><p>A blend of Graham Central Station and Chocolate Ice Cream, Marshmallow Sauce, Graham Crackers, Marshmallows, Hershey's Chocolate Candy, and Whipped Cream.</p></article>
+        <article class="item"><div class="top-row"><h4>Cereal Milk!</h4><span class="price">$13.99</span></div><p>A blend of Vanilla Ice Cream, Strawberry Sauce, Marshmallow Sauce, Fruity Pebbles, Captain Crunch, Apple Jacks, Cinnamon Toast Crunch, and Whipped Cream.</p></article>
+        <article class="item"><div class="top-row"><h4>Green Mint Monster!</h4><span class="price">$13.99</span></div><p>A blend of Green Mint Chip and Cookies and Cream Ice Cream with Oreos, Chocolate Syrup, Andes Mints, Chocolate Sprinkles, Icing and Whipped Cream.</p></article>
+        <article class="item"><div class="top-row"><h4>Caramel Reese's</h4><span class="price">$13.99</span></div><p>Creamy caramel shake loaded with Reese's peanut butter cups, topped with whipped cream and rich caramel drizzle.</p></article>
+        <article class="item"><div class="top-row"><h4>Chocolate Salted Caramel Swirl!</h4><span class="price">$13.99</span></div><p>A blend of Salted Caramel Truffle and Chocolate Ice Cream, Pretzels, Nutella, Popcorn, and Whipped Cream.</p></article>
+        <article class="item"><div class="top-row"><h4>Oreo Flurry!</h4><span class="price">$13.99</span></div><p>A blend of Vanilla Ice Cream and Oreos, Chocolate Sauce, Marshmallow Sauce, and Whipped Cream.</p></article>
+        <article class="item"><div class="top-row"><h4>Fruity Caramel Cheesecake!</h4><span class="price">$13.99</span></div><p>A blend of Strawberry and Caramel Cheesecake Ice Cream, Strawberry Sauce, Caramel Sauce, Cheesecake Pieces, Rainbow Sprinkles, and Whipped Cream.</p></article>
+        <article class="item"><div class="top-row"><h4>Cookie Monster!</h4><span class="price">$13.99</span></div><p>A blend of Cookies and Cream and Lil' Blue Panda Ice Cream, Chocolate Syrup, Cookie Dough, Chocolate Flakes, and Whipped Cream.</p></article>
+        <article class="item"><span class="star">Seasonal</span><div class="top-row"><h4>Sweet Potato Crumble!</h4><span class="price">$13.99</span></div><p>A blend of Vanilla and Banana Pudding Ice Cream, Homemade Sweet Potatoes, Caramel Sauce, Marshmallow Sauce, Vanilla Wafers, and Whipped Cream. Returning this fall.</p></article>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-shakes" aria-labelledby="t-shakes" hidden>
+      <div class="panel-top"><h3>Milkshakes</h3><p>One of a kind novelty ice cream, blended into a shake</p></div>
+      <div class="grid">
+        <article class="item"><div class="top-row"><h4>Regular Milkshake</h4><span class="price">$8.99</span></div><p>Choose between Vanilla, Chocolate or both, and add whipped cream.</p></article>
+        <article class="item"><div class="top-row"><h4>Custom Milkshake</h4><span class="price">$10.95</span></div><p>Choose or mix any of the unique flavors and add whipped cream.</p></article>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-sundae" aria-labelledby="t-sundae" hidden>
+      <div class="panel-top"><h3>Sundaes and Sky High Sundaes</h3><p>Sky high sundaes: choice of vanilla or chocolate, custom flavors +$1.75</p></div>
+      <div class="grid">
+        <article class="item"><div class="top-row"><h4>Regular Sundae</h4><span class="price">$6.75</span></div><p>1 scoop of ice cream, choice of sauce, whipped cream, choice of nuts, and a cherry.</p></article>
+        <article class="item"><div class="top-row"><h4>Classic Sundae</h4><span class="price">$9.95</span></div><p>1 scoop of vanilla or chocolate ice cream, choice of sauce, choice of topping, whipped cream, and a cherry.</p></article>
+        <article class="item"><div class="top-row"><h4>Peanut Butter Cup!</h4><span class="price">$12.99</span></div><p>Chocolate ice cream, peanut butter sauce, peanut butter cups, and whipped cream.</p></article>
+        <article class="item"><div class="top-row"><h4>Cookies &amp; Cream!</h4><span class="price">$12.99</span></div><p>Cookies and Cream ice cream, Oreos, chocolate syrup, and whipped cream.</p></article>
+        <article class="item"><div class="top-row"><h4>Hot Fudge!</h4><span class="price">$12.99</span></div><p>Neapolitan ice cream layered with hot fudge and bananas, topped with whipped cream.</p></article>
+        <article class="item"><div class="top-row"><h4>Green Mint Chip!</h4><span class="price">$12.99</span></div><p>Green Mint Chip ice cream layered with Andes mint chip and chocolate syrup, topped with whipped cream.</p></article>
+        <article class="item"><div class="top-row"><h4>Caramel Banana!</h4><span class="price">$12.99</span></div><p>Banana Pudding ice cream, bananas, caramel sauce, and whipped cream.</p></article>
+        <article class="item"><div class="top-row"><h4>Strawberry Cheesecake</h4><span class="price">$12.99</span></div><p>Strawberry Cheesecake ice cream layered with strawberry and cheesecake pieces.</p></article>
+        <article class="item"><div class="top-row"><h4>Cookie Dough!</h4><span class="price">$12.99</span></div><p>Cookie Dough ice cream layered with chocolate chip and cookie dough pieces.</p></article>
+        <article class="item"><div class="top-row"><h4>Custom Sky High</h4><span class="price">$13.99</span></div><p>Choice of ice cream, choice of syrup, choice of topping, and whipped cream.</p></article>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-scoops" aria-labelledby="t-scoops" hidden>
+      <div class="panel-top"><h3>Ice Cream Sizes</h3><p>Hand-dipped Hershey's ice cream</p></div>
+      <div class="sizes">
+        <div class="size"><b>$2.75</b><span>Kid's Scoop</span></div>
+        <div class="size"><b>$5.25</b><span>Single Scoop</span></div>
+        <div class="size"><b>$6.95</b><span>Double Scoop</span></div>
+        <div class="size"><b>$14.95</b><span>Pint</span></div>
+      </div>
+      <div class="lists">
+        <div class="list"><h4>Specialty Cones <span>$1.75</span></h4><div class="chips"><span>Waffle Cone</span><span>Chocolate Waffle Cone</span><span>Pumpkin Spice Cone</span><span>Sugar Cone</span><span>Birthday Cake Cone</span><span>Chocolate Dipped Waffle Cone</span><span>Pretzel Cone</span><span>Chocolate Chip Cone</span></div></div>
+        <div class="list"><h4>Toppings <span>$1.00</span></h4><div class="chips"><span>Gummy bears</span><span>Marshmallows</span><span>Reese's</span><span>Cherries</span><span>Rainbow sprinkles</span><span>M&amp;M'S</span><span>Oreos</span><span>Cookie Dough</span><span>Pop Rocks</span><span>Bananas</span><span>Pretzels</span><span>and more</span></div></div>
+        <div class="list"><h4>Syrups <span>$1.00</span></h4><div class="chips"><span>Hot Fudge</span><span>Hot Strawberry</span><span>Hot Caramel</span><span>Chocolate</span><span>Strawberry</span><span>Caramel</span><span>Salted Caramel</span><span>Pumpkin</span><span>Reese's Peanut Butter</span></div></div>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-special" aria-labelledby="t-special" hidden>
+      <div class="panel-top"><h3>Specialty Items, Pastries and Drinks</h3></div>
+      <div class="grid">
+        <article class="item"><div class="top-row"><h4>Soda Float</h4><span class="price">$8.99</span></div><p>Combine any of the novelty sodas with vanilla.</p></article>
+        <article class="item"><div class="top-row"><h4>Root Beer Float</h4><span class="price">$8.99</span></div><p>Classic root beer poured over creamy vanilla ice cream.</p></article>
+        <article class="item"><div class="top-row"><h4>Banana Split</h4><span class="price">$11.95</span></div><p>Vanilla, chocolate, and strawberry ice cream with a fresh-cut banana, syrup, whipped cream, and a cherry.</p></article>
+        <article class="item"><div class="top-row"><h4>Cookie Sundae</h4><span class="price">$10.95</span></div><p>1 scoop of vanilla or chocolate ice cream, choice of sauce, whipped cream, and a cherry.</p></article>
+        <article class="item"><div class="top-row"><h4>Brownie Sundae</h4><span class="price">$10.95</span></div><p>1 scoop of vanilla or chocolate ice cream, choice of signature brownie or blondie, whipped cream, and a cherry.</p></article>
+        <article class="item"><div class="top-row"><h4>Cookie</h4><span class="price">$3.75</span></div><p>From the pastry case.</p></article>
+        <article class="item"><div class="top-row"><h4>Brownie</h4><span class="price">$4.25</span></div><p>From the pastry case.</p></article>
+        <article class="item"><div class="top-row"><h4>Soda</h4><span class="price">$6.00</span></div><p>Cold drinks.</p></article>
+        <article class="item"><div class="top-row"><h4>Water</h4><span class="price">$1.50</span></div><p>Cold drinks.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="toppings">
+  <div class="wrap feature">
+    <figure><img src="../assets/hershey-shake-shop-creamery/toppings-wall.jpg" alt="Wall of topping dispensers at Hershey Shake Shop Creamery"></figure>
+    <div>
+      <div class="eyebrow">Inside the shop</div>
+      <div class="head" style="margin-bottom:0"><h2>A whole wall of toppings</h2><p>Build it your way. Add toppings and syrups for $1.00 each, or upgrade to a specialty cone for $1.75.</p></div>
+      <div class="steps">
+        <div class="step"><i>1</i><div><b>Pick your scoop</b><span>Kid's scoop, single, double, or a pint to take home.</span></div></div>
+        <div class="step"><i>2</i><div><b>Choose a cone</b><span>Waffle, pretzel, birthday cake, chocolate chip and more.</span></div></div>
+        <div class="step"><i>3</i><div><b>Load the toppings</b><span>Candy, cookies, fruit, syrups and whipped cream.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="signatures" style="padding-top:0">
+  <div class="wrap">
+    <div class="head center"><div class="eyebrow">Signature picks</div><h2>Crowd favorites</h2></div>
+    <div class="grid">
+      <article class="item"><div class="top-row"><h4>Toasted S'mores! Stuffed Shake</h4><span class="price">$13.99</span></div><p>Graham Central Station and Chocolate Ice Cream, Marshmallow Sauce, Graham Crackers, Marshmallows, Hershey's Chocolate Candy, and Whipped Cream.</p></article>
+      <article class="item"><div class="top-row"><h4>Cereal Milk! Stuffed Shake</h4><span class="price">$13.99</span></div><p>Vanilla Ice Cream, Strawberry Sauce, Marshmallow Sauce, Fruity Pebbles, Captain Crunch, Apple Jacks, Cinnamon Toast Crunch, and Whipped Cream.</p></article>
+      <article class="item"><div class="top-row"><h4>Banana Split</h4><span class="price">$11.95</span></div><p>Vanilla, Chocolate, and Strawberry Ice Cream with a fresh-cut Banana, Syrup, Whipped Cream, and a Cherry.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="block takeover" id="takeover">
+  <div class="wrap take-grid">
+    <div>
+      <div class="eyebrow">The ultimate ice cream experience</div>
+      <h2>The Creamery <em>Takeover</em></h2>
+      <p style="font-weight:600;font-size:17px">Bring the excitement of Hershey Shake Shop Creamery directly to your workplace, celebration, or special event.</p>
+      <div class="price-card">
+        <div><b>$250</b><span>setup fee</span></div>
+        <div><b>$9.50</b><span>per person</span></div>
+        <div><b>25 guests</b><span>minimum, packages start at $487.50</span></div>
+      </div>
+      <ul class="incl">
+        <li>2 hours of unlimited Hershey's premium ice cream</li>
+        <li>Choose any 4 flavors</li>
+        <li>Cake cones or Hershey's branded cups</li>
+        <li>Any 3 toppings, plus chocolate and caramel syrups and whipped cream</li>
+        <li>Branded mobile ice cream cart and umbrella</li>
+        <li>Professional on-site serving staff</li>
+        <li>Complete setup, service and cleanup</li>
+        <li>Guests can return for more throughout the event</li>
+      </ul>
+      <p class="perfect">Perfect for corporate events, community celebrations, schools and graduations, birthdays, and holiday parties across Bellmawr and South Jersey.</p>
+      <div class="btns"><button class="btn yellow" data-open>Check availability</button></div>
+    </div>
+    <figure><img src="../assets/hershey-shake-shop-creamery/sundae-station.jpg" alt="Hershey Sundae Station mobile cart at an outdoor event"></figure>
+  </div>
+</section>
+
+<section class="block" id="visit">
+  <div class="wrap">
+    <div class="head center"><div class="eyebrow">Find us</div><h2>See you on Creek Road</h2></div>
+    <div class="visit">
+      <div class="card">
+        <h3>Store hours</h3>
+        <div class="hrow"><span>Monday to Friday</span><span>2 PM to 10 PM</span></div>
+        <div class="hrow"><span>Saturday and Sunday</span><span>1 PM to 10 PM</span></div>
+        <address>809 Creek Road, Bellmawr, NJ 08031<br><a href="mailto:mike@hersheyshakeshopcreamery.com">mike@hersheyshakeshopcreamery.com</a></address>
+        <a class="big-phone nowrap" href="tel:8562193063">(856) 219-3063</a>
+      </div>
+      <div class="card blue">
+        <h3>Book your event</h3>
+        <p style="font-weight:600">Contact the shop to check availability and reserve your event date for The Creamery Takeover. Events with fewer than 25 guests are billed at the 25 person minimum.</p>
+        <div class="btns"><button class="btn red" data-open>Send an event request</button><a class="btn white nowrap" href="tel:8562193063">Call the shop</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="checker" aria-hidden="true" style="margin-bottom:26px"></div>
+  <div class="display">Hershey Shake Shop Creamery</div>
+  <p class="concept">This is an unofficial homepage concept for Hershey Shake Shop Creamery, designed by Jed (Jedidiah Kudaisi) as a free idea. It is not their live website. Details and photos come from their public site, hersheyshakeshopcreamery.com. <a href="https://jkudaisi.github.io/jedidiah-kudaisi/">About Jed</a>.</p>
+</footer>
+<div class="tag-fixed">Concept by Jed</div>
+
+<div class="modal" id="book" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+  <div class="dialog">
+    <button class="close" aria-label="Close" data-close>&times;</button>
+    <form id="bform">
+      <h3 id="mtitle">Book The Creamery Takeover</h3>
+      <p class="sub">Concept form. Nothing is sent. To book for real, call <a class="nowrap" href="tel:8562193063">(856) 219-3063</a>.</p>
+      <label class="field"><span>Name</span><input name="name" required autocomplete="name"></label>
+      <div class="two">
+        <label class="field"><span>Email</span><input name="email" type="email" required autocomplete="email"></label>
+        <label class="field"><span>Phone</span><input name="phone" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="two">
+        <label class="field"><span>Event date</span><input name="date" type="date"></label>
+        <label class="field"><span>Guests</span><input name="guests" type="number" min="1" value="25"></label>
+      </div>
+      <label class="field"><span>Event type</span><select name="type"><option>Corporate event or employee appreciation</option><option>Municipal or community celebration</option><option>School or graduation</option><option>Birthday or private party</option><option>Holiday party</option></select></label>
+      <label class="field"><span>Event location and notes</span><textarea name="notes" rows="3"></textarea></label>
+      <button class="btn red" type="submit">Send request</button>
+    </form>
+    <div class="done" id="done"><b>Thanks!</b><p style="font-weight:700">Your event request is noted in this concept preview. Nothing was sent. Call <a class="nowrap" href="tel:8562193063">(856) 219-3063</a> to book with the shop.</p><p style="margin-top:14px"><button class="btn white" data-close>Close</button></p></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function select(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');var p=document.getElementById(x.getAttribute('aria-controls'));p.classList.toggle('active',on);if(on){p.removeAttribute('hidden')}else{p.setAttribute('hidden','')}})}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){select(t)});t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();select(n)}})});
+  var modal=document.getElementById('book'),form=document.getElementById('bform'),done=document.getElementById('done'),last=null;
+  function open(e){if(e)e.preventDefault();last=document.activeElement;form.style.display='';done.classList.remove('show');modal.classList.add('open');document.body.style.overflow='hidden';var f=form.querySelector('input');if(f)f.focus()}
+  function close(){modal.classList.remove('open');document.body.style.overflow='';if(last&&last.focus)last.focus()}
+  document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',open)});
+  document.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',close)});
+  modal.addEventListener('click',function(e){if(e.target===modal)close()});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('open'))close()});
+  form.addEventListener('submit',function(e){e.preventDefault();form.style.display='none';done.classList.add('show')});
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-hershey-shake-shop-creamery',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/hershey-shake-shop-creamery',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>
