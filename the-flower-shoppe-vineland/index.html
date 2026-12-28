@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>The Flower Shoppe | Vineland Florist Concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--plum:#4b2340;--plum-deep:#32162b;--rose:#c9577a;--blush:#f8e9ec;--sage:#6f8a6a;--sage-soft:#e6eee2;--ivory:#fffaf7;--ink:#2a2026;--muted:#6d5d66;--line:#ead9de}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Manrope",system-ui,sans-serif;background:var(--ivory);color:var(--ink);line-height:1.6}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.display{font-family:"Italiana",Georgia,serif;font-weight:400;letter-spacing:.01em}
+.shell{width:min(1240px,92%);margin:0 auto}
+
+.announce{background:var(--plum);color:#fbeff3;text-align:center;font-size:.86rem;padding:8px 14px;letter-spacing:.04em}
+.mast{border-bottom:1px solid var(--line);background:var(--ivory);position:sticky;top:0;z-index:30}
+.mast .shell{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:14px 0;gap:12px}
+.mast nav{display:flex;gap:20px;font-size:.92rem}
+.mast nav a{text-decoration:none}
+.mast nav a:hover{color:var(--rose)}
+.brand{text-align:center;text-decoration:none}
+.brand .name{font-family:"Italiana",serif;font-size:2rem;line-height:1;color:var(--plum)}
+.brand .sub{font-size:.7rem;letter-spacing:.28em;text-transform:uppercase;color:var(--sage)}
+.mast .right{display:flex;justify-content:flex-end;gap:12px;align-items:center}
+.pill{border:1px solid var(--plum);background:var(--plum);color:#fff;border-radius:999px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer;text-decoration:none;font-size:.9rem}
+.pill.ghost{background:transparent;color:var(--plum)}
+.burger{display:none;border:1px solid var(--plum);background:none;border-radius:6px;padding:6px 10px;font-weight:700}
+
+.hero{padding:34px 0 20px}
+.hero .shell{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:stretch}
+.mosaic{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:12px;min-height:560px}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic .big{grid-row:1/3;border-radius:220px 220px 12px 12px}
+.mosaic .sq1{border-radius:12px 120px 12px 12px}
+.mosaic .sq2{border-radius:12px 12px 12px 120px}
+.hero-copy{background:var(--blush);border-radius:12px 12px 180px 12px;padding:48px 42px;display:flex;flex-direction:column;justify-content:center}
+.hero-copy .tag{color:var(--rose);font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:.75rem}
+.hero-copy h1{font-size:clamp(2.6rem,5vw,4.4rem);line-height:.98;margin:14px 0 16px;color:var(--plum)}
+.hero-copy p{margin:0 0 24px;color:#4d3d46;max-width:40ch}
+.hero-copy .actions{display:flex;gap:10px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:22px;margin-top:28px;flex-wrap:wrap;font-size:.88rem;color:var(--plum)}
+.hero-meta b{display:block;font-family:"Italiana",serif;font-size:1.3rem;font-weight:400}
+
+section{padding:76px 0}
+.center-head{text-align:center;max-width:680px;margin:0 auto 34px}
+.center-head .tag{color:var(--rose);font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:.75rem}
+.center-head h2{font-size:clamp(2.1rem,4vw,3.3rem);margin:8px 0;color:var(--plum);line-height:1.05}
+.center-head p{color:var(--muted);margin:0}
+
+.occasions{background:var(--ivory)}
+.occ-tabs{display:flex;justify-content:center;gap:6px;flex-wrap:wrap;margin-bottom:28px;border-bottom:1px solid var(--line);padding-bottom:0}
+.occ-tab{flex:0 0 auto;white-space:nowrap;background:none;border:0;border-bottom:3px solid transparent;font:inherit;font-weight:600;padding:10px 16px;cursor:pointer;color:var(--muted)}
+.occ-tab.active{color:var(--plum);border-bottom-color:var(--rose)}
+.occ-panel{display:none}
+.occ-panel.active{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.card .info{padding:14px 16px 18px}
+.card h3{margin:0;font-size:1.45rem;color:var(--plum)}
+.card .price{color:var(--rose);font-weight:700;margin-top:4px}
+.card .tags{font-size:.78rem;color:var(--sage);margin-top:4px;letter-spacing:.04em}
+.occ-note{grid-column:1/-1;text-align:center;color:var(--muted);font-size:.92rem}
+
+.owner{background:var(--sage-soft)}
+.owner .shell{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.arch{border-radius:260px 260px 16px 16px;overflow:hidden;aspect-ratio:4/5}
+.arch img{width:100%;height:100%;object-fit:cover}
+.owner h2{font-size:clamp(2.1rem,4vw,3.2rem);color:var(--plum);margin:6px 0 14px;line-height:1.05}
+.owner .tag{color:var(--sage);font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:.75rem}
+.langs{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.langs span{background:#fff;border-radius:999px;padding:6px 14px;font-size:.85rem;color:var(--plum);border:1px solid #d5e0d1}
+
+.delivery{background:var(--plum);color:#fbeef2}
+.delivery .shell{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.delivery h2{font-size:clamp(2.1rem,4vw,3.2rem);margin:6px 0 12px;line-height:1.05}
+.delivery .tag{color:#f2b8c9;font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:.75rem}
+.steps{display:grid;gap:14px}
+.step{display:grid;grid-template-columns:54px 1fr;gap:14px;align-items:start;border-top:1px solid rgba(255,255,255,.18);padding-top:14px}
+.step .n{font-family:"Italiana",serif;font-size:2rem;color:#f2b8c9;line-height:1}
+.towns{margin-top:18px;font-size:.9rem;color:#ecd7df}
+
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:600;color:var(--plum);list-style:none;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--rose);font-size:1.3rem}
+.faq details[open] summary::after{content:"\2212"}
+.faq p{color:var(--muted);margin:8px 0 0}
+.faq .shell{max-width:860px}
+
+.visit{background:var(--blush)}
+.visit .shell{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.visit-card{background:var(--ivory);border-radius:16px;padding:32px}
+.visit h2{font-size:clamp(2rem,4vw,3rem);color:var(--plum);margin:6px 0 12px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:7px 0;border-bottom:1px dotted #e2cdd3}
+.hours td:last-child{text-align:right;font-weight:600}
+.visit a.tel{font-family:"Italiana",serif;font-size:1.8rem;color:var(--rose);text-decoration:none}
+
+footer{padding:36px 0;text-align:center;color:var(--muted);font-size:.9rem}
+footer .name{font-family:"Italiana",serif;font-size:1.8rem;color:var(--plum)}
+.concept{font-size:.78rem;padding-top:8px}
+
+.scrim{position:fixed;inset:0;background:rgba(50,22,43,.45);opacity:0;pointer-events:none;transition:.25s;z-index:50}
+.modal{position:fixed;left:50%;top:50%;transform:translate(-50%,-46%) scale(.98);width:min(720px,94%);max-height:92vh;overflow:auto;background:var(--ivory);border-radius:18px;z-index:60;opacity:0;pointer-events:none;transition:.25s;box-shadow:0 30px 80px rgba(0,0,0,.25)}
+body.modal-open .scrim{opacity:1;pointer-events:auto}
+body.modal-open .modal{opacity:1;pointer-events:auto;transform:translate(-50%,-50%) scale(1)}
+.modal .top{display:flex;justify-content:space-between;align-items:center;padding:22px 26px;background:var(--blush)}
+.modal .top h2{margin:0;color:var(--plum);font-size:2rem}
+.modal .x{border:0;background:none;font-size:1.8rem;cursor:pointer;color:var(--plum)}
+.modal form{padding:24px 26px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.modal label{display:grid;gap:6px;font-size:.88rem;font-weight:600;color:var(--plum)}
+.modal .full{grid-column:1/-1}
+.modal input,.modal select,.modal textarea{font:inherit;padding:11px 12px;border:1px solid #dcc6cd;border-radius:10px;background:#fff}
+.modal input:focus,.modal select:focus,.modal textarea:focus{outline:2px solid var(--rose);border-color:var(--rose)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--plum);border-radius:999px;padding:6px 12px;background:#fff;font:inherit;font-size:.85rem;cursor:pointer;color:var(--plum)}
+.chip.on{background:var(--plum);color:#fff}
+.done{display:none;padding:40px 26px;text-align:center}
+.done.show{display:block}
+.done h3{font-family:"Italiana",serif;font-size:2.2rem;color:var(--plum);margin:0 0 8px}
+
+@media (max-width:960px){
+  .hero .shell,.owner .shell,.delivery .shell,.visit .shell{grid-template-columns:1fr}
+  .mosaic{min-height:420px}
+  .occ-panel.active{grid-template-columns:repeat(2,1fr)}
+  .mast .shell{grid-template-columns:auto 1fr auto}
+  .mast nav{display:none}
+  .mast nav.open{display:flex;position:absolute;left:0;right:0;top:100%;background:var(--ivory);flex-direction:column;padding:14px 5%;border-bottom:1px solid var(--line)}
+  .burger{display:inline-block}
+  .brand{text-align:left}
+  .owner .arch{max-width:420px}
+}
+@media (max-width:760px){
+  .occ-tabs{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;max-width:100%}
+}
+@media (max-width:560px){
+  .brand .name{font-size:1.45rem;white-space:nowrap}
+  .brand .sub{font-size:.58rem;letter-spacing:.18em}
+  .mast .shell{gap:8px}
+  .pill{padding:9px 13px;font-size:.82rem}
+  .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:auto auto;min-height:0}
+  .mosaic .big{grid-row:auto;grid-column:1/3;aspect-ratio:4/3;border-radius:140px 140px 12px 12px}
+  .mosaic img{aspect-ratio:1/1}
+  .hero-copy{padding:32px 22px;border-radius:12px 12px 90px 12px}
+  .modal form{grid-template-columns:1fr}
+  .occ-panel.active{grid-template-columns:1fr 1fr;gap:10px}
+  .card h3{font-size:1.15rem}
+  section{padding:54px 0}
+  .mast .right .pill.ghost{display:none}
+}
+</style>
+</head>
+<body>
+<div class="announce">Same day delivery in Vineland for orders placed before 12:30 PM &nbsp;&middot;&nbsp; <a href="tel:8566919292" style="color:#fff">(856) 691-9292</a></div>
+<header class="mast"><div class="shell">
+  <button class="burger" aria-expanded="false" aria-controls="mnav">Menu</button>
+  <nav id="mnav">
+    <a href="#occasions">Occasions</a>
+    <a href="#owner">Our Owner</a>
+    <a href="#delivery">Delivery</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <a class="brand" href="#top"><div class="name">The Flower Shoppe</div><div class="sub">Vineland, New Jersey</div></a>
+  <div class="right">
+    <a class="pill ghost" href="#visit">Visit</a>
+    <button class="pill open-modal" type="button">Request flowers</button>
+  </div>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="shell">
+  <div class="mosaic">
+    <img class="big" src="../assets/the-flower-shoppe-vineland/sunflowers.jpg" alt="Sunflower arrangement from The Flower Shoppe">
+    <img class="sq1" src="../assets/the-flower-shoppe-vineland/red-lilies.jpg" alt="Red lily and rose arrangement">
+    <img class="sq2" src="../assets/the-flower-shoppe-vineland/pink-lilies.jpg" alt="Pink lily arrangement">
+  </div>
+  <div class="hero-copy">
+    <div class="tag">Local florist and plant shop</div>
+    <h1>Flowers for life's most meaningful moments.</h1>
+    <p>At The Flower Shoppe, we specialize in beautiful floral arrangements for every occasion. Whether you're planning a wedding, honoring a loved one, or simply brightening someone's day, we're here to help.</p>
+    <div class="actions">
+      <button class="pill open-modal" type="button">Start a flower request</button>
+      <a class="pill ghost" href="#occasions">Browse arrangements</a>
+    </div>
+    <div class="hero-meta">
+      <div><b>780 S Main Rd</b>Vineland, NJ 08360</div>
+      <div><b>Same day</b>Order before 12:30 PM</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="occasions" id="occasions"><div class="shell">
+  <div class="center-head">
+    <div class="tag">Shop by occasion</div>
+    <h2>Arrangements designed with care</h2>
+    <p>A selection from the shop's current designs, with prices as listed online.</p>
+  </div>
+  <div class="occ-tabs" role="tablist">
+    <button class="occ-tab active" data-tab="love" role="tab">Love &amp; Romance</button>
+    <button class="occ-tab" data-tab="bright" role="tab">Birthday &amp; Just Because</button>
+    <button class="occ-tab" data-tab="sympathy" role="tab">Sympathy &amp; Elegant</button>
+    <button class="occ-tab" data-tab="custom" role="tab">Custom &amp; Events</button>
+  </div>
+
+  <div class="occ-panel active" data-panel="love">
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/wrapped-roses.jpg" alt="December Rose special"><div class="info"><h3>December Rose special</h3><div class="price">$139.00</div><div class="tags">Best seller, same day delivery</div></div></article>
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/red-roses.jpg" alt="Red roses arranged in a clear glass vase with white baby's breath"><div class="info"><h3>Love &amp; Romance</h3><div class="price">From the shop</div><div class="tags">Roses and lilies, designed in store</div></div></article>
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/rose-lily-mix.jpg" alt="Red roses and pink lilies in a glass vase with a heart ribbon"><div class="info"><h3>Heart ribbon arrangement</h3><div class="price">From the shop</div><div class="tags">Roses and pink lilies</div></div></article>
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/pink-hearts.jpg" alt="Bouquet of red and pink roses with gerbera daisies in a vase"><div class="info"><h3>Roses and gerbera</h3><div class="price">From the shop</div><div class="tags">Red and pink roses with gerbera daisies</div></div></article>
+    <p class="occ-note">Also listed online: Love in Bloom $68.00, Heart's Desire $79.95, Everlasting Love $89.95, Full of Love $100.00, Love Alight $79.95, "Be Mine" $79.95, The Sweetheart $75.95, Half Dozen Red Roses $50.00.</p>
+  </div>
+  <div class="occ-panel" data-panel="bright">
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/bright-mix.jpg" alt="Bright arrangement of pink, orange and yellow roses with green accents in a clear glass cube vase"><div class="info"><h3>Bright mixed roses</h3><div class="price">From the shop</div><div class="tags">Pink, orange and yellow roses</div></div></article>
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/sunflower-jar.jpg" alt="Sunflower arrangement in a round glass vase"><div class="info"><h3>Sunflowers in glass</h3><div class="price">From the shop</div><div class="tags">Sunflower arrangement</div></div></article>
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/sunflowers.jpg" alt="Sunflower bouquet with magenta flowers in a burlap wrapped vase"><div class="info"><h3>Sunflower bouquet</h3><div class="price">From the shop</div><div class="tags">Sunflowers with magenta flowers</div></div></article>
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/sunflower-wrap.jpg" alt="Bouquet of white roses and yellow sunflowers wrapped in white paper"><div class="info"><h3>Sunflowers and white roses</h3><div class="price">From the shop</div><div class="tags">Wrapped bouquet</div></div></article>
+    <p class="occ-note">Listed online: Sunflower Bouquet $85.00, Little Ray of Sunshine $64.95, Sunflower mason jar $59.00, Vibrant Blooms $120.00, Bright &amp; Cheery $150.00.</p>
+  </div>
+  <div class="occ-panel" data-panel="sympathy">
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/white-wreath.jpg" alt="White floral wreath on a stand with roses and daisies"><div class="info"><h3>White wreath</h3><div class="price">From the shop</div><div class="tags">Roses and daisies on a stand</div></div></article>
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/garden-mix.jpg" alt="Mixed bouquet in a glass vase with pink, red, white, and purple flowers"><div class="info"><h3>Garden mix</h3><div class="price">From the shop</div><div class="tags">Pink, red, white and purple flowers</div></div></article>
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/pink-lilies.jpg" alt="Pink roses and lilies arranged with eucalyptus in a decorative display"><div class="info"><h3>Pink roses and lilies</h3><div class="price">From the shop</div><div class="tags">With eucalyptus</div></div></article>
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/red-lilies.jpg" alt="Bouquet of red roses and pink lilies in a clear glass vase"><div class="info"><h3>Roses and lilies</h3><div class="price">From the shop</div><div class="tags">Classic vase arrangement</div></div></article>
+    <p class="occ-note">Sympathy and funeral flowers are designed with care for honoring a loved one. Call (856) 691-9292 to talk through an arrangement.</p>
+  </div>
+  <div class="occ-panel" data-panel="custom">
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/garden-mix.jpg" alt="Mixed bouquet"><div class="info"><h3>Custom Arrangement</h3><div class="price">Tell us your colors</div><div class="tags">Preferred flowers or color palette welcome</div></div></article>
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/white-wreath.jpg" alt="White floral wreath"><div class="info"><h3>Weddings</h3><div class="price">By consultation</div><div class="tags">Florals for the big day</div></div></article>
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/rose-lily-mix.jpg" alt="Roses and lilies with a heart ribbon"><div class="info"><h3>Prom</h3><div class="price">Seasonal</div><div class="tags">Ask the shop about prom flowers</div></div></article>
+    <article class="card"><img src="../assets/the-flower-shoppe-vineland/bright-mix.jpg" alt="Bright mixed roses"><div class="info"><h3>Subscriptions</h3><div class="price">Ask the shop</div><div class="tags">Fresh flowers on a schedule</div></div></article>
+  </div>
+  </section>
+
+<section class="owner" id="owner"><div class="shell">
+  <div class="arch"><img src="../assets/the-flower-shoppe-vineland/rose-lily-mix.jpg" alt="Rose and lily arrangement"></div>
+  <div>
+    <div class="tag">Meet the owner</div>
+    <h2>Maryam Nassiri</h2>
+    <p>Maryam Nassiri has been a business owner for more than 40 years, and she loves what she does. She holds a BA in Business from Stockton University and works as a real estate broker, helping families find their first homes and their forever homes. She also owns The Flower Shoppe, a flower and plant shop in Vineland.</p>
+    <p>Over her many years in business, she has built close relationships with the people she works with. Her clients have become friends, and her associates have become family. She has two children, Sheyda and Nima.</p>
+    <div class="langs"><span>Speaks Persian</span><span>Speaks French</span><span>Speaks English</span><span>40+ years in business</span></div>
+  </div>
+</div></section>
+
+<section class="delivery" id="delivery"><div class="shell">
+  <div>
+    <div class="tag">Delivery</div>
+    <h2>From our shop to their door in Vineland</h2>
+    <p>We deliver to homes, hospitals, businesses and venues across Vineland and nearby towns, including Millville, Bridgeton, Williamstown and Mays Landing.</p>
+    <p class="towns">Order online anytime, or call <a href="tel:8566919292">(856) 691-9292</a> during business hours.</p>
+    <button class="pill" style="background:#fff;color:var(--plum);border-color:#fff;margin-top:10px" type="button" id="deliveryBtn">Plan a delivery</button>
+  </div>
+  <div class="steps">
+    <div class="step"><div class="n">01</div><div><b>Choose a design</b><br>Pick from best sellers or ask for a custom arrangement.</div></div>
+    <div class="step"><div class="n">02</div><div><b>Order before 12:30 PM</b><br>Same day delivery in Vineland for orders placed before 12:30 PM.</div></div>
+    <div class="step"><div class="n">03</div><div><b>See your delivery fee</b><br>Delivery fees vary by location and distance, and the exact cost shows at checkout.</div></div>
+    <div class="step"><div class="n">04</div><div><b>If nobody is home</b><br>The driver leaves the flowers in a safe spot or arranges a re-delivery.</div></div>
+  </div>
+</div></section>
+
+<section class="faq" id="faq"><div class="shell">
+  <div class="center-head">
+    <div class="tag">Good to know</div>
+    <h2>Questions customers ask</h2>
+  </div>
+  <details open><summary>Can I request certain flowers or colors?</summary><p>Of course. Let us know your preferred flowers or color palette. Some blooms may be seasonal or limited, and we'll do our best to create an arrangement that reflects your vision.</p></details>
+  <details><summary>What forms of payment do you accept?</summary><p>Online checkout accepts major credit and debit cards, Apple Pay, Google Pay, Link, bank account payments and Afterpay. In store or phone orders take cards, house accounts, cash and checks.</p></details>
+  <details><summary>Can I include add-ons with my bouquet?</summary><p>Yes. Add-ons such as small gifts or keepsakes are shown on each product page and again at checkout.</p></details>
+  <details><summary>How do I make my flowers last longer?</summary><p>Trim the stems, place them in fresh water, and keep the arrangement in a cool spot away from direct sunlight.</p></details>
+</div></section>
+
+<section class="visit" id="visit"><div class="shell">
+  <div class="visit-card">
+    <div class="tag" style="color:var(--rose);font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:.75rem">The shop</div>
+    <h2>Visit The Flower Shoppe</h2>
+    <p>780 S Main Rd<br>Vineland, NJ 08360</p>
+    <a class="tel" href="tel:8566919292">(856) 691-9292</a>
+    <p><a href="mailto:theflowershoppe780@gmail.com">theflowershoppe780@gmail.com</a></p>
+    <button class="pill open-modal" type="button">Send an inquiry</button>
+  </div>
+  <div class="visit-card">
+    <h2 style="margin-top:0">Hours</h2>
+    <table class="hours">
+      <tr><td>Monday</td><td>9 AM to 5 PM</td></tr>
+      <tr><td>Tuesday</td><td>9 AM to 5 PM</td></tr>
+      <tr><td>Wednesday</td><td>9 AM to 5 PM</td></tr>
+      <tr><td>Thursday</td><td>9 AM to 5 PM</td></tr>
+      <tr><td>Friday</td><td>9 AM to 5 PM</td></tr>
+      <tr><td>Saturday</td><td>9 AM to 2 PM</td></tr>
+      <tr><td>Sunday</td><td>Closed</td></tr>
+    </table>
+  </div>
+</div></section>
+</main>
+
+<footer>
+  <div class="name">The Flower Shoppe</div>
+  <div>780 S Main Rd, Vineland, NJ 08360 &nbsp;&middot;&nbsp; (856) 691-9292</div>
+  <div class="concept">Concept homepage preview prepared by Jed (Jedidiah Kudaisi). Not the official Flower Shoppe website.</div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+  <div class="top"><h2 id="modalTitle">Request flowers</h2><button class="x" type="button" aria-label="Close">&times;</button></div>
+  <form id="flowerForm">
+    <label>Your name<input name="name" required autocomplete="name"></label>
+    <label>Phone or email<input name="contact" required></label>
+    <label>Occasion
+      <select name="occasion"><option>Just Because</option><option>Birthday</option><option>Love and Romance</option><option>Sympathy and Funeral</option><option>Wedding</option><option>Custom Arrangement</option></select>
+    </label>
+    <label>Delivery date<input type="date" name="date"></label>
+    <div class="full">
+      <div style="font-size:.88rem;font-weight:600;color:var(--plum);margin-bottom:6px">Color palette</div>
+      <div class="chips" id="chips">
+        <button class="chip" type="button">Reds</button>
+        <button class="chip" type="button">Pinks</button>
+        <button class="chip" type="button">Whites</button>
+        <button class="chip" type="button">Sunflowers</button>
+        <button class="chip" type="button">Designer's choice</button>
+      </div>
+    </div>
+    <label>Delivery or pickup
+      <select name="method"><option>Delivery</option><option>Pickup at the shop</option></select>
+    </label>
+    <label>Town<input name="town" placeholder="Vineland"></label>
+    <label class="full">Notes<textarea name="notes" rows="3" placeholder="Recipient, card message, favorite flowers"></textarea></label>
+    <div class="full"><button class="pill" type="submit">Send flower request</button>
+    <p style="font-size:.8rem;color:var(--muted)">Concept form only. Nothing is sent from this preview. To order, call (856) 691-9292.</p></div>
+  </form>
+  <div class="done" id="done">
+    <h3>Thank you, <span id="fname">friend</span></h3>
+    <p>Your <span id="focc">flower</span> request is saved in this preview<span id="fpal"></span>. On a live site, The Flower Shoppe would receive it right away.</p>
+    <button class="pill ghost" type="button" id="closeDone">Close</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var body=document.body, modal=document.getElementById('modal');
+  function openM(){body.classList.add('modal-open');modal.setAttribute('aria-hidden','false');setTimeout(function(){modal.querySelector('input').focus();},200);}
+  function closeM(){body.classList.remove('modal-open');modal.setAttribute('aria-hidden','true');}
+  document.querySelectorAll('.open-modal').forEach(function(b){b.addEventListener('click',openM);});
+  document.getElementById('deliveryBtn').addEventListener('click',openM);
+  document.getElementById('scrim').addEventListener('click',closeM);
+  modal.querySelector('.x').addEventListener('click',closeM);
+  document.getElementById('closeDone').addEventListener('click',closeM);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeM();});
+
+  var tabs=document.querySelectorAll('.occ-tab');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.classList.remove('active');});
+    document.querySelectorAll('.occ-panel').forEach(function(p){p.classList.remove('active');});
+    t.classList.add('active');
+    document.querySelector('.occ-panel[data-panel="'+t.getAttribute('data-tab')+'"]').classList.add('active');
+  });});
+
+  document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){c.classList.toggle('on');});});
+
+  var burger=document.querySelector('.burger'), nav=document.getElementById('mnav');
+  burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o?'true':'false');});
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');});});
+
+  var form=document.getElementById('flowerForm'), done=document.getElementById('done');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    document.getElementById('fname').textContent=(form.name.value||'friend').split(' ')[0];
+    document.getElementById('focc').textContent=form.occasion.value.toLowerCase();
+    var pals=[].slice.call(document.querySelectorAll('.chip.on')).map(function(c){return c.textContent;});
+    document.getElementById('fpal').textContent=pals.length?' with '+pals.join(', ').toLowerCase():'';
+    form.style.display='none';done.classList.add('show');
+  });
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-the-flower-shoppe-vineland',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/the-flower-shoppe-vineland',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>

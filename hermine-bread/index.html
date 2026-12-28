@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Hermine | Heritage Baked Daily, Moorestown NJ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1b2430;--blue:#243b53;--paper:#f4efe4;--paper2:#ebe3d2;--brick:#8c3a2f;--gold:#b08d57;--muted:#5d564c;--line:#d8cdb8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Karla",system-ui,sans-serif;line-height:1.65}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.serif{font-family:"Marcellus",Georgia,serif;font-weight:400}
+.frame{width:min(1120px,90%);margin:0 auto}
+
+.topline{border-bottom:1px solid var(--line);font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.topline .frame{display:flex;justify-content:space-between;padding:8px 0;gap:10px;flex-wrap:wrap}
+.sign{padding:26px 0 8px;text-align:center}
+.sign .small{letter-spacing:.42em;text-transform:uppercase;font-size:.72rem;color:var(--brick)}
+.sign h1{font-size:clamp(3.4rem,9vw,6.6rem);margin:4px 0 0;letter-spacing:.18em;line-height:1;color:var(--blue)}
+.sign .tagline{letter-spacing:.3em;text-transform:uppercase;font-size:.82rem;margin-top:8px;color:var(--gold)}
+nav.bar{display:flex;justify-content:center;gap:26px;flex-wrap:wrap;padding:14px 0;border-top:1px solid var(--ink);border-bottom:3px double var(--ink);margin-top:18px}
+nav.bar a,nav.bar button.link{text-decoration:none;font-size:.92rem;letter-spacing:.08em;text-transform:uppercase;background:none;border:0;font-family:inherit;cursor:pointer;color:var(--ink)}
+nav.bar a:hover,nav.bar button.link:hover{color:var(--brick)}
+
+.hero-photo{margin:28px auto 0;width:min(1120px,90%);position:relative}
+.hero-photo img{width:100%;height:min(62vh,560px);object-fit:cover;filter:sepia(.15) contrast(1.02)}
+.hero-photo .caption{position:absolute;left:50%;bottom:-26px;transform:translateX(-50%);background:var(--paper);border:1px solid var(--ink);padding:12px 26px;text-align:center;white-space:nowrap}
+.hero-photo .caption b{font-family:"Marcellus",serif;font-weight:400;font-size:1.15rem;display:block}
+.hero-photo .caption span{font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+
+.intro{padding:90px 0 30px;text-align:center}
+.intro p{max-width:680px;margin:0 auto 22px;font-size:1.15rem}
+.btn{display:inline-block;border:1px solid var(--blue);background:var(--blue);color:#fff;padding:12px 22px;font:inherit;letter-spacing:.08em;text-transform:uppercase;font-size:.82rem;cursor:pointer;text-decoration:none}
+.btn.light{background:transparent;color:var(--blue)}
+.btn:hover{background:var(--brick);border-color:var(--brick);color:#fff}
+
+section{padding:70px 0}
+.rule-title{text-align:center;margin-bottom:30px}
+.rule-title .num{font-size:.75rem;letter-spacing:.3em;color:var(--brick);text-transform:uppercase}
+.rule-title h2{font-size:clamp(2rem,4vw,3rem);margin:6px 0;color:var(--blue)}
+.rule-title p{color:var(--muted);max-width:620px;margin:0 auto}
+
+.offer{background:var(--paper2)}
+.offer-tabs{display:flex;justify-content:center;gap:0;flex-wrap:wrap;margin-bottom:26px}
+.offer-tab{background:transparent;border:1px solid var(--blue);border-right:0;padding:10px 18px;font:inherit;cursor:pointer;letter-spacing:.06em;color:var(--blue)}
+.offer-tab:last-child{border-right:1px solid var(--blue)}
+.offer-tab.active{background:var(--blue);color:#fff}
+.offer-panel{display:none;grid-template-columns:1fr 1fr;gap:28px;align-items:center;background:var(--paper);border:1px solid var(--line);padding:28px}
+.offer-panel.active{display:grid}
+.offer-panel h3{font-size:2rem;margin:0 0 8px;color:var(--brick)}
+.offer-panel ul{margin:10px 0 0;padding-left:18px}
+.plate{border:10px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.plate img{width:100%;height:320px;object-fit:cover}
+
+.chef .grid{display:grid;grid-template-columns:340px 1fr;gap:46px;align-items:start}
+.portrait{background:#fff;padding:12px 12px 40px;box-shadow:0 12px 30px rgba(0,0,0,.1);transform:rotate(-1.2deg)}
+.portrait img{width:100%;filter:sepia(.35)}
+.portrait figcaption{text-align:center;font-family:"Marcellus",serif;margin-top:10px;color:var(--muted)}
+.chef h2{font-size:clamp(2rem,4vw,3rem);color:var(--blue);margin:4px 0 12px}
+.timeline{list-style:none;padding:0;margin:18px 0 0;border-left:2px solid var(--gold)}
+.timeline li{padding:0 0 16px 20px;position:relative}
+.timeline li::before{content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--brick)}
+.timeline b{display:block;font-family:"Marcellus",serif;font-weight:400;color:var(--brick)}
+
+.motto{background:var(--blue);color:#f4efe4;text-align:center;padding:54px 0}
+.motto p{font-family:"Marcellus",serif;font-size:clamp(1.8rem,4vw,3rem);letter-spacing:.22em;margin:0}
+.motto span{display:block;margin-top:8px;letter-spacing:.12em;font-size:.9rem;color:#d9c7a4}
+
+.orders .grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.order-card{border:1px solid var(--ink);padding:28px;background:#fff}
+.order-card h3{margin-top:0;font-size:1.6rem;color:var(--blue)}
+
+.visit{background:var(--paper2)}
+.visit .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.visit img{width:100%;height:340px;object-fit:cover;border:1px solid var(--ink)}
+.visit h2{font-size:clamp(2rem,4vw,3rem);color:var(--blue);margin:6px 0 10px}
+.status{display:inline-block;border:1px solid var(--brick);color:var(--brick);padding:4px 10px;letter-spacing:.14em;text-transform:uppercase;font-size:.75rem}
+
+footer{text-align:center;padding:36px 0 20px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+footer .word{font-family:"Marcellus",serif;letter-spacing:.2em;font-size:1.6rem;color:var(--blue)}
+.concept{font-size:.78rem;margin-top:8px}
+
+.shade{position:fixed;inset:0;background:rgba(27,36,48,.5);opacity:0;pointer-events:none;transition:.25s;z-index:40}
+.sheet{position:fixed;left:0;right:0;bottom:0;background:var(--paper);z-index:50;transform:translateY(105%);transition:transform .3s ease;border-top:4px double var(--ink);max-height:92vh;overflow:auto}
+body.sheet-open .shade{opacity:1;pointer-events:auto}
+body.sheet-open .sheet{transform:none}
+.sheet .inner{width:min(860px,92%);margin:0 auto;padding:26px 0 34px}
+.sheet .head{display:flex;justify-content:space-between;align-items:center}
+.sheet h2{margin:0;color:var(--blue);font-size:2rem}
+.sheet .x{border:0;background:none;font-size:1.8rem;cursor:pointer}
+.sheet form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.sheet label{display:grid;gap:5px;font-size:.88rem;font-weight:600}
+.sheet .full{grid-column:1/-1}
+.sheet input,.sheet select,.sheet textarea{font:inherit;padding:10px 12px;border:1px solid #bfb39c;background:#fff}
+.sheet input:focus,.sheet select:focus,.sheet textarea:focus{outline:2px solid var(--gold)}
+.thanks{display:none;text-align:center;padding:30px 0}
+.thanks.show{display:block}
+.thanks h3{font-family:"Marcellus",serif;font-size:2rem;color:var(--brick);margin:0 0 8px}
+
+@media (max-width:860px){
+  .offer-panel.active,.chef .grid,.orders .grid,.visit .grid{grid-template-columns:1fr}
+  .chef .portrait{max-width:320px}
+  .hero-photo .caption{white-space:normal;width:86%}
+  .sheet form{grid-template-columns:1fr}
+}
+@media (max-width:560px){
+  nav.bar{gap:12px 16px}
+  .sign h1{letter-spacing:.1em}
+  .offer-tab{border-right:1px solid var(--blue);margin:3px}
+  section{padding:52px 0}
+}
+</style>
+</head>
+<body>
+<div class="topline"><div class="frame"><span>127 West Main Street, Moorestown, NJ</span><span><a href="mailto:info@herminebread.com">Orders by request: info@herminebread.com</a></span></div></div>
+
+<header class="sign">
+  <div class="small">Boulangerie &middot; Moorestown</div>
+  <h1>HERMINE</h1>
+  <div class="tagline">Heritage ~ Baked Daily</div>
+  <nav class="bar" aria-label="Primary">
+    <a href="#offerings">Offerings</a>
+    <a href="#chef">The Chef</a>
+    <a href="#orders">Orders</a>
+    <a href="#visit">Visit</a>
+    <button class="link open-sheet" type="button">Request an order</button>
+  </nav>
+</header>
+
+<section class="hero-photo" aria-label="Hermine storefront">
+  <img src="../assets/hermine-bread/boulangerie.jpg" alt="Vintage photograph of a French boulangerie storefront">
+  <div class="caption"><b>Coming soon to Moorestown</b><span>Flour ~ Water ~ Magic</span></div>
+</section>
+
+<section class="intro">
+  <p>Naturally leavened, stone baked artisan bread, croissants, muffins, scones and quiche, plus handmade fresh pasta, from Chef Christopher Baxter in honor of Hermine Bonet, his French grandmother.</p>
+  <button class="btn open-sheet" type="button">Join the order list</button>
+</section>
+
+<section class="offer" id="offerings"><div class="frame">
+  <div class="rule-title">
+    <div class="num">The bake</div>
+    <h2>What Hermine is baking</h2>
+    <p>Old world artisan traditions, produced with the techniques Chef Baxter trained in. The bake schedule is still to be announced.</p>
+  </div>
+  <div class="offer-tabs" role="tablist">
+    <button class="offer-tab active" data-tab="bread" role="tab">Bread</button>
+    <button class="offer-tab" data-tab="vien" role="tab">Viennoiserie</button>
+    <button class="offer-tab" data-tab="pastry" role="tab">Pastry &amp; Savory</button>
+    <button class="offer-tab" data-tab="pasta" role="tab">Fresh Pasta</button>
+  </div>
+  <div class="offer-panel active" data-panel="bread">
+    <div class="plate"><img src="../assets/hermine-bread/cordon-bleu.jpg" alt="Chef Christopher Baxter at Le Cordon Bleu"></div>
+    <div>
+      <h3>Artisan sourdough</h3>
+      <p>Naturally leavened and stone baked. Every loaf is produced using the exacting techniques Chef Baxter mastered in France.</p>
+      <ul><li>Artisan sourdough</li><li>Brioche</li><li>Heritage baked daily</li></ul>
+    </div>
+  </div>
+  <div class="offer-panel" data-panel="vien">
+    <div class="plate"><img src="../assets/hermine-bread/boulangerie.jpg" alt="French boulangerie"></div>
+    <div>
+      <h3>Croissants and laminated dough</h3>
+      <p>His skills with laminated doughs and croissants were sharpened under Master Baker Jimmy Griffin, a silver medalist in the Coupe du Monde and a two time European champion.</p>
+      <ul><li>Flaky croissants</li><li>Viennoiserie</li></ul>
+    </div>
+  </div>
+  <div class="offer-panel" data-panel="pastry">
+    <div class="plate"><img src="../assets/hermine-bread/chef-portrait.jpg" alt="Portrait of Hermine Bonet"></div>
+    <div>
+      <h3>Pastry, scones and quiche</h3>
+      <p>Croissants, muffins, scones and quiche, alongside the bread. A single cake twenty one years ago ignited Chef Baxter's second calling.</p>
+      <ul><li>Muffins and scones</li><li>Savory quiche</li><li>Seasonal specials</li></ul>
+    </div>
+  </div>
+  <div class="offer-panel" data-panel="pasta">
+    <div class="plate"><img src="../assets/hermine-bread/cordon-bleu.jpg" alt="Le Cordon Bleu kitchen"></div>
+    <div>
+      <h3>Handmade fresh pasta</h3>
+      <p>Handmade fresh pasta, cut to your favorite size, is part of the Hermine offering.</p>
+      <ul><li>Fresh pasta</li><li>Cut to order</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<section class="chef" id="chef"><div class="frame grid">
+  <figure class="portrait"><img src="../assets/hermine-bread/chef-portrait.jpg" alt="Hermine Bonet, grandmother of Chef Christopher Baxter"><figcaption>In honor of Hermine Bonet</figcaption></figure>
+  <div>
+    <div class="num" style="letter-spacing:.3em;color:var(--brick);font-size:.75rem;text-transform:uppercase">Founder &amp; Executive Chef</div>
+    <h2>Chef Christopher Baxter</h2>
+    <p>In the kitchen, every morning. Chef Baxter's advocate's eye for detail meets his baker's respect for tradition. He is bringing artisan old world excellence to Hermine, named for his French grandmother.</p>
+    <ul class="timeline">
+      <li><b>A second calling</b>Twenty one years ago, a single cake started a parallel path in baking.</li>
+      <li><b>Philadelphia mentorship</b>Intensive mentorship with Abby Dahan, executive pastry chef at the Michelin starred Provenance Restaurant.</li>
+      <li><b>Le Cordon Bleu Paris</b>A medaled chef, trained by Gregoire Bardet, the 2024 world champion in the Coupe du Monde.</li>
+      <li><b>Moorestown</b>You may know him as a legal defender, a prosecutor, or a neighbor. Now he serves the community as a baker.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="motto"><p>FLOUR ~ WATER ~ MAGIC</p><span>Heritage baked daily</span></section>
+
+<section class="orders" id="orders"><div class="frame">
+  <div class="rule-title">
+    <div class="num">Orders</div>
+    <h2>Orders by request</h2>
+    <p>Orders are by request via email while the bake schedule is to be announced.</p>
+  </div>
+  <div class="grid">
+    <div class="order-card">
+      <h3>Email the bakery</h3>
+      <p>Write to <a href="mailto:info@herminebread.com">info@herminebread.com</a> for orders by request.</p>
+      <button class="btn open-sheet" type="button">Draft an order request</button>
+    </div>
+    <div class="order-card">
+      <h3>Stay in the know</h3>
+      <p>Be the first to hear about seasonal specials, new products, and where to find us. The mailing list is free, with no spam.</p>
+      <button class="btn light open-sheet" type="button" data-kind="Mailing list">Join the mailing list</button>
+    </div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="frame grid">
+  <div>
+    <span class="status">Coming soon</span>
+    <h2>127 West Main Street</h2>
+    <p>Moorestown, NJ</p>
+    <p><b>Hours:</b> Bake schedule to be announced.</p>
+    <p><b>Email:</b> <a href="mailto:info@herminebread.com">info@herminebread.com</a></p>
+    <p>Follow along on Instagram and TikTok at @herminebread.</p>
+  </div>
+  <img src="../assets/hermine-bread/cordon-bleu.jpg" alt="Chef Baxter in the Le Cordon Bleu kitchen">
+</div></section>
+
+<footer>
+  <div class="word">HERMINE</div>
+  <div>127 West Main Street, Moorestown, NJ</div>
+  <div class="concept">Concept homepage preview prepared by Jed (Jedidiah Kudaisi). Not the official Hermine website.</div>
+</footer>
+
+<div class="shade" id="shade"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" aria-hidden="true">
+  <div class="inner">
+    <div class="head"><h2 id="sheetTitle">Request an order</h2><button class="x" type="button" aria-label="Close">&times;</button></div>
+    <form id="orderForm">
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Email<input name="email" type="email" required></label>
+      <label>Request type
+        <select name="kind" id="kind"><option>Order by request</option><option>Mailing list</option><option>Question</option></select>
+      </label>
+      <label>Preferred pickup date<input type="date" name="date"></label>
+      <label class="full">What would you like?
+        <textarea name="items" rows="3" placeholder="Sourdough, croissants, brioche, quiche, fresh pasta"></textarea>
+      </label>
+      <div class="full"><button class="btn" type="submit">Send request</button>
+      <p style="font-size:.8rem;color:var(--muted)">Concept form only. Nothing is sent from this preview. Email info@herminebread.com to reach Hermine.</p></div>
+    </form>
+    <div class="thanks" id="thanks">
+      <h3>Merci, <span id="tname">friend</span></h3>
+      <p>Your <span id="tkind">request</span> is noted in this preview. On a live site, Hermine would receive it at info@herminebread.com.</p>
+      <button class="btn light" type="button" id="closeThanks">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var body=document.body, sheet=document.getElementById('sheet');
+  function openS(kind){
+    body.classList.add('sheet-open');
+    sheet.setAttribute('aria-hidden','false');
+    if(kind){document.getElementById('kind').value=kind;}
+    setTimeout(function(){sheet.querySelector('input').focus();},250);
+  }
+  function closeS(){body.classList.remove('sheet-open');sheet.setAttribute('aria-hidden','true');}
+  document.querySelectorAll('.open-sheet').forEach(function(b){b.addEventListener('click',function(){openS(b.getAttribute('data-kind'));});});
+  document.getElementById('shade').addEventListener('click',closeS);
+  sheet.querySelector('.x').addEventListener('click',closeS);
+  document.getElementById('closeThanks').addEventListener('click',closeS);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeS();});
+
+  var tabs=document.querySelectorAll('.offer-tab');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.classList.remove('active');});
+    document.querySelectorAll('.offer-panel').forEach(function(p){p.classList.remove('active');});
+    t.classList.add('active');
+    document.querySelector('.offer-panel[data-panel="'+t.getAttribute('data-tab')+'"]').classList.add('active');
+  });});
+
+  var form=document.getElementById('orderForm'), thanks=document.getElementById('thanks');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    document.getElementById('tname').textContent=(form.name.value||'friend').split(' ')[0];
+    document.getElementById('tkind').textContent=form.kind.value.toLowerCase();
+    form.style.display='none';thanks.classList.add('show');
+  });
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-hermine-bread',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/hermine-bread',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>

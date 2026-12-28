@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Cacia's Bakery | Square Pizza, Italian Bread and Cannoli in Cherry Hill and Haddonfield</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#d8232a;--red-dark:#a4161c;--navy:#1d2b4f;--cream:#fbf3e4;--paper:#fffdf8;--butter:#f6c445;--ink:#231a17;--muted:#6b5b52;--line:#e7d9c3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Work Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.slab{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;letter-spacing:.01em}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.checker{height:14px;background:repeating-conic-gradient(var(--red) 0% 25%, #fff 0% 50%) 0 0/28px 28px}
+.topbar{background:var(--navy);color:#fff;font-size:.85rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding:7px 0;flex-wrap:wrap}
+.topbar a{text-decoration:none;color:#fff}
+header.site{position:sticky;top:0;z-index:40;background:var(--paper);border-bottom:3px solid var(--red)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:10px 0}
+.logo img{height:64px;width:auto}
+nav.main{display:flex;gap:22px;align-items:center}
+nav.main a{text-decoration:none;font-weight:600;font-size:.95rem}
+nav.main a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:700;padding:13px 22px;border-radius:6px;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dark)}
+.btn-outline{background:transparent;color:var(--navy);border:2px solid var(--navy)}
+.btn-butter{background:var(--butter);color:var(--ink)}
+.menu-toggle{display:none;background:none;border:2px solid var(--navy);border-radius:6px;padding:6px 10px;font-weight:700}
+
+.hero{background:var(--cream);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding:56px 0 64px}
+.eyebrow{display:inline-block;background:var(--navy);color:#fff;padding:6px 12px;font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;border-radius:3px}
+.hero h1{font-size:clamp(2.3rem,5vw,4.2rem);line-height:1.02;margin:18px 0 14px;color:var(--red)}
+.hero h1 span{display:block;color:var(--navy);font-size:.55em;margin-top:10px}
+.hero p.lead{font-size:1.12rem;max-width:52ch;color:#3d302a}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.hero-art{position:relative}
+.hero-art .photo{border:10px solid #fff;box-shadow:0 18px 40px rgba(29,43,79,.18);transform:rotate(1.5deg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.stamp{position:absolute;left:-26px;top:-26px;width:150px;height:150px;border-radius:50%;background:var(--butter);color:var(--ink);display:grid;place-items:center;text-align:center;font-family:"Alfa Slab One",serif;line-height:1.05;transform:rotate(-10deg);border:4px dashed var(--red);padding:14px;font-size:1.05rem}
+.hero-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px}
+.hero-tiles img{aspect-ratio:1/1;object-fit:cover;border:4px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,.08)}
+
+.ribbon{background:var(--red);color:#fff;text-align:center;padding:18px 0;font-family:"Alfa Slab One",serif;font-size:clamp(1rem,2.2vw,1.5rem);letter-spacing:.02em}
+
+section{padding:72px 0}
+.sec-head{max-width:720px;margin-bottom:30px}
+.sec-head .kicker{color:var(--red);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem}
+.sec-head h2{font-size:clamp(1.8rem,3.4vw,2.7rem);margin:8px 0 10px;color:var(--navy);line-height:1.1}
+.sec-head p{color:var(--muted);margin:0}
+
+.specials{background:var(--paper)}
+.special-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.special{border:2px solid var(--navy);border-radius:10px;padding:24px;background:#fff;position:relative}
+.special .price{font-family:"Alfa Slab One",serif;font-size:2.2rem;color:var(--red)}
+.special h3{margin:6px 0 6px;font-size:1.15rem;color:var(--navy)}
+.special p{margin:0;color:var(--muted)}
+
+.menu-sec{background:var(--cream)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tab{border:2px solid var(--navy);background:#fff;color:var(--navy);font:inherit;font-weight:700;padding:10px 16px;border-radius:999px;cursor:pointer}
+.tab.active{background:var(--navy);color:#fff}
+.panel{display:none;background:#fff;border-radius:12px;padding:26px 28px;border:1px solid var(--line)}
+.panel.active{display:block}
+.panel h3{margin:0 0 4px;color:var(--red);font-size:1.3rem}
+.panel .note{margin:0 0 16px;color:var(--muted);font-size:.92rem}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.item{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.item b{font-weight:700}
+.item .p{font-weight:700;color:var(--red-dark);white-space:nowrap;text-align:right}
+.item small{grid-column:1/-1;color:var(--muted)}
+
+.family{background:var(--navy);color:#fff}
+.family .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:center}
+.family img{border:8px solid #fff;transform:rotate(-1.5deg)}
+.family h2{color:var(--butter);font-size:clamp(1.8rem,3.4vw,2.7rem);margin:8px 0 14px}
+.family .kicker{color:#fff;font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem}
+.family p{color:#e8e4dc}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.fact{border:1px solid rgba(255,255,255,.25);padding:14px;border-radius:8px}
+.fact b{display:block;font-family:"Alfa Slab One",serif;color:var(--butter);font-size:1.4rem}
+
+.gallery .shots{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.gallery figure{margin:0;background:#fff;border:1px solid var(--line);padding:8px;border-radius:8px}
+.gallery img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.gallery figcaption{font-size:.85rem;font-weight:600;text-align:center;padding-top:6px;color:var(--navy)}
+
+.catering{background:var(--cream)}
+.catering .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:start}
+.tray-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.tray-list li{background:#fff;border-left:6px solid var(--red);padding:14px 16px;border-radius:6px;display:flex;justify-content:space-between;gap:12px}
+.tray-list b{color:var(--navy)}
+
+.locations{background:var(--paper)}
+.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.loc{border:2px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+.loc .head{background:var(--red);color:#fff;padding:14px 20px;font-family:"Alfa Slab One",serif;font-size:1.3rem}
+.loc .body{padding:20px}
+.loc table{width:100%;border-collapse:collapse;margin-top:10px}
+.loc td{padding:5px 0;border-bottom:1px dotted var(--line)}
+.loc td:last-child{text-align:right;font-weight:600}
+.loc a.phone{font-weight:700;color:var(--red);text-decoration:none;font-size:1.15rem}
+
+footer{background:var(--navy);color:#dfe3ee;padding:34px 0;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+footer img{height:70px;background:#fff;border-radius:8px;padding:4px}
+.concept{background:#111a33;color:#aeb6cc;text-align:center;font-size:.8rem;padding:10px}
+
+.overlay{position:fixed;inset:0;background:rgba(20,16,14,.55);opacity:0;pointer-events:none;transition:opacity .25s;z-index:60}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(440px,100%);background:var(--paper);z-index:70;transform:translateX(105%);transition:transform .3s ease;box-shadow:-12px 0 40px rgba(0,0,0,.2);display:flex;flex-direction:column}
+body.drawer-open .overlay{opacity:1;pointer-events:auto}
+body.drawer-open .drawer{transform:none}
+.drawer header{background:var(--red);color:#fff;padding:20px 22px;display:flex;justify-content:space-between;align-items:center}
+.drawer header h2{margin:0;font-size:1.3rem}
+.drawer .close{background:none;border:0;color:#fff;font-size:1.8rem;cursor:pointer;line-height:1}
+.drawer form{padding:22px;overflow:auto;display:grid;gap:14px}
+.drawer label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+.drawer input,.drawer select,.drawer textarea{font:inherit;padding:11px 12px;border:2px solid var(--line);border-radius:6px;background:#fff}
+.drawer input:focus,.drawer select:focus,.drawer textarea:focus{outline:none;border-color:var(--red)}
+.drawer .fine{font-size:.8rem;color:var(--muted);margin:0}
+.success{display:none;padding:30px 22px}
+.success.show{display:block}
+.success h3{color:var(--navy);font-size:1.4rem;margin-top:0}
+
+@media (max-width:900px){
+  .hero .wrap,.family .grid,.catering .grid{grid-template-columns:1fr}
+  .special-grid{grid-template-columns:1fr}
+  .items{grid-template-columns:1fr}
+  .gallery .shots{grid-template-columns:repeat(3,1fr)}
+  .loc-grid{grid-template-columns:1fr}
+  nav.main{display:none;position:absolute;left:0;right:0;top:100%;background:var(--paper);flex-direction:column;padding:14px 4%;border-bottom:3px solid var(--red);align-items:flex-start}
+  nav.main.open{display:flex}
+  .menu-toggle{display:block}
+  .stamp{width:110px;height:110px;font-size:.85rem;left:6px;bottom:-16px}
+  section{padding:54px 0}
+}
+@media (max-width:480px){
+  .stamp{width:92px;height:92px;font-size:.75rem;left:4px;top:-18px}
+  .gallery .shots{grid-template-columns:repeat(2,1fr)}
+  .facts{grid-template-columns:1fr}
+  .logo img{height:52px}
+  .hero .wrap{padding:36px 0 48px}
+}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span>Family owned and operated since 1953</span>
+  <span>Cherry Hill <a href="tel:8564244474">(856) 424-4474</a> &nbsp;|&nbsp; Haddonfield <a href="tel:8565097095">(856) 509-7095</a></span>
+</div></div>
+<div class="checker"></div>
+<header class="site"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Cacia's Bakery home"><img src="../assets/cacias-bakery/logo.jpg" alt="Cacia's Bakery, Cherry Hill and Haddonfield"></a>
+  <button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="main" id="nav">
+    <a href="#specials">Specials</a>
+    <a href="#menu">Full Menu</a>
+    <a href="#family">Our Family</a>
+    <a href="#catering">Catering</a>
+    <a href="#locations">Locations</a>
+    <button class="btn btn-red open-drawer" type="button">Order / Inquire</button>
+  </nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow">Italian bakery and deli</span>
+    <h1>Corners should never be cut.<span>That's why our pizzas are square.</span></h1>
+    <p class="lead">"Maybe they didn't go up there and tell you! We don't just bake bread no more." Square pizzas, fresh Italian bread, hoagies, stromboli, pasta and cannoli from a traditional family bakery serving South Jersey since 1953.</p>
+    <div class="cta">
+      <a class="btn btn-red" href="#menu">See the menu</a>
+      <button class="btn btn-outline open-drawer" type="button">Plan a catering order</button>
+    </div>
+  </div>
+  <div class="hero-art">
+    <img class="photo" src="../assets/cacias-bakery/bread.jpg" alt="Sliced Italian bread with butter and coffee">
+    <div class="stamp">Since<br>1953</div>
+    <div class="hero-tiles">
+      <img src="../assets/cacias-bakery/square-pizza.jpg" alt="Square cheese pizza slices">
+      <img src="../assets/cacias-bakery/cannoli.jpg" alt="Fresh filled cannoli">
+      <img src="../assets/cacias-bakery/hoagie.jpg" alt="Italian hoagie">
+    </div>
+  </div>
+</div></section>
+
+<div class="ribbon">Friendly service and great baked goods... what a neighborhood bakery used to be!</div>
+
+<section class="specials" id="specials"><div class="wrap">
+  <div class="sec-head">
+    <div class="kicker">Cherry Hill specials</div>
+    <h2>Easy picks for lunch and dessert</h2>
+    <p>Specials as listed on the Cherry Hill full menu.</p>
+  </div>
+  <div class="special-grid">
+    <div class="special"><div class="price">$7.49</div><h3>Lunch Special</h3><p>3 slices of pizza and a 16oz soda or water.</p></div>
+    <div class="special"><div class="price">$19.99</div><h3>Mix Any 12 Slices</h3><p>Build a box of twelve slices, mixed any way you like.</p></div>
+    <div class="special"><div class="price">$6.99</div><h3>Dessert Special</h3><p>Ask at the counter for today's dessert special.</p></div>
+  </div>
+</div></section>
+
+<section class="menu-sec" id="menu"><div class="wrap">
+  <div class="sec-head">
+    <div class="kicker">From the case and the kitchen</div>
+    <h2>The Cherry Hill Menu</h2>
+    <p>Breads, square pizza, stromboli, hot sandwiches, pasta, entrees and desserts. Prices as listed on the Cherry Hill full menu.</p>
+  </div>
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-tab="pizza" role="tab">Pizza &amp; Stromboli</button>
+    <button class="tab" data-tab="bread" role="tab">Bread &amp; Rolls</button>
+    <button class="tab" data-tab="subs" role="tab">Hot Sandwiches</button>
+    <button class="tab" data-tab="pasta" role="tab">Pasta</button>
+    <button class="tab" data-tab="entrees" role="tab">Entrees</button>
+    <button class="tab" data-tab="dessert" role="tab">Desserts</button>
+  </div>
+
+  <div class="panel active" data-panel="pizza">
+    <h3>Square Pizza</h3>
+    <p class="note">Sold by the slice or by the box.</p>
+    <div class="items">
+      <div class="item"><b>Red with cheese</b><span class="p">$1.99 slice / $17.99 box</span></div>
+      <div class="item"><b>White pizza</b><span class="p">$1.99 slice / $17.99 box</span><small>Brushed with oil, garlic and Italian herb, mozzarella cheese</small></div>
+      <div class="item"><b>Tomato pie</b><span class="p">$1.99 slice / $17.99 box</span></div>
+      <div class="item"><b>Pizzazz</b><span class="p">$2.25 slice / $19.99 box</span><small>American cheese, sliced tomatoes and mild banana peppers</small></div>
+      <div class="item"><b>Broccoli</b><span class="p">$2.25 slice / $19.99 box</span><small>White pizza topped with broccoli florets</small></div>
+      <div class="item"><b>Spinach</b><span class="p">$2.25 slice / $19.99 box</span><small>White pizza topped with spinach sauteed in oil and garlic</small></div>
+      <div class="item"><b>South Philly</b><span class="p">$2.25 slice / $19.99 box</span><small>White pizza with roasted peppers and sharp provolone</small></div>
+      <div class="item"><b>Sausage, pepper &amp; onion</b><span class="p">$2.25 slice / $19.99 box</span></div>
+      <div class="item"><b>Buffalo Chicken</b><span class="p">$2.25 slice / $19.99 box</span></div>
+    </div>
+    <h3 style="margin-top:26px">Stromboli</h3>
+    <div class="items">
+      <div class="item"><b>Pepperoni</b><span class="p">$15.99</span><small>With mozzarella</small></div>
+      <div class="item"><b>Cheesesteak</b><span class="p">$15.99</span><small>With American and mozzarella</small></div>
+      <div class="item"><b>Roast Pork</b><span class="p">$15.99</span><small>Slow roasted pork, broccoli rabe and sharp provolone</small></div>
+      <div class="item"><b>Sauteed Spinach</b><span class="p">$15.99</span><small>With ricotta and mozzarella</small></div>
+    </div>
+  </div>
+
+  <div class="panel" data-panel="bread">
+    <h3>Italian Bread</h3>
+    <div class="items">
+      <div class="item"><b>Long Italian</b><span class="p">$4.49 ea</span></div>
+      <div class="item"><b>Seeded Long Italian</b><span class="p">$4.49 ea</span></div>
+      <div class="item"><b>Large Italian</b><span class="p">$4.99 ea</span><small>Preorder only</small></div>
+      <div class="item"><b>Round Italian</b><span class="p">$4.99 ea</span><small>Preorder only</small></div>
+      <div class="item"><b>Small Italian</b><span class="p">$3.99 ea</span></div>
+    </div>
+    <h3 style="margin-top:26px">Rolls</h3>
+    <div class="items">
+      <div class="item"><b>Long Rolls</b><span class="p">$9.49 / dozen</span></div>
+      <div class="item"><b>Hamburger</b><span class="p">$9.49 / dozen</span></div>
+      <div class="item"><b>Round</b><span class="p">$9.49 / dozen</span></div>
+      <div class="item"><b>Soft Long</b><span class="p">$9.49 / dozen</span></div>
+      <div class="item"><b>Dinner Rolls</b><span class="p">$7.49 / dozen</span></div>
+      <div class="item"><b>Hoagie Rolls</b><span class="p">$14.99 / dozen</span></div>
+    </div>
+  </div>
+
+  <div class="panel" data-panel="subs">
+    <h3>Hot Sandwiches</h3>
+    <p class="note">All served on Cacia's in store baked bread.</p>
+    <div class="items">
+      <div class="item"><b>"The" Steak Sandwich</b><span class="p">$13</span><small>100% fresh ribeye beef shaved and chopped</small></div>
+      <div class="item"><b>"The" Chicken Steak Sandwich</b><span class="p">$10</span><small>100% breast meat shredded and chopped</small></div>
+      <div class="item"><b>Meatball</b><span class="p">$11</span><small>All beef in-house made meatballs</small></div>
+      <div class="item"><b>Chicken Parmigiana</b><span class="p">$11</span><small>Breaded with Cacia's seasoned breadcrumbs, in-house marinara and mozzarella</small></div>
+      <div class="item"><b>Veggie</b><span class="p">$11</span><small>Sauteed broccoli rabe, fried eggplant and red roasted peppers</small></div>
+      <div class="item"><b>Sausage, Peppers &amp; Onions</b><span class="p">$11</span></div>
+      <div class="item"><b>Chicken Milanese</b><span class="p">$12</span><small>Breaded cutlet topped with sauteed spinach and provolone</small></div>
+      <div class="item"><b>Eggplant Parmigiana</b><span class="p">$10</span></div>
+      <div class="item"><b>Roast Beef</b><span class="p">$12</span><small>Top round roast, seasoned and roasted in house</small></div>
+      <div class="item"><b>Roast Beef Italiano</b><span class="p">$15</span><small>Choice of spinach or broccoli rabe, sharp or mild provolone</small></div>
+      <div class="item"><b>Roast Pork</b><span class="p">$11</span></div>
+      <div class="item"><b>Roast Pork Italiano</b><span class="p">$14</span></div>
+    </div>
+  </div>
+
+  <div class="panel" data-panel="pasta">
+    <h3>Pasta</h3>
+    <p class="note">All sauces come with penne or linguini. Single / half pan / full pan.</p>
+    <div class="items">
+      <div class="item"><b>Marinara</b><span class="p">$11 / $30 / $60</span><small>In-house, crushed tomatoes, slow cooked</small></div>
+      <div class="item"><b>Oil &amp; Garlic</b><span class="p">$11 / $30 / $60</span></div>
+      <div class="item"><b>Tomato Cream</b><span class="p">$12 / $35 / $70</span></div>
+      <div class="item"><b>Alfredo</b><span class="p">$12 / $35 / $70</span><small>Cream sauce with Pecorino Romano</small></div>
+      <div class="item"><b>Alla Vodka</b><span class="p">$13 / $40 / $80</span><small>Pancetta and peas in tomato cream sauce</small></div>
+      <div class="item"><b>Puttanesca</b><span class="p">$12 / $35 / $70</span><small>Olives, capers and anchovy</small></div>
+      <div class="item"><b>Fra Diavolo</b><span class="p">$12 / $35 / $70</span><small>Long hot peppers in marinara</small></div>
+      <div class="item"><b>Meat Sauce</b><span class="p">$13 / $40 / $80</span><small>Chopped meatballs in marinara</small></div>
+      <div class="item"><b>Baked Ziti</b><span class="p">$45 half pan / $90 full pan</span></div>
+      <div class="item"><b>Cheese Lasagna</b><span class="p">$45 half pan / $90 full pan</span></div>
+      <div class="item"><b>Meat Lasagna</b><span class="p">$55 half pan / $110 full pan</span></div>
+      <div class="item"><b>Stuffed Shells</b><span class="p">$45 half pan / $90 full pan</span></div>
+    </div>
+    <h3 style="margin-top:26px">Sauces by the Quart</h3>
+    <div class="items">
+      <div class="item"><b>Marinara</b><span class="p">$9.99</span></div>
+      <div class="item"><b>Fra Diavolo</b><span class="p">$10.99</span></div>
+      <div class="item"><b>Tomato Cream</b><span class="p">$10.99</span></div>
+      <div class="item"><b>Alla Vodka</b><span class="p">$12.99</span></div>
+      <div class="item"><b>Alfredo</b><span class="p">$12.99</span></div>
+    </div>
+  </div>
+
+  <div class="panel" data-panel="entrees">
+    <h3>Meat, Chicken &amp; Seafood</h3>
+    <div class="items">
+      <div class="item"><b>Chicken Parmigiana</b><span class="p">$16 single</span><small>Half pan $60, full pan $120</small></div>
+      <div class="item"><b>Chicken Piccata</b><span class="p">$16 single</span><small>Garlic, white wine, lemon, caper and mushroom</small></div>
+      <div class="item"><b>Chicken Marsala</b><span class="p">$16 single</span><small>Sweet marsala wine and mushroom</small></div>
+      <div class="item"><b>Chicken Milanese</b><span class="p">$16 single</span></div>
+      <div class="item"><b>Eggplant Parmigiana</b><span class="p">$14 single</span><small>Half pan $45, full pan $90</small></div>
+      <div class="item"><b>Roast Beef w/ au jus</b><span class="p">$17 / lb</span></div>
+      <div class="item"><b>Chicken Cutlet</b><span class="p">$16 / lb</span><small>Breaded with Cacia's breadcrumbs and pan fried</small></div>
+      <div class="item"><b>Stuffed Flounder</b><span class="p">Market price</span><small>Stuffed with shrimp imperial</small></div>
+      <div class="item"><b>Crab Cakes</b><span class="p">Market price</span><small>Jumbo lump, non breaded and baked</small></div>
+    </div>
+    <h3 style="margin-top:26px">Soup by the Quart</h3>
+    <div class="items">
+      <div class="item"><b>Chicken w/ Orzo</b><span class="p">$9.99 qt</span></div>
+      <div class="item"><b>Escarole and Meatball</b><span class="p">$9.99 qt</span></div>
+      <div class="item"><b>Minestrone</b><span class="p">$8.99 qt</span></div>
+      <div class="item"><b>Pasta e Fagioli</b><span class="p">$9.99 qt</span></div>
+      <div class="item"><b>Stracciatella</b><span class="p">$8.99 qt</span><small>Spinach and egg drop</small></div>
+      <div class="item"><b>Lentil</b><span class="p">$8.99 qt</span></div>
+    </div>
+  </div>
+
+  <div class="panel" data-panel="dessert">
+    <h3>Desserts</h3>
+    <div class="items">
+      <div class="item"><b>Large ricotta filled Cannoli</b><span class="p">$4.99</span><small>With or without chocolate chips</small></div>
+      <div class="item"><b>Mini ricotta filled Cannoli</b><span class="p">$2.99</span></div>
+      <div class="item"><b>Ricotta Cheesecake</b><span class="p">$6.99 slice / $50 whole</span></div>
+      <div class="item"><b>Cream Cheesecake</b><span class="p">$6.99 slice / $50 whole</span></div>
+      <div class="item"><b>Chocolate Chip Cheesecake</b><span class="p">$6.99 slice / $50 whole</span></div>
+      <div class="item"><b>Jewish Apple Cake Loaf</b><span class="p">$9.99</span></div>
+      <div class="item"><b>Key Lime Pie 9" (Pedro's Famous)</b><span class="p">$13.99</span></div>
+      <div class="item"><b>Pizzelle</b><span class="p">$7.49</span><small>Anise or vanilla</small></div>
+      <div class="item"><b>Italian Wedding Cookies</b><span class="p">$10 / lb</span></div>
+      <div class="item"><b>Butter Cookies</b><span class="p">$17 / lb</span></div>
+      <div class="item"><b>Ricotta Cookies</b><span class="p">$13.99 / lb</span></div>
+    </div>
+    <p class="note" style="margin-top:14px">Whole cakes available upon request. Stop in the store for the full line of cakes and cookies.</p>
+  </div>
+</div></section>
+
+<section class="family" id="family"><div class="wrap grid">
+  <img src="../assets/cacias-bakery/loaf.jpg" alt="Italian loaf of bread">
+  <div>
+    <div class="kicker">Traditional family owned and operated</div>
+    <h2>Same recipes, several generations</h2>
+    <p>Cacia's Bakery is a local Italian style traditional bakery in New Jersey. The family has been using the same traditional methods of baking and recipes for several generations, and the freshly baked breads and cannoli are a point of pride.</p>
+    <p>The story starts in 1953, when Sam Cacia Sr. opened a corner bakery on Mole and Ritner Streets in South Philadelphia. Today Cacia family members can still be found at the locations, and the family continues to take pride in their work as owner operators.</p>
+    <div class="facts">
+      <div class="fact"><b>1953</b>Baking for the community</div>
+      <div class="fact"><b>Square</b>Signature pizza slices</div>
+      <div class="fact"><b>2</b>South Jersey shops on this page</div>
+    </div>
+  </div>
+</div></section>
+
+<section class="gallery" id="case"><div class="wrap">
+  <div class="sec-head">
+    <div class="kicker">From the bakery case</div>
+    <h2>A look at the favorites</h2>
+  </div>
+  <div class="shots">
+    <figure><img src="../assets/cacias-bakery/square-pizza.jpg" alt="Square cheese pizza"><figcaption>Square Pizza</figcaption></figure>
+    <figure><img src="../assets/cacias-bakery/pizzazz.jpg" alt="Pizzazz square pizza"><figcaption>Pizzazz</figcaption></figure>
+    <figure><img src="../assets/cacias-bakery/stromboli.jpg" alt="Stromboli"><figcaption>Stromboli</figcaption></figure>
+    <figure><img src="../assets/cacias-bakery/hoagie.jpg" alt="Italian hoagie"><figcaption>Italian Hoagie</figcaption></figure>
+    <figure><img src="../assets/cacias-bakery/cannoli.jpg" alt="Cannoli"><figcaption>Cannoli</figcaption></figure>
+    <figure><img src="../assets/cacias-bakery/cheesecake.jpg" alt="Cherry cheesecake"><figcaption>Cheesecake</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="catering" id="catering"><div class="wrap grid">
+  <div>
+    <div class="sec-head">
+      <div class="kicker">Catering and wholesale</div>
+      <h2>Lunch for the office, a hall, or family dinner</h2>
+      <p>Cacia's handles larger event catering, from simple to detailed event planning, with delivery, setup and servers, for indoor or outdoor events. Half pans feed 6 to 8 and full pans feed 16 to 18.</p>
+    </div>
+    <button class="btn btn-red open-drawer" type="button" data-topic="Catering">Request catering</button>
+  </div>
+  <ul class="tray-list">
+    <li><b>Hoagie Tray, Small</b><span>About 6 hoagies, $75</span></li>
+    <li><b>Hoagie Tray, Medium</b><span>About 8 hoagies, $100</span></li>
+    <li><b>Hoagie Tray, Large</b><span>About 10 hoagies, $125</span></li>
+    <li><b>24 Mini Sandwich Tray</b><span>Served on dinner rolls</span></li>
+    <li><b>Wholesale</b><span>Rolls, breads, pizza and desserts</span></li>
+  </ul>
+</div></section>
+
+<section class="locations" id="locations"><div class="wrap">
+  <div class="sec-head">
+    <div class="kicker">Visit us</div>
+    <h2>Two South Jersey locations</h2>
+    <p>Online pickup orders are available for both shops.</p>
+  </div>
+  <div class="loc-grid">
+    <div class="loc">
+      <div class="head">Cherry Hill</div>
+      <div class="body">
+        <div>2081 Old Marlton Pike, Cherry Hill, NJ 08003</div>
+        <a class="phone" href="tel:8564244474">(856) 424-4474</a>
+        <table>
+          <tr><td>Monday</td><td>Closed</td></tr>
+          <tr><td>Tuesday to Friday</td><td>9:00 am to 6:00 pm</td></tr>
+          <tr><td>Saturday</td><td>8:00 am to 5:00 pm</td></tr>
+          <tr><td>Sunday</td><td>8:00 am to 4:00 pm</td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="loc">
+      <div class="head">Haddonfield</div>
+      <div class="body">
+        <div>26 S. Haddon Ave, Haddonfield, NJ 08033</div>
+        <a class="phone" href="tel:8565097095">(856) 509-7095</a>
+        <table>
+          <tr><td>Monday</td><td>Closed</td></tr>
+          <tr><td>Tuesday to Friday</td><td>10:00 am to 7:00 pm</td></tr>
+          <tr><td>Saturday</td><td>9:00 am to 6:00 pm</td></tr>
+          <tr><td>Sunday</td><td>9:00 am to 4:00 pm</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+  <p style="margin-top:18px">Email: <a href="mailto:info@caciasbakery.com">info@caciasbakery.com</a></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <img src="../assets/cacias-bakery/logo.jpg" alt="Cacia's Bakery logo">
+  <div>Cacia's Bakery, Cherry Hill and Haddonfield, NJ<br>Family owned since 1953</div>
+  <button class="btn btn-butter open-drawer" type="button">Order / Inquire</button>
+</div></footer>
+<div class="concept">Concept homepage preview prepared by Jed (Jedidiah Kudaisi). Not the official Cacia's Bakery website.</div>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" aria-hidden="true">
+  <header><h2 id="drawerTitle">Order or ask a question</h2><button class="close" type="button" aria-label="Close">&times;</button></header>
+  <form id="inquiry">
+    <label>Name<input name="name" required autocomplete="name"></label>
+    <label>Phone or email<input name="contact" required></label>
+    <label>Pickup location
+      <select name="location"><option>Cherry Hill</option><option>Haddonfield</option></select>
+    </label>
+    <label>What can we help with?
+      <select name="topic" id="topic"><option>Pickup order</option><option>Catering</option><option>Wholesale</option><option>Custom cake</option><option>General question</option></select>
+    </label>
+    <label>Preferred date<input type="date" name="date"></label>
+    <label>Details<textarea name="details" rows="4" placeholder="Items, headcount, timing"></textarea></label>
+    <button class="btn btn-red" type="submit">Send request</button>
+    <p class="fine">This is a concept form. Nothing is sent. For real orders call the shop directly.</p>
+  </form>
+  <div class="success" id="success">
+    <h3>Thanks, <span id="who">friend</span>!</h3>
+    <p>Your <span id="what">request</span> for the <span id="where">Cherry Hill</span> shop is noted in this preview. On a live site the bakery would receive it by email.</p>
+    <button class="btn btn-outline" type="button" id="again">Send another</button>
+  </div>
+</aside>
+
+<script>
+(function(){
+  var body=document.body, drawer=document.getElementById('drawer');
+  function openDrawer(topic){
+    body.classList.add('drawer-open');
+    drawer.setAttribute('aria-hidden','false');
+    if(topic){var sel=document.getElementById('topic');for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===topic){sel.selectedIndex=i;}}}
+    setTimeout(function(){drawer.querySelector('input').focus();},250);
+  }
+  function closeDrawer(){body.classList.remove('drawer-open');drawer.setAttribute('aria-hidden','true');}
+  document.querySelectorAll('.open-drawer').forEach(function(b){b.addEventListener('click',function(){openDrawer(b.getAttribute('data-topic'));});});
+  document.getElementById('overlay').addEventListener('click',closeDrawer);
+  drawer.querySelector('.close').addEventListener('click',closeDrawer);
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeDrawer();});
+
+  var tabs=document.querySelectorAll('.tab');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.classList.remove('active');});
+    document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('active');});
+    t.classList.add('active');
+    document.querySelector('.panel[data-panel="'+t.getAttribute('data-tab')+'"]').classList.add('active');
+  });});
+
+  var toggle=document.querySelector('.menu-toggle'), nav=document.getElementById('nav');
+  toggle.addEventListener('click',function(){var o=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',o?'true':'false');});
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');});});
+
+  var form=document.getElementById('inquiry'), success=document.getElementById('success');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    document.getElementById('who').textContent=(form.name.value||'friend').split(' ')[0];
+    document.getElementById('what').textContent=form.topic.value.toLowerCase();
+    document.getElementById('where').textContent=form.location.value;
+    form.style.display='none';success.classList.add('show');
+  });
+  document.getElementById('again').addEventListener('click',function(){form.reset();success.classList.remove('show');form.style.display='grid';});
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-cacias-bakery',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/cacias-bakery',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>
