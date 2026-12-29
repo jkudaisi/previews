@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Amici Mullica Hill | Bakery, Cakes and Handmade Macarons</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Ccircle cx=%278%27 cy=%278%27 r=%278%27 fill=%27%23b83250%27/%3E%3C/svg%3E">
+<meta name="description" content="Concept homepage for Amici Mullica Hill, a small batch bakery at 35 South Main Street, Mullica Hill, NJ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{font-family:Nunito,sans-serif;background:#fffdf8;color:#512335;line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+h1,h2,h3{font-family:Caprasimo,Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.02em}
+h2{font-size:clamp(38px,4.5vw,64px)}
+.wrap{width:min(1180px,100% - 64px);margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:2px solid #512335;background:#512335;color:#fffdf8;border-radius:100px;padding:12px 25px;font-weight:800;line-height:1.2;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.light{background:transparent;color:#512335}
+.kicker{font-size:12px;text-transform:uppercase;letter-spacing:.16em;font-weight:800}
+header{background:#ffe58a}
+.top{padding:10px 20px;text-align:center;background:#b83250;color:white;font-size:13px;font-weight:700}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0}
+.logo{font:400 32px/1 Caprasimo,serif}
+nav .links{display:flex;gap:30px;font-weight:800;font-size:14px}
+nav .btn{padding:10px 20px}
+.hero{background:#ffe58a;text-align:center;padding:25px 0 0;border-radius:0 0 48% 48% / 0 0 65px 65px;overflow:hidden;position:relative}
+.hero h1{font-size:clamp(110px,17vw,220px);line-height:.85;letter-spacing:-.065em;color:#b83250;margin:12px 0 20px}
+.hero h1 span{color:#512335;font-size:.48em;letter-spacing:-.04em;vertical-align:.8em}
+.hero-intro{max-width:600px;margin:0 auto 25px;font-size:19px;font-weight:600}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.hero-stage{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:20px;align-items:end;margin-top:38px;padding-bottom:42px}
+.bubble{position:relative;height:310px;border-radius:50%;display:flex;align-items:center;justify-content:center;overflow:hidden;border:5px solid #fffdf8}
+.bubble img{width:100%;height:100%;object-fit:contain;padding:34px}
+.b1{background:#ffc8d0;transform:rotate(-4deg);height:280px}
+.b2{background:#fff8e9;height:350px;border-radius:180px 180px 45px 45px}
+.b3{background:#c9dfba;height:280px;transform:rotate(4deg)}
+.b3 img{object-fit:cover;padding:0}
+.sticker{position:absolute;z-index:2;background:#512335;color:#ffe58a;width:112px;height:112px;border-radius:50%;display:grid;place-items:center;text-align:center;font:400 19px/1.05 Caprasimo,serif;transform:rotate(12deg);right:4%;top:115px}
+.ribbon{display:flex;justify-content:space-around;gap:20px;padding:22px 24px;font:400 20px Caprasimo,serif;color:#b83250}
+.ribbon span:before{content:"✦";margin-right:18px;color:#78915b}
+section{padding:92px 0}
+.center{text-align:center}
+.menu{background:#fffdf8}
+.menu>.wrap>p{max-width:650px;margin:18px auto 36px;font-size:17px}
+.tabs{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.tabs button{border:1.5px solid #e6d3ce;background:#fff;color:#512335;padding:11px 24px;border-radius:100px;font-weight:800}
+.tabs button.active{background:#b83250;border-color:#b83250;color:#fff}
+.panel{display:grid;grid-template-columns:.9fr 1.4fr;background:#f9dce0;border-radius:36px;overflow:hidden;min-height:480px}
+.panel[hidden]{display:none}
+.menu-photo{padding:32px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.menu-photo img{width:100%;height:320px;object-fit:contain}
+.menu-photo h3{font-size:28px;margin-top:10px}
+.menu-list{padding:38px;background:#fff5f2}
+.menu-list>p{margin-bottom:16px;font-size:14px}
+.item{padding:15px 0;border-bottom:1px dashed #dfc3c6}
+.item:last-child{border:0}
+.item-head{display:flex;justify-content:space-between;gap:15px;font-weight:800;font-size:17px}
+.item p{font-size:14px;color:#75505b;margin-top:3px}
+.price{color:#b83250;white-space:nowrap}
+#cakes .item{padding:11px 0}
+#cookies{background:#dce8cf}
+#cookies .menu-list{background:#f3f7eb}
+#macarons{background:#cfe5e5}
+#macarons .menu-list{background:#f1f8f5}
+.flavors{padding:0 0 92px}
+.flavor-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:30px}
+.flavor-head p{max-width:440px}
+.flavor-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.flavor{border-radius:28px;padding:28px 23px}
+.flavor h3{font-size:26px;margin:36px 0 15px}
+.flavor p{font-size:14px;line-height:1.8}
+.flavor .num{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.65);font-weight:800}
+.f1{background:#f8cdd3}.f2{background:#e3d8f2}.f3{background:#ffe58a}.f4{background:#cfe5cf}
+.colornote{margin-top:20px;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 30px;border:1.5px solid #e9dcd3;border-radius:24px}
+.colornote strong{font:400 25px Caprasimo,serif}
+.story{background:#b83250;color:#fffdf8;border-radius:50px;margin:0 20px}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.story img{width:100%;height:440px;object-fit:cover;border-radius:220px 220px 28px 28px;border:8px solid #f4a3ad}
+.story h2{margin:15px 0 24px}
+.story p{margin-bottom:18px;font-size:17px}
+.story .btn{background:#ffe58a;border-color:#ffe58a;color:#512335;margin-top:10px}
+.party{background:#fffdf8}
+.party-box{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.party-photo{position:relative}
+.party-photo img{width:100%;height:500px;object-fit:cover;border-radius:36px}
+.party-photo figcaption{position:absolute;bottom:20px;left:20px;right:20px;background:#fffdf8;padding:14px 20px;border-radius:20px;font-weight:800;font-size:14px}
+.party h2{margin:14px 0 18px}
+.guests{display:flex;gap:8px;flex-wrap:wrap;margin:25px 0 20px}
+.guests button{padding:10px 17px;border-radius:14px;border:1.5px solid #e0c9c5;background:white;color:#512335;font-weight:800}
+.guests button[aria-pressed=true]{background:#512335;color:white;border-color:#512335}
+.plan{background:#fff0b3;border-radius:24px;padding:28px;min-height:235px}
+.plan-top{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:12px}
+.plan h3{font-size:29px}
+.plan .amount{font:400 40px Caprasimo,serif;color:#b83250}
+.plan ul{padding-left:20px;margin:12px 0 16px}
+.plan small{font-size:12px}
+.party .btn{margin-top:22px}
+.visit{padding-top:0}
+.visit-grid{display:grid;grid-template-columns:1.1fr .9fr .9fr;gap:18px}
+.visit-card{background:#e9e0f4;border-radius:28px;padding:32px}
+.visit-card:nth-child(2){background:#dce8cf}
+.visit-card:nth-child(3){background:#f9dce0}
+.visit h3{font-size:30px;margin-bottom:18px}
+.visit p{margin-bottom:12px}
+.hours{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid rgba(81,35,53,.2);padding:9px 0;font-weight:700}
+.under{text-decoration:underline;text-underline-offset:4px;font-weight:800}
+footer{background:#512335;color:#fff5e7;padding:40px 0 28px;text-align:center}
+footer .logo{font-size:52px;color:#ffe58a}
+footer p{font-size:13px;margin-top:12px}
+footer .social{display:flex;justify-content:center;gap:25px;margin-top:15px}
+dialog{border:0;padding:0;border-radius:30px;width:min(560px,calc(100% - 28px));max-height:90vh;background:#fffdf8;color:#512335;box-shadow:0 25px 100px #31132266}
+dialog::backdrop{background:#351523a8;backdrop-filter:blur(4px)}
+.dialog-inner{padding:32px}
+.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:10px}
+.dialog-head h2{font-size:36px}
+.close{border:0;background:#f9dce0;color:#512335;width:40px;height:40px;border-radius:50%;font-size:23px;flex:none}
+form{margin-top:20px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:13px;font-weight:800}
+.full{grid-column:1/-1}
+input,select,textarea{display:block;width:100%;margin-top:5px;border:1px solid #d7bfc0;border-radius:12px;padding:10px 12px;background:white;color:#512335;font-weight:400}
+textarea{resize:vertical;min-height:85px}
+.result{margin-top:20px;padding:20px;background:#e0edda;border-radius:18px;white-space:pre-line}
+.result a{display:inline-block;margin-top:12px}
+:focus-visible{outline:3px solid #347b79;outline-offset:3px}
+@media(max-width:850px){
+ nav .links{display:none}
+ .bubble{height:240px}.b2{height:290px}.b1,.b3{height:220px}.bubble img{padding:15px;mix-blend-mode:normal}
+ .sticker{width:85px;height:85px;top:30px;right:0;font-size:15px}
+ .panel,.story-grid,.party-box{grid-template-columns:1fr}
+ .story-grid,.party-box{gap:35px}
+ .flavor-grid{grid-template-columns:1fr 1fr}
+ .visit-grid{grid-template-columns:1fr}
+ section{padding:65px 0}.flavors{padding-bottom:65px}.visit{padding-top:0}
+}
+@media(max-width:520px){
+ .wrap{width:calc(100% - 32px)}
+ nav{padding:16px 0}.logo{font-size:27px}nav .btn{font-size:13px;padding:9px 15px}
+ .hero{padding-top:15px}.hero h1{font-size:91px;margin:10px 0 18px}.hero h1 span{display:block;font-size:30px;margin-top:5px;line-height:1}
+ .hero-intro{font-size:16px}.sticker{display:none}
+ .hero-stage{grid-template-columns:1fr 1fr;gap:10px;margin-top:25px;padding-bottom:28px}
+ .b2{grid-column:1/-1;grid-row:1;height:265px;border-radius:140px 140px 30px 30px}
+ .b1,.b3{height:165px;border-radius:30px;transform:none}.bubble{border-width:3px}
+ .ribbon{font-size:15px;flex-wrap:wrap;justify-content:center;gap:5px 15px;text-align:center}.ribbon span:before{margin-right:7px}
+ .tabs button{padding:9px 12px;font-size:13px;flex:1}
+ .panel{border-radius:25px}.menu-photo{padding:22px}.menu-photo img{height:190px}.menu-list{padding:24px 20px}
+ .flavor-head{display:block}.flavor-head p{margin-top:15px}
+ .flavor-grid{gap:10px}.flavor{padding:18px 14px;border-radius:22px}.flavor h3{font-size:22px;margin-top:18px}
+ .colornote{display:block;padding:22px}.colornote p{margin-top:8px}
+ .story{margin:0;border-radius:0}.story img{height:300px;border-radius:150px 150px 20px 20px}
+ .party-photo img{height:300px}.visit-card{padding:26px}
+ form{grid-template-columns:1fr}.dialog-inner{padding:23px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.hero h1{line-height:.95}
+.hero h1 span{display:block;font-size:clamp(32px,3.6vw,48px);line-height:1.15;letter-spacing:-.02em;margin-top:8px}
+.sticker{top:auto;bottom:45px;right:calc((100% - min(1180px,100% - 64px))/2);z-index:3}
+.bubble img:not([src$="macarons.webp"]){padding:38px 48px}
+.menu-photo img{padding:0}
+@media(max-width:520px){.hero h1{font-size:88px}.hero h1 span{font-size:30px;margin-top:3px}.bubble img:not([src$="macarons.webp"]){padding:18px}}
+</style>
+</head>
+<body>
+<div class="top">Now at 35 South Main Street, still in Mullica Hill. Still the sweetest spot on Main Street.</div>
+<header>
+ <div class="wrap"><nav aria-label="Main navigation">
+  <a class="logo" href="#top">amici.</a>
+  <div class="links"><a href="#menu">The menu</a><a href="#flavors">Macarons</a><a href="#story">Our story</a><a href="#parties">Parties</a><a href="#visit">Visit us</a></div>
+  <button class="btn" data-order="Custom cake">Order something sweet</button>
+ </nav></div>
+ <section class="hero" id="top">
+  <div class="wrap">
+   <div class="sticker">Small batches.<br>Big love.</div>
+   <div class="kicker">Bakery on Main Street &nbsp; ✦ &nbsp; Mullica Hill, NJ</div>
+   <h1>amici!<span>your sweet spot</span></h1>
+   <p class="hero-intro">Handmade macarons, custom cakes, and cookies made in small batches, just like Mom used to make.</p>
+   <div class="actions"><a class="btn" href="#menu">Explore the sweets</a><a class="btn light" href="#parties">Plan a dessert table</a></div>
+   <div class="hero-stage">
+    <div class="bubble b1"><img src="../assets/amici-mullica-hill/caramel.webp" alt="Amici caramel cake with caramel drip"></div>
+    <div class="bubble b2"><img src="../assets/amici-mullica-hill/lemon.webp" alt="Lemon cake with yellow piped icing"></div>
+    <div class="bubble b3"><img src="../assets/amici-mullica-hill/macarons.webp" alt="Colorful handmade Amici macarons arranged in a gradient"></div>
+   </div>
+  </div>
+ </section>
+</header>
+<div class="ribbon"><span>Handmade macarons</span><span>Custom cakes</span><span>Decorated cookies</span><span>Breakfast pastries</span></div>
+<main>
+<section class="menu center" id="menu">
+ <div class="wrap">
+  <div class="kicker">From our kitchen to your celebration</div>
+  <h2 style="margin-top:12px">A little something for everyone.</h2>
+  <p>Pick a signature cake, build your own box of macarons, or add cookies and pies to the table.</p>
+  <div class="tabs" role="tablist" aria-label="Bakery menu">
+   <button role="tab" id="t-cakes" aria-controls="cakes" aria-selected="true" class="active" data-tab="cakes">Cakes</button>
+   <button role="tab" id="t-macarons" aria-controls="macarons" aria-selected="false" data-tab="macarons" tabindex="-1">Macarons</button>
+   <button role="tab" id="t-cookies" aria-controls="cookies" aria-selected="false" data-tab="cookies" tabindex="-1">Cookies &amp; more</button>
+  </div>
+  <div class="panel" id="cakes" role="tabpanel" aria-labelledby="t-cakes" style="text-align:left">
+   <div class="menu-photo"><img src="../assets/amici-mullica-hill/cookie.webp" alt="Chocolate chip cookie dough cake"><h3>Eight signature favorites.</h3><p>Decorated like the picture, every time. Or tell us your idea and we'll make it custom.</p></div>
+   <div class="menu-list">
+    <div class="item"><div class="item-head"><span>Signature cakes, 6 or 8 inches</span><span class="price">$60 / $80</span></div><p>Salted caramel, chocolate chip cookie dough, lemon overload, Italian rainbow cookie, strawberry banana, orange cardamom, pistachio raspberry, and café mocha.</p></div>
+    <div class="item"><div class="item-head"><span>Custom 6 inch round</span><span class="price">$59</span></div><p>Three layers. Serves 12 to 15 people.</p></div>
+    <div class="item"><div class="item-head"><span>Custom 8 inch round</span><span class="price">$79</span></div><p>Three layers. Serves approximately 25 people.</p></div>
+    <div class="item"><div class="item-head"><span>Custom 10 inch round</span><span class="price">$99</span></div><p>Three layers. Serves approximately 40 people.</p></div>
+    <div class="item"><div class="item-head"><span>Custom 12 inch round</span><span class="price">$119</span></div><p>Three layers. Serves approximately 60 people.</p></div>
+    <div class="item"><div class="item-head"><span>Sheet cakes &amp; cupcakes</span><span class="price">Ask for a quote</span></div><p>Two layer quarter and half sheet cakes. Custom cupcakes are ordered by the dozen. Final cake pricing depends on your flavor, filling, and design.</p></div>
+   </div>
+  </div>
+  <div class="panel" id="macarons" role="tabpanel" aria-labelledby="t-macarons" style="text-align:left" hidden>
+   <div class="menu-photo"><img style="object-fit:cover;border-radius:50%;width:290px;height:290px;margin:auto" src="../assets/amici-mullica-hill/macarons.webp" alt="Tray of colorful macarons"><h3 style="margin-top:22px">Macarons for days.</h3><p>Our most popular treat. Always gluten free.</p></div>
+   <div class="menu-list"><p>Choose an assortment or customize your order. Twelve seasonal flavors are available in the shop daily.</p>
+    <div class="item"><div class="item-head"><span>6 pack</span><span class="price">$14</span></div></div>
+    <div class="item"><div class="item-head"><span>12 pack</span><span class="price">$27</span></div></div>
+    <div class="item"><div class="item-head"><span>24 macarons</span><span class="price">$52</span></div></div>
+    <div class="item"><div class="item-head"><span>36 macarons</span><span class="price">$78</span></div></div>
+    <div class="item"><div class="item-head"><span>Tray of 50</span><span class="price">$90</span></div></div>
+    <div class="item"><div class="item-head"><span>Macaron tower</span><span class="price">$85</span></div><p>Reusable four tier tower with carrying case, holding approximately 40 macarons.</p></div>
+   </div>
+  </div>
+  <div class="panel" id="cookies" role="tabpanel" aria-labelledby="t-cookies" style="text-align:left" hidden>
+   <div class="menu-photo"><img src="../assets/amici-mullica-hill/orange.webp" alt="Orange and vanilla frosted cake decorated with citrus slices"><h3>The rest of the sweet stuff.</h3><p>A rotating menu of treats, plus favorites you can order for your event.</p></div>
+   <div class="menu-list">
+    <div class="item"><div class="item-head"><span>Decorated sugar cookies</span><span class="price">Custom quote</span></div><p>Price depends on detail and size. Individual wrapping is 50 cents extra per cookie.</p></div>
+    <div class="item"><div class="item-head"><span>Cookie decorating kit</span><span class="price">$30</span></div><p>12 freshly baked sugar cookies, 4 icings, and 3 sets of premium sprinkles.</p></div>
+    <div class="item"><div class="item-head"><span>Assorted cookie tray</span><span class="price">$38</span></div><p>50 pieces of seasonally assorted cookies.</p></div>
+    <div class="item"><div class="item-head"><span>Lexi's key lime pie</span><span class="price">$22</span></div><p>Tart and sweet. Full size pie; minis available by request.</p></div>
+    <div class="item"><div class="item-head"><span>Breakfast pastries</span><span class="price">Varies</span></div><p>Rotating croissants, beignets, muffins, scones, Danish, cinnamon rolls, and more.</p></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="flavors" id="flavors" style="padding-top:0">
+ <div class="wrap">
+  <div class="flavor-head"><div><div class="kicker">Always gluten free</div><h2 style="margin-top:12px">Pick your happy flavor.</h2></div><p>From classic vanilla bean to maple bacon, there's a macaron for every kind of sweet tooth. Here are some of the flavors on our list.</p></div>
+  <div class="flavor-grid">
+   <article class="flavor f1"><span class="num">01</span><h3>Traditional</h3><p>Vanilla bean, lemon, chocolate, pistachio, orange blossom, champagne, honey lavender, matcha, espresso.</p></article>
+   <article class="flavor f2"><span class="num">02</span><h3>A little different</h3><p>Bananas foster, salted caramel, French toast, orange creamsicle, cookie monster, pink lemonade, hibiscus.</p></article>
+   <article class="flavor f3"><span class="num">03</span><h3>Funky and fun</h3><p>Birthday cake, cotton candy, mojito, Fruity Pebbles, key lime pie, maple bacon, mint white chocolate.</p></article>
+   <article class="flavor f4"><span class="num">04</span><h3>Seasonal</h3><p>Sugar cookie, gingerbread, candy cane, hot chocolate, pumpkin spiced latte, apple pie, cranberry orange.</p></article>
+  </div>
+  <div class="colornote"><strong>Lemon can be blue!</strong><p>We can match almost any flavor to your color palette. Custom flavor or color requests have a minimum of twelve per flavor or color.</p></div>
+ </div>
+</section>
+
+<section class="story" id="story"><div class="wrap story-grid">
+ <img src="../assets/amici-mullica-hill/team.webp" alt="The Amici Mullica Hill team inside the bakery">
+ <div><div class="kicker">Taste a piece of history</div><h2>Five generations.<br>One neighborhood bakery.</h2>
+ <p>Owner Alexis brought a lifetime of food service to Mullica Hill. She is the fifth generation of Ralph's Italian Restaurant in Philadelphia, where she developed her passion for feeding people.</p>
+ <p>Some of the recipes she brought to Amici came directly from Italy. Together with her team, she bakes small batches for the birthdays, holidays, and ordinary afternoons that deserve something sweet.</p>
+ <p>Voted "One of the Best of South Jersey" by the Courier Post just a few months after opening.</p>
+ <button class="btn" data-order="Custom cake">Let's bake something together</button></div>
+</div></section>
+
+<section class="party" id="parties"><div class="wrap party-box">
+ <figure class="party-photo"><img src="../assets/amici-mullica-hill/party.webp" alt="Amici dessert table with cakes, macarons and treats"><figcaption>Dessert tables for birthdays, showers, holidays, and everything between.</figcaption></figure>
+ <div><div class="kicker">Leave the dessert to us</div><h2>How many guests are we feeding?</h2><p>Start with one of our suggested dessert tables. We'll help you make it your own.</p>
+ <div class="guests" aria-label="Party size"><button type="button" data-party="0" aria-pressed="true">12 to 15 guests</button><button type="button" data-party="1" aria-pressed="true">Around 25</button><button type="button" data-party="2" aria-pressed="true">40 or more</button></div>
+ <div class="plan" aria-live="polite"><div class="plan-top"><h3 id="plan-title">Smaller gatherings</h3><span class="amount" id="plan-price">$159</span></div><ul id="plan-list"><li>Standard 6 inch cake</li><li>24 macarons</li><li>12 decorated cookies</li></ul><small>Example dessert table cost. Every order is custom.</small></div>
+ <button class="btn" id="party-order" data-order="Dessert table">Ask about a dessert table</button>
+ </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap visit-grid">
+ <div class="visit-card"><h3>Come say hello.</h3><p>Amici Mullica Hill<br>35 South Main Street<br>Mullica Hill, NJ 08062</p><p><a class="under" href="https://www.google.com/maps/search/?api=1&amp;query=35+South+Main+Street+Mullica+Hill+NJ+08062" target="_blank" rel="noopener">Get directions</a></p><p><a class="under" href="tel:+18564181647">(856) 418-1647</a><br><a class="under" href="mailto:orders@amicimullicahill.com">orders@amicimullicahill.com</a></p></div>
+ <div class="visit-card"><h3>Stop by for a treat.</h3><div class="hours"><span>Sunday to Thursday</span><span>8am to 4pm</span></div><div class="hours"><span>Friday &amp; Saturday</span><span>8am to 6pm</span></div><p style="margin-top:20px">Pop in for breakfast pastries or the day's assortment of macarons.</p></div>
+ <div class="visit-card"><h3>Good to know.</h3><p>We accept cash, credit, and debit cards, and we offer gift cards.</p><p>Sending someone else to pick up? We can email an invoice or take payment over the phone.</p><button class="btn light" data-order="Something else">Send an inquiry</button></div>
+</div></section>
+</main>
+<footer><div class="wrap"><a class="logo" href="#top">amici.</a><p>Amici Mullica Hill, LLC &nbsp; · &nbsp; 35 South Main Street, Mullica Hill, NJ</p><div class="social"><a href="https://www.instagram.com/amicimullicahill" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/AmiciMullicaHill" target="_blank" rel="noopener">Facebook</a><a href="https://amicimullicahill.com/">Original website</a></div><p>Website concept prepared by Jed (Jedidiah Kudaisi).</p></div></footer>
+
+<dialog id="order" aria-labelledby="dialog-title"><div class="dialog-inner">
+ <div class="dialog-head"><h2 id="dialog-title">Make it a sweet day.</h2><button class="close" type="button" aria-label="Close">×</button></div>
+ <p>Tell us what you're celebrating. This concept prepares an inquiry for you to email to the bakery.</p>
+ <form id="form">
+  <label>Your name<input name="name" required autocomplete="name"></label>
+  <label>Event date<input name="date" type="date" required></label>
+  <label class="full">What would you like?<select name="type"><option>Custom cake</option><option>Signature cake</option><option>Macarons</option><option>Cookies &amp; treats</option><option>Dessert table</option><option>Something else</option></select></label>
+  <label class="full">Flavors, quantity, and details<textarea name="details" placeholder="Tell us about your celebration"></textarea></label>
+  <button class="btn full" type="submit">Prepare my inquiry</button>
+ </form>
+ <div class="result" id="result" role="status" hidden></div>
+</div></dialog>
+<script>
+(function(){
+ const tabs=[...document.querySelectorAll('[role=tab]')];
+ function selectTab(t){tabs.forEach(b=>{const on=b===t;b.classList.toggle('active',on);b.setAttribute('aria-selected',String(on));b.tabIndex=on?0:-1;document.getElementById(b.dataset.tab).hidden=!on;});}
+ tabs.forEach((t,i)=>{t.addEventListener('click',()=>selectTab(t));t.addEventListener('keydown',e=>{let n=null;if(e.key==='ArrowRight')n=(i+1)%tabs.length;if(e.key==='ArrowLeft')n=(i+tabs.length-1)%tabs.length;if(n!==null){e.preventDefault();selectTab(tabs[n]);tabs[n].focus();}});});
+ const plans=[
+ {title:'Smaller gatherings',price:'$159',items:['Standard 6 inch cake','24 macarons','12 decorated cookies']},
+ {title:'Mid size parties',price:'$260',items:['Standard 8 inch cake','Macaron tower','24 decorated cookies']},
+ {title:'A bigger celebration',price:'$355',items:['Standard 10 inch cake','Two macaron towers','Assorted cookie tray','12 decorated cookies']}
+ ];
+ let party=0;
+ document.querySelectorAll('[data-party]').forEach(b=>b.addEventListener('click',()=>{
+ party=Number(b.dataset.party);const p=plans[party];
+ document.querySelectorAll('[data-party]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+ document.getElementById('plan-title').textContent=p.title;document.getElementById('plan-price').textContent=p.price;
+ const ul=document.getElementById('plan-list');ul.replaceChildren(...p.items.map(s=>{const li=document.createElement('li');li.textContent=s;return li;}));
+ }));
+ const dialog=document.getElementById('order'),form=document.getElementById('form'),result=document.getElementById('result');
+ const date=form.elements.date;date.min=new Date().toLocaleDateString('en-CA');
+ document.querySelectorAll('[data-order]').forEach(b=>b.addEventListener('click',()=>{
+ form.reset();form.hidden=false;result.hidden=true;result.replaceChildren();
+ form.elements.type.value=b.dataset.order;
+ if(b.id==='party-order')form.elements.details.value=plans[party].title+': '+plans[party].items.join(', ');
+ dialog.showModal();
+ }));
+ dialog.querySelector('.close').addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});
+ form.addEventListener('submit',e=>{
+ e.preventDefault();const d=new FormData(form);
+ const body='Hello Amici,\n\nName: '+d.get('name')+'\nEvent date: '+d.get('date')+'\nOrder: '+d.get('type')+'\nDetails: '+(d.get('details')||'None');
+ const actual=body.replace(/\\n/g,'\n');
+ result.textContent='Your inquiry is ready. It has not been sent yet.\n\n'+actual;
+ const a=document.createElement('a');a.className='btn';a.href='mailto:orders@amicimullicahill.com?subject='+encodeURIComponent('Bakery inquiry: '+d.get('type'))+'&body='+encodeURIComponent(actual);a.textContent='Open in your email app';
+ result.appendChild(a);form.hidden=true;result.hidden=false;
+ });
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-amici-mullica-hill',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/amici-mullica-hill',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>

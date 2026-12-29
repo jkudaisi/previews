@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Toribella Skin Clinic | Personalized Skin Care in Cherry Hill, NJ</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Ccircle cx=%278%27 cy=%278%27 r=%278%27 fill=%27%23234955%27/%3E%3C/svg%3E">
+<meta name="description" content="Concept homepage for Toribella Skin Clinic, personalized skin care and aesthetic treatments in Cherry Hill, New Jersey.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:10px}
+body{font-family:Lexend,sans-serif;color:#233d46;background:#f7f8f5;line-height:1.7;font-size:15px}
+img{display:block;width:100%;max-width:100%}
+a{text-decoration:none;color:inherit}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+h1,h2,h3{font-family:'Bodoni Moda',Georgia,serif;font-weight:400;line-height:1.04;letter-spacing:-.025em}
+h2{font-size:clamp(40px,4.8vw,68px)}
+em{font-style:italic}
+.eyebrow{font-size:11px;letter-spacing:.17em;text-transform:uppercase;font-weight:500}
+.wrap{width:min(1160px,calc(100% - 80px));margin-inline:auto}
+header{background:#e5edf0}
+.nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;padding:23px 0}
+.nav-left{display:flex;gap:25px;font-size:12px}
+.brand{font:400 39px/1 'Bodoni Moda',serif;text-align:center;letter-spacing:-.04em}
+.brand small{display:block;font:400 9px Lexend,sans-serif;letter-spacing:.32em;text-transform:uppercase;margin-top:7px}
+.nav-right{display:flex;justify-content:flex-end}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:#234955;color:#fff;border:1px solid #234955;padding:13px 23px;font-size:12px;font-weight:500;line-height:1.3;transition:background .2s,color .2s;border-radius:0}
+.btn:hover{background:#f7f8f5;color:#234955}
+.btn.white{background:#fff;color:#234955;border-color:#fff}
+.hero{background:#e5edf0;text-align:center;padding:38px 0 0}
+.hero h1{font-size:clamp(55px,7.7vw,108px);margin:18px auto 20px;letter-spacing:-.045em}
+.hero>p{margin:auto;max-width:560px;font-size:16px;padding:0 20px}
+.hero-panels{display:grid;grid-template-columns:1fr 1.12fr 1fr 1.12fr;gap:10px;margin-top:42px;height:410px;padding:0 10px 10px}
+.hp{overflow:hidden;position:relative;background:#cbdadd}
+.hp img{height:100%;object-fit:cover;object-position:center 30%}
+.hp-copy{background:#234955;color:#fff;padding:32px;display:flex;flex-direction:column;justify-content:space-between;text-align:left}
+.hp-copy p{font:400 35px/1.12 'Bodoni Moda',serif}
+.hp-copy .btn{align-self:flex-start}
+.hp-copy .btn:hover{background:#234955;color:white;border-color:white}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid #d5dedc}
+.facts div{padding:22px 15px;text-align:center;font-size:12px;letter-spacing:.04em}
+.facts div+div{border-left:1px solid #d5dedc}
+section{padding:95px 0}
+.treatments{background:#f7f8f5}
+.treat-layout{display:grid;grid-template-columns:280px 1fr;gap:65px}
+.treat-intro h2{margin:15px 0 22px}
+.treat-tabs{display:flex;flex-direction:column;margin-top:35px;border-top:1px solid #cbd5d3}
+.treat-tabs button{display:flex;justify-content:space-between;align-items:center;text-align:left;background:none;border:0;border-bottom:1px solid #cbd5d3;padding:17px 0;color:#536c72;font-size:14px}
+.treat-tabs button:after{content:"";width:8px;height:8px;border:1px solid currentColor;border-radius:50%}
+.treat-tabs button.active{color:#234955;font-weight:600}
+.treat-tabs button.active:after{background:#234955}
+.treat-panel{display:grid;grid-template-columns:1fr 1fr;column-gap:30px;align-content:start}
+.treat-panel[hidden]{display:none}
+.treat-panel figure{grid-column:1/-1;margin-bottom:8px;height:260px;overflow:hidden;background:#dce5e5}
+.treat-panel figure img{height:100%;object-fit:cover;object-position:center 35%}
+.service{padding:23px 0;border-bottom:1px solid #d5dedc;display:flex;flex-direction:column;align-items:flex-start}
+.service h3{font-size:29px;margin-bottom:9px}
+.service p{color:#526970;font-size:13px;margin-bottom:13px}
+.service button{margin-top:auto;background:none;border:0;padding:0;color:#234955;font-size:12px;text-decoration:underline;text-underline-offset:5px}
+.founder{background:#fff;padding:0}
+.founder-grid{display:grid;grid-template-columns:1fr 1fr}
+.founder-photo{position:relative;min-height:650px;background:#dce5e5}
+.founder-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.founder-copy{padding:85px 65px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.founder-copy h2{margin:18px 0 26px}
+.founder-copy>p{margin-bottom:20px;color:#4c6268}
+.signature{font:italic 400 34px/1.2 'Bodoni Moda',serif;margin:10px 0 2px}
+.credentials{font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.approach{background:#dce8e9}
+.approach-head{text-align:center;max-width:720px;margin:0 auto 50px}
+.approach-head h2{margin-top:15px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.step{text-align:center;padding:0 12px}
+.step .n{width:54px;height:54px;border:1px solid #8da9ad;border-radius:50%;display:grid;place-items:center;margin:0 auto 23px;font:italic 400 25px 'Bodoni Moda',serif}
+.step h3{font-size:31px;margin-bottom:14px}
+.step p{color:#486168;font-size:13px}
+.team-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:40px}
+.team-head h2{margin-top:14px}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.member img{height:410px;object-fit:cover;object-position:center 25%;background:#e5edf0}
+.member h3{font-size:30px;margin:18px 0 4px}
+.member p{font-size:13px;color:#526970}
+.review{background:#234955;color:#fff;text-align:center}
+.review blockquote{max-width:920px;margin:20px auto;font:italic 400 clamp(30px,3.6vw,48px)/1.2 'Bodoni Moda',serif}
+.review cite{font-style:normal;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d6e5e5}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.visit h2{margin:15px 0 22px}
+.visit-list{border-top:1px solid #ccd7d4}
+.visit-row{display:grid;grid-template-columns:120px 1fr;gap:20px;padding:22px 0;border-bottom:1px solid #ccd7d4}
+.visit-row dt{font-size:11px;text-transform:uppercase;letter-spacing:.1em;padding-top:3px;color:#526970}
+.visit-row dd a{text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+footer{border-top:1px solid #d5dedc;padding:30px 0;background:#e5edf0}
+.footer{display:flex;justify-content:space-between;align-items:center;gap:20px;font-size:11px}
+footer a{margin-left:18px}
+dialog{border:0;padding:0;width:min(850px,calc(100% - 30px));max-height:92vh;background:#f7f8f5;color:#233d46;box-shadow:0 30px 90px #102b3566}
+dialog::backdrop{background:rgba(19,43,49,.65);backdrop-filter:blur(5px)}
+.modal{display:grid;grid-template-columns:.72fr 1.28fr;position:relative}
+.modal-photo{position:relative;background:#dce8e9}
+.modal-photo img{position:absolute;inset:0;height:100%;object-fit:cover}
+.modal-body{padding:38px 32px}
+.modal-body h2{font-size:43px;padding-right:30px;margin-bottom:12px}
+.close{position:absolute;right:15px;top:12px;width:36px;height:36px;border:1px solid #cbd5d3;background:#f7f8f5;color:#234955;border-radius:50%;font-size:22px;z-index:2}
+form{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:23px}
+label{font-size:11px;font-weight:500}
+input,select,textarea{display:block;width:100%;padding:10px;border:1px solid #bfcecd;background:#fff;color:#233d46;margin-top:5px;border-radius:0;font-size:13px}
+.full{grid-column:1/-1}
+textarea{min-height:75px;resize:vertical}
+.result{margin-top:22px;padding:20px;background:#dce8e9;white-space:pre-line;font-size:13px}
+.result a{display:block;margin-top:12px;text-decoration:underline}
+.booking-link{display:block;margin-top:18px;font-size:12px;text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid #b46e4e;outline-offset:3px}
+@media(max-width:900px){
+ .nav{grid-template-columns:1fr auto}.nav-left{display:none}.brand{text-align:left}
+ .treat-layout{grid-template-columns:1fr;gap:30px}
+ .treat-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}
+ .hero-panels{height:360px}.hp-copy{padding:20px}.hp-copy p{font-size:28px}
+ .founder-copy{padding:50px 30px}.founder-photo{min-height:500px}
+ .member img{height:320px}.dialog .modal-photo{display:none}
+ dialog .modal{display:block}
+}
+@media(max-width:600px){
+ .wrap{width:calc(100% - 36px)}
+ .nav{padding:16px 0;gap:10px}.brand{font-size:30px;white-space:nowrap}.brand small{font-size:8px;letter-spacing:.22em}
+ .nav-right .btn{padding:10px 13px;font-size:11px}
+ .hero{padding-top:35px}.hero .eyebrow{font-size:9px}.hero h1{font-size:57px}.hero>p{font-size:13px}
+ .hero-panels{grid-template-columns:1fr 1fr;height:auto;margin-top:30px;padding:0 8px 8px;gap:8px}
+ .hp{height:215px}.hp:nth-child(4){display:none}.hp-copy{padding:20px}.hp-copy p{font-size:27px}.hp-copy .btn{padding:10px 8px;font-size:10px}
+ .facts div{font-size:10px;padding:16px 8px;line-height:1.5}
+ section{padding:60px 0}
+ .treat-tabs{gap:8px}.treat-tabs button{font-size:11px;line-height:1.4;padding:12px 0;gap:4px}.treat-tabs button:after{display:none}
+ .treat-panel{grid-template-columns:1fr}.treat-panel figure{height:220px}.service{padding:20px 0}
+ .founder-grid{grid-template-columns:1fr}.founder-photo{min-height:0;height:390px}.founder-copy{padding:45px 22px}
+ .steps{grid-template-columns:1fr;gap:35px}.approach-head{margin-bottom:35px}
+ .team-grid{grid-template-columns:1fr;gap:35px}.member img{height:390px;object-position:center 25%}
+ .visit-grid{grid-template-columns:1fr;gap:30px}.visit-row{grid-template-columns:95px 1fr;gap:10px}
+ .footer{display:block;line-height:2}.footer div+div{margin-top:10px}footer a:first-child{margin-left:0}
+ .modal-body{padding:30px 20px}.modal-body h2{font-size:36px}form{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.treat-panel figure{height:330px}
+.treat-panel figure img{object-position:center 30%}
+.member img{object-position:center 15%}
+@media(max-width:900px){.treat-panel figure{height:300px}}
+@media(max-width:600px){
+ .hero-panels{grid-template-columns:1fr 1fr}
+ .hp:nth-child(1){order:1;height:230px}
+ .hp:nth-child(2){order:2;height:230px}
+ .hp-copy{order:3;grid-column:1/-1;height:auto;gap:14px}
+ .hp-copy br{display:none}
+ .hp-copy p{font-size:25px}
+ .hp-copy .btn{padding:11px 16px;font-size:12px}
+ .hp-copy br:after{content:" "}
+ .treat-panel figure{height:220px}
+ .team-grid{grid-template-columns:1fr 1fr;gap:12px}
+ .member:first-child{grid-column:1/-1}
+ .member img{height:290px}
+ .member h3{font-size:23px}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <nav class="nav-left" aria-label="Main navigation"><a href="#treatments">Treatments</a><a href="#founder">About Sharon</a><a href="#visit">Visit</a></nav>
+  <a class="brand" href="#top">Toribella<small>Skin Clinic</small></a>
+  <div class="nav-right"><button class="btn" data-book="">Book a visit</button></div>
+ </div>
+ <section class="hero" id="top">
+  <div class="eyebrow">Boutique skin clinic &nbsp; / &nbsp; Cherry Hill, New Jersey</div>
+  <h1>Healthy skin.<br><em>Naturally, you.</em></h1>
+  <p>Personalized skin care and aesthetic treatments, with time to listen and care that feels like your own.</p>
+  <div class="hero-panels">
+   <div class="hp"><img src="../assets/toribella-skin-clinic/portrait.webp" alt="Close portrait highlighting natural facial features and skin texture"></div>
+   <div class="hp"><img src="../assets/toribella-skin-clinic/facial.webp" alt="Licensed esthetician Marissa providing a facial treatment"></div>
+   <div class="hp-copy"><span class="eyebrow">Care at every stage</span><p>Your skin. <br>Your goals. <br>Your plan.</p><a class="btn white" href="#treatments">Explore treatments</a></div>
+   <div class="hp"><img src="../assets/toribella-skin-clinic/sharon.webp" alt="Sharon D'Avenio-Kelly, founder of Toribella Skin Clinic"></div>
+  </div>
+ </section>
+</header>
+<div class="facts"><div>Serving Cherry Hill since 2020</div><div>Personalized care plans</div><div>On-site parking available</div></div>
+<main>
+ <section class="treatments" id="treatments"><div class="wrap treat-layout">
+  <div class="treat-intro"><div class="eyebrow">Treatments</div><h2>A thoughtful approach to <em>your skin.</em></h2><p>Explore treatments by the kind of care you're looking for. Sharon and her team will help you create a plan around your needs.</p>
+   <div class="treat-tabs" role="tablist" aria-label="Treatment categories">
+    <button role="tab" class="active" data-tab="renew" id="t-renew" aria-controls="renew" aria-selected="true">Skin renewal</button>
+    <button role="tab" data-tab="inject" id="t-inject" aria-controls="inject" aria-selected="false" tabindex="-1">Injectables</button>
+    <button role="tab" data-tab="beauty" id="t-beauty" aria-controls="beauty" aria-selected="false" tabindex="-1">Facials &amp; beauty</button>
+   </div>
+  </div>
+  <div>
+   <div class="treat-panel" id="renew" role="tabpanel" aria-labelledby="t-renew">
+    <figure><img src="../assets/toribella-skin-clinic/wax.webp" alt="Members of the Toribella Skin Clinic team"></figure>
+    <article class="service"><h3>Microneedling</h3><p>Boost collagen, improve skin texture, and rejuvenate the skin.</p><button data-book="Microneedling">Ask about microneedling</button></article>
+    <article class="service"><h3>IPL photofacial</h3><p>Brighten skin, reduce redness, and diminish sun spots.</p><button data-book="IPL photofacial">Ask about IPL</button></article>
+    <article class="service"><h3>Morpheus8</h3><p>Advanced radiofrequency treatment to renew and tighten skin.</p><button data-book="Morpheus8">Ask about Morpheus8</button></article>
+    <article class="service"><h3>PRP</h3><p>Skin and hair rejuvenation using natural growth factors.</p><button data-book="PRP">Ask about PRP</button></article>
+    <article class="service"><h3>Laser hair removal</h3><p>Smooth, long-lasting hair reduction.</p><button data-book="Laser hair removal">Ask about laser hair removal</button></article>
+    <article class="service"><h3>CO2 resurfacing</h3><p>Solaria CO2 fractional ablative skin resurfacing.</p><button data-book="CO2 resurfacing">Ask about resurfacing</button></article>
+   </div>
+   <div class="treat-panel" id="inject" role="tabpanel" aria-labelledby="t-inject" hidden>
+    <figure><img src="../assets/toribella-skin-clinic/group.webp" alt="Sharon and members of the Toribella team"></figure>
+    <article class="service"><h3>Neurotoxins</h3><p>Smooth wrinkles and refresh your appearance with BOTOX, Dysport, Daxxify, or Jeuveau.</p><button data-book="Neurotoxins">Ask about neurotoxins</button></article>
+    <article class="service"><h3>Dermal fillers</h3><p>Restore volume and enhance your natural facial contours.</p><button data-book="Dermal fillers">Ask about dermal fillers</button></article>
+    <article class="service"><h3>Not sure where to start?</h3><p>Talk with Sharon about your goals and the results you would like to achieve.</p><button data-book="Consultation">Request a consultation</button></article>
+   </div>
+   <div class="treat-panel" id="beauty" role="tabpanel" aria-labelledby="t-beauty" hidden>
+    <figure><img src="../assets/toribella-skin-clinic/products.webp" alt="Skincare products displayed for Toribella"></figure>
+    <article class="service"><h3>Circadia facials</h3><p>Fully customized facials selected for your skin's needs, concerns, and goals.</p><button data-book="Circadia facial">Ask about facials</button></article>
+    <article class="service"><h3>Dermaplaning</h3><p>A quick facial for an easy addition to your skin care routine.</p><button data-book="Dermaplaning">Ask about dermaplaning</button></article>
+    <article class="service"><h3>Lashes</h3><p>Lash enhancements and extensions.</p><button data-book="Lashes">Ask about lashes</button></article>
+    <article class="service"><h3>Waxing</h3><p>Waxing for brows, lips, chin, cheeks, and underarms.</p><button data-book="Waxing">Ask about waxing</button></article>
+   </div>
+  </div>
+ </div></section>
+
+ <section class="founder" id="founder"><div class="founder-grid">
+  <div class="founder-photo"><img src="../assets/toribella-skin-clinic/sharon.webp" alt="Sharon D'Avenio-Kelly"></div>
+  <div class="founder-copy"><div class="eyebrow">Meet your founder</div><h2>Confidence feels best when it <em>looks like you.</em></h2>
+   <p>Toribella began with Sharon's passion for skincare and aesthetics. Since opening in 2020, the clinic has become a serene space where clients can care for their skin at every stage of life.</p>
+   <p>Sharon is a board-certified family nurse practitioner with over 15 years of nursing experience. She combines clinical expertise with a special interest in how women's skin changes throughout life.</p>
+   <div class="signature">Sharon D'Avenio-Kelly</div><div class="credentials">MSN, FNP-C &nbsp; / &nbsp; Owner &amp; founder</div>
+  </div>
+ </div></section>
+
+ <section class="approach" id="approach"><div class="wrap">
+  <div class="approach-head"><div class="eyebrow">Inside a Toribella facial</div><h2>Unhurried care,<br><em>from the very beginning.</em></h2></div>
+  <div class="steps">
+   <article class="step"><div class="n">1</div><h3>Start with a conversation</h3><p>Spend the first 10 to 15 minutes discussing your goals, sensitivities, and any reactions to products you've used before.</p></article>
+   <article class="step"><div class="n">2</div><h3>Understand your skin</h3><p>Your esthetician assesses your skin and chooses Circadia products based on what she finds.</p></article>
+   <article class="step"><div class="n">3</div><h3>Settle in and relax</h3><p>Enjoy a customized facial designed to hydrate, brighten, or firm, depending on your skin's needs.</p></article>
+  </div>
+ </div></section>
+
+ <section id="team"><div class="wrap">
+  <div class="team-head"><div><div class="eyebrow">The people behind your care</div><h2>In caring hands.</h2></div><a class="btn" href="https://www.toribellaskinclinic.com/about">Meet the full team</a></div>
+  <div class="team-grid">
+   <article class="member"><img src="../assets/toribella-skin-clinic/group.webp" alt="Toribella Skin Clinic team together"><h3>Together at Toribella</h3><p>A team dedicated to natural results and lasting relationships with clients.</p></article>
+   <article class="member"><img src="../assets/toribella-skin-clinic/peter.webp" alt="Dr. Peter Kelly"><h3>Dr. Peter Kelly</h3><p>Medical director and board-certified family medicine physician.</p></article>
+   <article class="member"><img src="../assets/toribella-skin-clinic/marissa.webp" alt="Marissa Miller"><h3>Marissa Miller</h3><p>Licensed esthetician and graduate of Rizzieri Aveda School.</p></article>
+  </div>
+ </div></section>
+
+ <section class="review" aria-label="Client review"><div class="wrap"><div class="eyebrow">From our clients</div><blockquote>"Sharon listened to my concerns and goals and worked with me to create a personalized plan that both fit my budget and wants."</blockquote><cite>Meghan P.</cite></div></section>
+
+ <section class="visit" id="visit"><div class="wrap visit-grid">
+  <div><div class="eyebrow">Visit Toribella</div><h2>Make time<br><em>for yourself.</em></h2><p style="margin-bottom:28px">Call or text to arrange an appointment, or book online through the clinic's booking app. The clinic welcomes clients from Cherry Hill, Haddonfield, Marlton, Moorestown, and nearby communities.</p><button class="btn" data-book="">Request an appointment</button></div>
+  <dl class="visit-list">
+   <div class="visit-row"><dt>Location</dt><dd>911 Kings Hwy S<br>Cherry Hill, NJ 08034<br><a href="https://www.google.com/maps/search/?api=1&amp;query=911+Kings+Hwy+S+Cherry+Hill+NJ+08034" target="_blank" rel="noopener">Get directions</a></dd></div>
+   <div class="visit-row"><dt>Call or text</dt><dd><a href="tel:+18564743636">(856) 474-3636</a></dd></div>
+   <div class="visit-row"><dt>Email</dt><dd><a href="mailto:hello@toribellaskinclinic.com">hello@toribellaskinclinic.com</a></dd></div>
+   <div class="visit-row"><dt>Appointments</dt><dd>By appointment. Please contact the clinic for current hours and availability.<br><a href="https://toribellaskinclinic.janeapp.com/" target="_blank" rel="noopener">Open online booking</a></dd></div>
+   <div class="visit-row"><dt>Parking</dt><dd>On-site parking available.</dd></div>
+  </dl>
+ </div></section>
+</main>
+<footer><div class="wrap footer"><div>Toribella Skin Clinic &nbsp; / &nbsp; Cherry Hill, NJ<br>Website concept prepared by Jed (Jedidiah Kudaisi).</div><div><a href="https://www.instagram.com/toribellaskinclinic/" target="_blank" rel="noopener">Instagram</a><a href="https://www.toribellaskinclinic.com/">Original website</a></div></div></footer>
+
+<dialog id="booking" aria-labelledby="booking-title"><div class="modal">
+ <button class="close" aria-label="Close booking form" type="button">×</button>
+ <div class="modal-photo"><img src="../assets/toribella-skin-clinic/texture.webp" alt="Soft natural light and shadows"></div>
+ <div class="modal-body"><div class="eyebrow">Toribella Skin Clinic</div><h2>Let's plan <em>your visit.</em></h2><p>This concept prepares an appointment request. The clinic will confirm your appointment.</p>
+ <form id="form">
+  <label>Your name<input name="name" required autocomplete="name"></label>
+  <label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+  <label class="full">Treatment<select name="treatment"><option>Consultation</option><option>Microneedling</option><option>IPL photofacial</option><option>Morpheus8</option><option>PRP</option><option>Laser hair removal</option><option>CO2 resurfacing</option><option>Neurotoxins</option><option>Dermal fillers</option><option>Circadia facial</option><option>Dermaplaning</option><option>Lashes</option><option>Waxing</option></select></label>
+  <label>Preferred date<input type="date" name="date" required></label>
+  <label>Preferred time<select name="time"><option>Morning</option><option>Afternoon</option><option>No preference</option></select></label>
+  <label class="full">Note (optional)<textarea name="note" placeholder="Please don't include sensitive medical details."></textarea></label>
+  <button class="btn full" type="submit">Prepare appointment request</button>
+ </form>
+ <div class="result" id="result" role="status" hidden></div>
+ <a class="booking-link" href="https://toribellaskinclinic.janeapp.com/" target="_blank" rel="noopener">Or go to Toribella's online booking</a>
+ </div>
+</div></dialog>
+<script>
+(() => {
+ const tabs = [...document.querySelectorAll('[role="tab"]')];
+ function activate(tab) {
+   tabs.forEach(t => {
+     const active = t === tab;
+     t.classList.toggle('active', active);
+     t.setAttribute('aria-selected', String(active));
+     t.tabIndex = active ? 0 : -1;
+     document.getElementById(t.dataset.tab).hidden = !active;
+   });
+ }
+ tabs.forEach((tab, i) => {
+   tab.addEventListener('click', () => activate(tab));
+   tab.addEventListener('keydown', e => {
+     let next;
+     if (e.key === 'ArrowDown' || e.key === 'ArrowRight') next = (i + 1) % tabs.length;
+     if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') next = (i + tabs.length - 1) % tabs.length;
+     if (next !== undefined) { e.preventDefault(); activate(tabs[next]); tabs[next].focus(); }
+   });
+ });
+ const dialog = document.getElementById('booking');
+ const form = document.getElementById('form');
+ const result = document.getElementById('result');
+ form.elements.date.min = new Date().toLocaleDateString('en-CA');
+ document.querySelectorAll('[data-book]').forEach(button => button.addEventListener('click', () => {
+   form.reset();
+   form.hidden = false;
+   result.hidden = true;
+   form.elements.treatment.value = button.dataset.book || 'Consultation';
+   dialog.showModal();
+ }));
+ dialog.querySelector('.close').addEventListener('click', () => dialog.close());
+ dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+ form.addEventListener('submit', e => {
+   e.preventDefault();
+   const d = new FormData(form);
+   const lines = [
+     'Hello Toribella,', '',
+     'Name: ' + d.get('name'),
+     'Phone: ' + d.get('phone'),
+     'Treatment: ' + d.get('treatment'),
+     'Preferred date: ' + d.get('date'),
+     'Preferred time: ' + d.get('time'),
+     'Note: ' + (d.get('note') || 'None')
+   ];
+   const body = lines.join(String.fromCharCode(10));
+   result.textContent = 'Your request is ready. It has not been sent yet.' + String.fromCharCode(10, 10) + body;
+   const mail = document.createElement('a');
+   mail.href = 'mailto:hello@toribellaskinclinic.com?subject=' + encodeURIComponent('Appointment request') + '&body=' + encodeURIComponent(body);
+   mail.textContent = 'Open request in your email app';
+   result.appendChild(mail);
+   form.hidden = true;
+   result.hidden = false;
+ });
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-toribella-skin-clinic',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/toribella-skin-clinic',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>

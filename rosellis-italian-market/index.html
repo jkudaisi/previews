@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Roselli's Italian Market | Medford, NJ | Since 1969</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Ccircle cx=%278%27 cy=%278%27 r=%278%27 fill=%27%23174b35%27/%3E%3C/svg%3E">
+<meta name="description" content="Concept homepage for Roselli's Italian Market, an Italian market in Medford, New Jersey since 1969.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Patua+One&family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Barlow,sans-serif;background:#fff9ed;color:#243d2c;line-height:1.55}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit}button{cursor:pointer}
+h1,h2,h3{font-family:'Patua One',serif;font-weight:400;line-height:1.08}
+h2{font-size:clamp(36px,4vw,55px);letter-spacing:-.02em}
+.side{position:fixed;inset:0 auto 0 0;width:220px;background:#174b35;color:#fff9ed;padding:32px 23px;display:flex;flex-direction:column;z-index:20;border-right:7px solid #d94c2c}
+.brand{font:400 55px/.88 'Patua One',serif;color:#ffe6a5;letter-spacing:-.025em}
+.brand small{display:block;font:600 15px/1.2 'Barlow Condensed',sans-serif;letter-spacing:.18em;text-transform:uppercase;margin-top:12px;color:#fff9ed}
+.side nav{display:flex;flex-direction:column;margin-top:52px}
+.side nav a{font:600 22px 'Barlow Condensed',sans-serif;text-transform:uppercase;letter-spacing:.04em;padding:13px 0;border-bottom:1px solid #ffffff30}
+.side nav a:hover{color:#ffe6a5}
+.side-bottom{margin-top:auto;font-size:14px;line-height:1.7}
+.side-bottom strong{display:block;color:#ffe6a5;font:600 18px 'Barlow Condensed';text-transform:uppercase;letter-spacing:.08em}
+main{margin-left:220px}
+.wrap{padding:0 48px;max-width:1300px;margin:auto}
+.hero{background:#e5b84e;padding:24px 24px 0}
+.hero-top{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:0 8px 20px;font:600 16px 'Barlow Condensed';letter-spacing:.12em;text-transform:uppercase}
+.hero h1{text-align:center;font-size:clamp(58px,7.6vw,112px);letter-spacing:-.045em;line-height:.98;padding:12px 0 28px;color:#94321d}
+.hero-photo{height:430px;position:relative;overflow:hidden}
+.hero-photo>img{width:100%;height:100%;object-fit:cover;object-position:center 48%}
+.hero-caption{display:grid;grid-template-columns:1fr auto;align-items:center;gap:25px;padding:24px 8px}
+.hero-caption p{font-size:20px;max-width:620px;line-height:1.4;font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:2px solid #174b35;background:#174b35;color:#fff9ed;padding:12px 22px;font:700 18px/1.1 'Barlow Condensed';text-transform:uppercase;letter-spacing:.06em;transition:.2s;border-radius:2px}
+.btn:hover{background:#a93420;border-color:#a93420;color:white}
+.btn.red{background:#bd3d24;border-color:#bd3d24}
+.btn.outline{background:transparent;color:#174b35}
+.hero .check{background:repeating-conic-gradient(#174b35 0% 25%,#fff9ed 0% 50%) 0/20px 20px;height:20px;margin:0 -24px}
+section{padding:78px 0}
+.intro{display:grid;grid-template-columns:180px 1fr;gap:35px;align-items:start}
+.year{font:400 49px/1 'Patua One',serif;color:#bd3d24;border-top:4px solid #bd3d24;padding-top:12px}
+.year small{display:block;font:600 16px 'Barlow Condensed';text-transform:uppercase;letter-spacing:.14em;color:#174b35;margin-bottom:5px}
+.intro h2{max-width:760px}.intro p{margin-top:20px;font-size:18px;max-width:680px}
+.label{font:700 15px/1.2 'Barlow Condensed';text-transform:uppercase;letter-spacing:.15em;color:#b43720;margin-bottom:12px}
+.menu{background:#fff;border-top:1px solid #e6dcc7;border-bottom:1px solid #e6dcc7}
+.menu-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px}
+.menu-head p{max-width:340px}
+.tabs{display:flex;border-bottom:3px solid #174b35;gap:4px}
+.tabs button{flex:1;border:0;background:#f2ead9;color:#174b35;padding:15px 12px;font:700 21px 'Barlow Condensed';text-transform:uppercase;letter-spacing:.03em}
+.tabs button.active{background:#174b35;color:#fff9ed}
+.food-panel{display:grid;grid-template-columns:1fr 1.25fr;gap:38px;padding-top:34px}
+.food-panel[hidden]{display:none}
+.food-visual img{height:100%;width:100%;min-height:320px;max-height:490px;object-fit:cover}
+.dish{padding:0 0 20px;margin-bottom:20px;border-bottom:1px solid #e4dccd}
+.dish:last-child{border:0;margin:0;padding:0}
+.dish-head{display:flex;justify-content:space-between;gap:18px;align-items:baseline}
+.dish h3{font-size:24px;letter-spacing:-.01em}
+.dish .price{font:700 21px 'Barlow Condensed';color:#b43720;white-space:nowrap}
+.dish p{color:#536052;margin-top:8px;font-size:15px}
+.menu-foot{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:30px;font-size:14px}
+.specials{background:#bd3d24;color:#fff9ed}
+.specials .label{color:#ffe6a5}
+.specials-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:32px}
+.week{display:grid;grid-template-columns:repeat(5,1fr);background:#fff9ed;color:#243d2c}
+.day{padding:25px 17px 28px;border-right:1px solid #e1d4bb;display:flex;flex-direction:column;gap:12px}
+.day:last-child{border:0}
+.day .name{font:700 17px 'Barlow Condensed';text-transform:uppercase;letter-spacing:.12em;color:#b43720}
+.day h3{font-size:23px;min-height:75px}
+.day p{font-size:14px}
+.day.today{box-shadow:inset 0 6px #174b35;background:#fff0c6}
+.today-tag{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
+.special-note{font-size:13px;margin-top:16px}
+.kitchen{display:grid;grid-template-columns:1fr 1fr;min-height:570px}
+.kitchen>img{width:100%;height:100%;object-fit:cover}
+.kitchen-copy{padding:70px 48px;background:#174b35;color:#fff9ed;display:flex;flex-direction:column;justify-content:center}
+.kitchen-copy .label{color:#f0c75e}
+.kitchen-copy h2{margin-bottom:24px}.kitchen-copy p{margin-bottom:18px;font-size:17px}
+.kitchen-copy .btn{align-self:flex-start;background:#f0c75e;border-color:#f0c75e;color:#174b35;margin-top:10px}
+.trays-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin-top:30px}
+.tray{background:#f0e5cc;padding:12px 12px 24px}
+.tray img{width:100%;height:220px;object-fit:cover;margin-bottom:20px}
+.tray h3,.tray p,.tray button{margin-left:8px;margin-right:8px}
+.tray h3{font-size:25px;margin-bottom:10px}.tray p{font-size:15px;margin-bottom:18px}
+.linkbtn{background:none;border:0;padding:0;color:#a93420;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.reviews{padding-top:0}
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+blockquote{border-top:3px solid #174b35;padding:25px 5px 0;font:400 25px/1.35 'Patua One',serif}
+blockquote footer{font:500 14px Barlow,sans-serif;margin-top:18px;color:#596454}
+.visit{background:#f0e5cc}
+.visit-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:55px}
+.visit address{font-style:normal;font-size:22px;margin:20px 0}
+.visit .phone{font:400 34px 'Patua One';color:#b43720;display:inline-block;margin-bottom:20px}
+.visit-actions{display:flex;gap:10px;flex-wrap:wrap}
+.hours{background:#fff9ed;padding:30px;border:1px solid #d9cbae}
+.hours h3{font-size:28px;margin-bottom:15px}
+.hours dl div{display:flex;justify-content:space-between;gap:15px;padding:11px 0;border-bottom:1px solid #e1d6c0}
+.hours dt{font-weight:600}
+.bottom{padding:30px 48px;display:flex;justify-content:space-between;gap:20px;background:#174b35;color:#fff9ed;font-size:13px;flex-wrap:wrap}
+.bottom nav{display:flex;gap:20px}
+dialog{border:0;padding:0;background:transparent;width:min(470px,100%);max-width:100%;height:100%;max-height:100%;margin:0 0 0 auto;color:#243d2c}
+dialog::backdrop{background:#10251c99}
+.drawer{background:#fff9ed;min-height:100%;padding:35px 30px;border-top:8px solid #bd3d24}
+.drawer-head{display:flex;justify-content:space-between;align-items:start;gap:15px;margin-bottom:15px}
+.drawer h2{font-size:38px}.close{border:1px solid #174b35;background:none;border-radius:50%;width:40px;height:40px;font-size:24px;color:#174b35;flex:none}
+form{display:grid;gap:17px;margin-top:25px}
+label{font-weight:600;font-size:14px}
+input,select,textarea{display:block;width:100%;padding:12px;border:1px solid #b9b6a3;background:white;color:#243d2c;border-radius:2px;margin-top:5px}
+textarea{min-height:100px;resize:vertical}
+.result{margin-top:25px;padding:20px;background:#e4ead8;white-space:pre-line}
+.result .btn{margin-top:18px}
+:focus-visible{outline:3px solid #1c65a5;outline-offset:3px}
+@media(max-width:1050px){
+ .side{width:180px;padding:28px 16px}.brand{font-size:45px}main{margin-left:180px}.wrap{padding:0 28px}
+ .food-panel{grid-template-columns:1fr}.food-visual img{height:330px;min-height:0}
+ .week{grid-template-columns:repeat(3,1fr)}.day h3{min-height:0}
+}
+@media(max-width:720px){
+ .side{position:sticky;top:0;width:100%;height:auto;padding:14px 16px 0;border-right:0;border-bottom:4px solid #d94c2c}
+ .brand{font-size:32px;display:flex;align-items:baseline;gap:10px}.brand small{font-size:11px;margin:0;letter-spacing:.1em}
+ .side nav{flex-direction:row;overflow-x:auto;gap:20px;margin-top:8px;scrollbar-width:none}
+ .side nav a{font-size:15px;padding:10px 0;border:0;white-space:nowrap}.side-bottom{display:none}
+ main{margin-left:0}.wrap{padding:0 20px}
+ .hero{padding:16px 16px 0}.hero-top{font-size:12px;padding:0 0 10px}
+ .hero h1{font-size:59px;padding:8px 0 23px}.hero-photo{height:270px}
+ .hero-caption{grid-template-columns:1fr;gap:16px;padding:20px 0}.hero-caption p{font-size:18px}.hero .check{margin:0 -16px;height:14px}
+ section{padding:52px 0}.intro{grid-template-columns:1fr;gap:20px}.year{display:flex;align-items:baseline;gap:10px;font-size:36px}
+ .menu-head,.specials-head{display:block}.menu-head p{margin-top:12px;max-width:none}
+ .tabs{display:grid;grid-template-columns:1fr 1fr}.tabs button{font-size:17px;padding:12px 5px}
+ .dish h3{font-size:21px}.menu-foot{align-items:flex-start;flex-direction:column}
+ .specials-head{margin-bottom:0}.specials-head p{margin:12px 0 24px}
+ .week{grid-template-columns:1fr}.day{display:grid;grid-template-columns:85px 1fr;gap:4px 12px;padding:18px;border-right:0;border-bottom:1px solid #e1d4bb}.day .name{grid-row:span 2}.day p{grid-column:2}.day.today{box-shadow:inset 5px 0 #174b35}.today-tag{grid-column:1}
+ .kitchen{grid-template-columns:1fr}.kitchen>img{height:290px}.kitchen-copy{padding:45px 24px}
+ .trays-grid{grid-template-columns:1fr}.tray{display:block}.tray img{height:230px}
+ .reviews{padding-top:0}.quote-grid,.visit-grid{grid-template-columns:1fr}.visit-grid{gap:30px}.hours{padding:23px}
+ .bottom{padding:28px 20px;flex-direction:column}.drawer{padding:28px 20px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+@media(max-width:720px){
+ .hero h1{font-size:48px}
+ .side nav{gap:14px;justify-content:space-between}
+ .side nav a{font-size:14px;letter-spacing:.01em}
+}
+</style>
+</head>
+<body>
+<aside class="side">
+ <a class="brand" href="#top">Roselli's<small>Italian Market</small></a>
+ <nav aria-label="Main navigation"><a href="#menu">The market</a><a href="#specials">Weekly specials</a><a href="#story">Our story</a><a href="#trays">Feed a crowd</a><a href="#visit">Visit us</a></nav>
+ <div class="side-bottom"><strong>Medford, New Jersey</strong>155 Church Rd<br>Open daily, 7am to 6pm<br><a href="tel:+16096918566">609 691 8566</a></div>
+</aside>
+<main id="top">
+ <section class="hero" style="padding-top:24px;padding-bottom:0">
+  <div class="hero-top"><span>Medford's Italian market</span><span>Since 1969</span></div>
+  <h1>Our recipes.<br>Your traditions.</h1>
+  <div class="hero-photo"><img src="../assets/rosellis-italian-market/lasagna.webp" alt="Roselli's layered meat and cheese lasagna served on a plate"></div>
+  <div class="hero-caption"><p>Scratch made dinners, fresh sauces, sandwiches, and all the fixings for your next family meal.</p><button class="btn red" data-inquire="Dinner order">Plan your dinner</button></div>
+  <div class="check" aria-hidden="true"></div>
+ </section>
+
+ <section class="wrap intro" id="welcome">
+  <div class="year"><small>Cooking in Medford</small>1969</div>
+  <div><h2>We do the cooking.<br>You bring everyone to the table.</h2><p>At the heart of our market is the belief that great food brings people together. Every entree is made from scratch using family recipes passed down through generations.</p></div>
+ </section>
+
+ <section class="menu" id="menu"><div class="wrap">
+  <div class="menu-head"><div><div class="label">Fresh from the counter</div><h2>What's for dinner?</h2></div><p>Take home a heat and eat dinner, stock the freezer, or finish the meal with something sweet.</p></div>
+  <div class="tabs" role="tablist" aria-label="Market menu">
+   <button class="active" role="tab" data-tab="dinners" id="tab-dinners" aria-controls="dinners" aria-selected="true">Fresh dinners</button>
+   <button role="tab" data-tab="pasta" id="tab-pasta" aria-controls="pasta" aria-selected="false" tabindex="-1">Pasta &amp; sauce</button>
+   <button role="tab" data-tab="trays-menu" id="tab-trays-menu" aria-controls="trays-menu" aria-selected="false" tabindex="-1">For sharing</button>
+   <button role="tab" data-tab="bakery" id="tab-bakery" aria-controls="bakery" aria-selected="false" tabindex="-1">Bakery &amp; dessert</button>
+  </div>
+  <div class="food-panel" id="dinners" role="tabpanel" aria-labelledby="tab-dinners">
+   <div class="food-visual"><img src="../assets/rosellis-italian-market/shells.webp" alt="Stuffed cheese shells with tomato sauce"></div>
+   <div>
+    <article class="dish"><div class="dish-head"><h3>Meat and cheese lasagna</h3><span class="price">$35.99 to $49.99</span></div><p>Layers of tender pasta, seasoned ground meat, classic marinara, and a generous helping of cheeses.</p></article>
+    <article class="dish"><div class="dish-head"><h3>Cheese shells</h3><span class="price">$32.99 to $38.99</span></div><p>Jumbo pasta shells filled with a creamy, seasoned cheese blend and topped with classic marinara.</p></article>
+    <article class="dish"><div class="dish-head"><h3>Chicken Parmigiana</h3><span class="price">$33.99 to $48.99</span></div><p>Golden breaded chicken with house-made marinara and melted mozzarella.</p></article>
+    <article class="dish"><div class="dish-head"><h3>Meatballs in sauce</h3><span class="price">$37.99 to $48.99</span></div><p>House-made meatballs gently simmered in tomato sauce with garlic and herbs.</p></article>
+   </div>
+  </div>
+  <div class="food-panel" id="pasta" role="tabpanel" aria-labelledby="tab-pasta" hidden>
+   <div class="food-visual"><img src="../assets/rosellis-italian-market/pasta.webp" alt="Freshly portioned nests of pasta"></div>
+   <div>
+    <article class="dish"><div class="dish-head"><h3>Fresh marinara sauce</h3><span class="price">$5.99 / $11.99</span></div><p>Refrigerated marinara in 16 oz or 30 oz containers.</p></article>
+    <article class="dish"><div class="dish-head"><h3>Cheese ravioli</h3><span class="price">$12.99</span></div><p>Frozen pasta to keep on hand for an easy Italian dinner.</p></article>
+    <article class="dish"><div class="dish-head"><h3>Mushroom ravioli</h3><span class="price">$16.99</span></div><p>Another option from our frozen pasta selection.</p></article>
+    <article class="dish"><div class="dish-head"><h3>Bolognese sauce</h3><span class="price">$7.99</span></div><p>A rich, hearty tomato sauce in a 16 oz jar.</p></article>
+   </div>
+  </div>
+  <div class="food-panel" id="trays-menu" role="tabpanel" aria-labelledby="tab-trays-menu" hidden>
+   <div class="food-visual"><img src="../assets/rosellis-italian-market/sandwich-trays.webp" alt="Platter of Italian sandwiches"></div>
+   <div>
+    <article class="dish"><div class="dish-head"><h3>Hoagie tray</h3><span class="price">$99.00</span></div><p>A sandwich tray for the office, game day, or a gathering with friends.</p></article>
+    <article class="dish"><div class="dish-head"><h3>Meatball sandwich kit</h3><span class="price">$75.00</span></div><p>Roselli's meatball sandwiches for sharing with a group.</p></article>
+    <article class="dish"><div class="dish-head"><h3>Vegetable lasagna</h3><span class="price">$22.99 to $48.99</span></div><p>Vegetable lasagna with marinara. Small serves 2 to 3, medium serves 4 to 6, and large serves 7 to 9.</p></article>
+   </div>
+  </div>
+  <div class="food-panel" id="bakery" role="tabpanel" aria-labelledby="tab-bakery" hidden>
+   <div class="food-visual"><img src="../assets/rosellis-italian-market/rainbow-cookies.webp" alt="Rainbow cookies stacked on a plate"></div>
+   <div>
+    <article class="dish"><div class="dish-head"><h3>Rainbow cookies</h3><span class="price">$17.99</span></div><p>Delicate almond cake layered with sweet raspberry jam and dipped in chocolate.</p></article>
+    <article class="dish"><div class="dish-head"><h3>Tiramisu</h3><span class="price">$29.99</span></div><p>Ladyfingers soaked in espresso and layered with rich mascarpone filling.</p></article>
+    <article class="dish"><div class="dish-head"><h3>Rosemary focaccia</h3><span class="price">$6.95</span></div><p>Fresh bread from Baker Street Bread Co., 8 ounces.</p></article>
+   </div>
+  </div>
+  <div class="menu-foot"><button class="btn" data-inquire="Dinner order">Make an order inquiry</button><a class="linkbtn" href="https://rosellisfood.com/collections/all">See the full market selection</a></div>
+ </div></section>
+
+ <section class="specials" id="specials"><div class="wrap">
+  <div class="specials-head"><div><div class="label">A reason to stop by all week</div><h2>Every day has its favorite.</h2></div><p>In market specials at our Church Road shop.</p></div>
+  <div class="week">
+   <article class="day" data-day="1"><span class="name">Monday</span><h3>Italian hoagie</h3><p>Italian hoagie for just $9.99, every Monday in store.</p></article>
+   <article class="day" data-day="2"><span class="name">Tuesday</span><h3>Frozen entrees</h3><p>Get 20% off select frozen entree items.</p></article>
+   <article class="day" data-day="3"><span class="name">Wednesday</span><h3>Deli deal</h3><p>Buy any sandwich and get a free soda, water, or espresso drink.</p></article>
+   <article class="day" data-day="5"><span class="name">Friday</span><h3>Sauce on us</h3><p>Free quart of fresh sauce with any purchase over $50.</p></article>
+   <article class="day" data-day="0"><span class="name">Sunday</span><h3>Sauce club</h3><p>A pint of fresh sauce, a loaf of bread, and any frozen pasta for $12. Regularly $23.</p></article>
+  </div>
+  <p class="special-note">All week long, get 10% off frozen entrees in the market.</p>
+ </div></section>
+
+ <section class="kitchen" id="story" style="padding:0">
+  <img src="../assets/rosellis-italian-market/flour.webp" alt="Hands preparing dough with flour in the kitchen">
+  <div class="kitchen-copy"><div class="label">Three generations and counting</div><h2>It started with a better pot of sauce.</h2><p>In 1969, Leo and Dolores Roselli established L.E. Roselli's Food Specialties on a former farm in Medford. With help from friends and family, they made bottled spaghetti sauces and frozen Italian entrees.</p><p>Today, the market continues that tradition with freshly made Italian favorites for Medford and the surrounding community.</p><a class="btn" href="#visit">Come down to the market</a></div>
+ </section>
+
+ <section id="trays"><div class="wrap">
+  <div class="label">Sunday dinner, office lunch, or a party</div><h2>Bring home more than dinner.</h2>
+  <div class="trays-grid">
+   <article class="tray"><img src="../assets/rosellis-italian-market/parmigiana.webp" alt="Chicken Parmigiana prepared for takeaway"><h3>Dinner, ready to heat</h3><p>Choose a fresh entree and spend less time preparing the evening meal.</p><a class="linkbtn" href="https://rosellisfood.com/collections/entrees-and-dinners">Browse dinners</a></article>
+   <article class="tray"><img src="../assets/rosellis-italian-market/sandwich-trays.webp" alt="Sandwich platter for a gathering"><h3>Trays for gatherings</h3><p>Let us know how many people you're feeding and when you need your order.</p><button class="linkbtn" data-inquire="Sandwich trays or party order">Ask about trays</button></article>
+   <article class="tray"><img src="../assets/rosellis-italian-market/ingredients.webp" alt="Overhead view of a Roselli's cooking preparation table"><h3>Delivered to you</h3><p>Delivery is available through DoorDash. Call the market if you have questions.</p><button class="linkbtn" data-inquire="Delivery question">Ask about delivery</button></article>
+  </div>
+ </div></section>
+
+ <section class="reviews wrap" aria-label="Customer reviews"><div class="quote-grid">
+  <blockquote>"The best Italian market in all of south jersey, hands down. The traditional family food has withstood the test of time!"<footer>Kenny Long</footer></blockquote>
+  <blockquote>"Roselli's food is fantastic and their location is super cute! Their coffee is also really good!"<footer>Craig Ulshafer</footer></blockquote>
+ </div></section>
+
+ <section class="visit" id="visit"><div class="wrap visit-grid">
+  <div><div class="label">See you on Church Road</div><h2>Stop in.<br>Stay for a coffee.</h2><address>Roselli's Italian Market<br>155 Church Rd<br>Medford, NJ 08055</address><a class="phone" href="tel:+16096918566">609 691 8566</a><div class="visit-actions"><button class="btn" data-inquire="General question">Send an inquiry</button><a class="btn outline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=155+Church+Rd+Medford+NJ+08055">Get directions</a></div></div>
+  <div class="hours"><h3>Market hours</h3><dl><div><dt>Every day</dt><dd>7am to 6pm</dd></div><div><dt>New Year's Eve</dt><dd>7am to 3pm</dd></div><div><dt>New Year's Day</dt><dd>Closed</dd></div></dl><p style="margin-top:22px">Dinner, bread, sauce, dessert. Pick up everything you need for the table in one stop.</p></div>
+ </div></section>
+ <footer class="bottom"><span>Roselli's Italian Market &nbsp; · &nbsp; Since 1969<br>Website concept prepared by Jed (Jedidiah Kudaisi).</span><nav aria-label="Social and original website"><a href="https://www.facebook.com/RosellisFoods/" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/rosellisitalianmarket/" target="_blank" rel="noopener">Instagram</a><a href="https://rosellisfood.com/">Original website</a></nav></footer>
+</main>
+
+<dialog id="inquiry" aria-labelledby="inquiry-title"><div class="drawer">
+ <div class="drawer-head"><h2 id="inquiry-title">What can we make for you?</h2><button class="close" type="button" aria-label="Close inquiry">×</button></div>
+ <p>Prepare an inquiry to Roselli's Italian Market. Nothing is sent until you email or call the market.</p>
+ <form id="form">
+ <label>Your name<input name="name" required autocomplete="name"></label>
+ <label>I'm interested in<select name="type"><option>Dinner order</option><option>Sandwich trays or party order</option><option>Delivery question</option><option>General question</option></select></label>
+ <label>Preferred pickup date<input type="date" name="date" required></label>
+ <label>Order details<textarea name="details" required placeholder="Dishes, quantities, or your question"></textarea></label>
+ <button class="btn red" type="submit">Prepare inquiry</button>
+ </form>
+ <div id="result" class="result" role="status" hidden></div>
+</div></dialog>
+<script>
+(()=>{
+ const tabs=[...document.querySelectorAll('[role="tab"]')];
+ function activate(t){tabs.forEach(b=>{const yes=b===t;b.classList.toggle('active',yes);b.setAttribute('aria-selected',String(yes));b.tabIndex=yes?0:-1;document.getElementById(b.dataset.tab).hidden=!yes;});}
+ tabs.forEach((t,i)=>{t.addEventListener('click',()=>activate(t));t.addEventListener('keydown',e=>{if(['ArrowRight','ArrowLeft','ArrowDown','ArrowUp'].includes(e.key)){e.preventDefault();const n=(i+(['ArrowRight','ArrowDown'].includes(e.key)?1:tabs.length-1))%tabs.length;activate(tabs[n]);tabs[n].focus();}});});
+ const weekday=new Intl.DateTimeFormat('en-US',{weekday:'short',timeZone:'America/New_York'}).format(new Date());
+ const day=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(weekday);
+ document.querySelectorAll('[data-day]').forEach(el=>{if(Number(el.dataset.day)===day){el.classList.add('today');const tag=document.createElement('span');tag.className='today-tag';tag.textContent='Today';el.appendChild(tag);}});
+ const dialog=document.getElementById('inquiry'),form=document.getElementById('form'),result=document.getElementById('result');
+ form.elements.date.min=new Date().toLocaleDateString('en-CA');
+ document.querySelectorAll('[data-inquire]').forEach(b=>b.addEventListener('click',()=>{form.reset();form.elements.type.value=b.dataset.inquire;form.hidden=false;result.hidden=true;dialog.showModal();}));
+ dialog.querySelector('.close').addEventListener('click',()=>dialog.close());
+ dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right)dialog.close();}});
+ form.addEventListener('submit',e=>{
+ e.preventDefault();const d=new FormData(form);
+ const msg=['Hello Roselli\'s,','','Name: '+d.get('name'),'Inquiry: '+d.get('type'),'Preferred date: '+d.get('date'),'Details: '+d.get('details')].join('\n');
+ result.replaceChildren();
+ const p=document.createElement('p');p.textContent='Your inquiry is ready but has not been sent.\n\n'+msg;result.appendChild(p);
+ const a=document.createElement('a');a.className='btn';a.textContent='Continue on contact page';a.href='https://rosellisfood.com/pages/contact';result.appendChild(a);
+ const call=document.createElement('a');call.href='tel:+16096918566';call.textContent='Call 609 691 8566';call.style.display='block';call.style.marginTop='14px';result.appendChild(call);
+ form.hidden=true;result.hidden=false;
+ });
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-rosellis-italian-market',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/rosellis-italian-market',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>
