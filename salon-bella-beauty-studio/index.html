@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Salon Bella Beauty Studio | Hair Color & Styling in Vineland, NJ</title>
+<meta name="description" content="Custom color, cuts, extensions, treatments and bridal styling at Salon Bella Beauty Studio in Vineland, New Jersey.">
+<link rel="icon" href="../assets/salon-bella-beauty-studio/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700&family=Sora:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--mint:#d7f5e8;--pink:#ffc5d6;--berry:#8e2454;--ink:#352331;--white:#fff;--lav:#eee6ff;--bg:#fffdfb}
+html{scroll-behavior:smooth;scroll-padding-top:15px}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.65 Sora,sans-serif}
+img{display:block;max-width:100%}a{color:inherit}button,input,select,textarea{font:inherit}button{cursor:pointer}
+h1,h2,h3{font-family:Unbounded,sans-serif;font-weight:500;letter-spacing:-.045em;line-height:1.12}
+h2{font-size:clamp(31px,3.8vw,52px)}h3{font-size:23px}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--berry);outline-offset:4px}
+.skip{position:fixed;left:-9999px;z-index:50;background:white;padding:10px}.skip:focus{left:10px;top:10px}
+.shell{max-width:1240px;margin:auto;padding:0 28px}
+.top{background:var(--mint)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:20px 28px;max-width:1240px;margin:auto;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font:600 20px/1 Unbounded,sans-serif;letter-spacing:-.04em}
+.brand img{width:48px;height:48px;border-radius:50%;object-fit:cover}
+.links{display:flex;gap:30px;align-items:center}
+.links a{text-decoration:none;font-size:14px;font-weight:500}
+.menuBtn{display:none;border:1px solid var(--ink);background:transparent;border-radius:30px;padding:9px 15px;font-size:13px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--berry);color:#fff;border:1.5px solid var(--berry);border-radius:999px;padding:13px 23px;font-size:14px;font-weight:500;text-decoration:none;line-height:1.2;transition:transform .18s,background .18s}
+.btn:hover{transform:translateY(-2px);background:#6e193f;border-color:#6e193f}
+.btn.white{background:white;color:var(--ink);border-color:white}.btn.white:hover{background:var(--lav);color:var(--ink);border-color:var(--lav)}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}.btn.line:hover{background:var(--ink);border-color:var(--ink);color:white}
+.hero{padding:38px 28px 48px;max-width:1240px;margin:auto}
+.heroGrid{display:grid;grid-template-columns:1fr 1.65fr 1fr;gap:18px;align-items:center}
+.heroCenter{text-align:center;padding:25px 6px;order:0}
+.tag{display:inline-block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:7px 13px;border-radius:100px;background:#fff}
+.hero h1{font-size:clamp(43px,5.5vw,76px);line-height:1.01;letter-spacing:-.065em;margin:23px 0 22px;color:var(--berry)}
+.hero p{max-width:440px;margin:0 auto 28px;font-size:16px}
+.heroActions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.sidePhoto{position:relative;height:510px;border-radius:250px 250px 24px 24px;overflow:hidden}
+.sidePhoto img{width:100%;height:100%;object-fit:cover}
+.sidePhoto.first{transform:translateY(0);border-radius:24px 24px 250px 250px}
+.sidePhoto span{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:white;padding:8px 15px;border-radius:100px;white-space:nowrap;font-size:12px;font-weight:500}
+.marquee{background:var(--berry);color:#fff;padding:18px 20px;display:flex;justify-content:center;gap:18px 40px;flex-wrap:wrap;font:400 18px/1.3 Unbounded,sans-serif;letter-spacing:-.03em}
+.marquee i{color:var(--mint);font-style:normal}
+section.pad{padding:90px 0}
+.services{display:grid;grid-template-columns:300px minmax(0,1fr);gap:52px}
+.serviceIntro .tag{background:var(--pink);margin-bottom:20px}
+.serviceIntro>p{margin:20px 0 30px}
+.tabs{display:flex;flex-direction:column;gap:9px}
+.tabs button{text-align:left;border:1.5px solid #e5dce2;background:transparent;color:var(--ink);padding:14px 20px;border-radius:16px;font-weight:500;font-size:14px;display:flex;justify-content:space-between;align-items:center}
+.tabs button:after{content:"\2192"}
+.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:white}
+.panel{background:#f7f3ef;border-radius:30px;padding:38px}
+.panelHead{display:flex;gap:25px;align-items:center;margin-bottom:28px}
+.panelHead img{width:125px;height:145px;object-fit:cover;border-radius:70px 70px 16px 16px;flex:none}
+.panelHead p{font-size:14px;margin-top:10px}
+.items{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}
+.item{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid #dfd5d2;padding:15px 0;font-size:14px}
+.item strong{font-weight:600;color:var(--berry);white-space:nowrap}
+.group{font:500 15px/1.3 Unbounded,sans-serif;grid-column:1/-1;margin:24px 0 5px;letter-spacing:-.02em}
+.group:first-child{margin-top:0}
+.panelFoot{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:28px}
+.panelFoot p{font-size:12px;max-width:340px}
+.gallerySection{background:var(--lav);padding:90px 0}
+.galleryGrid{display:grid;grid-template-columns:1.15fr .85fr;gap:42px;align-items:center}
+.viewer{position:relative;background:#fff;border-radius:32px;padding:12px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.viewer img{width:100%;height:450px;object-fit:cover;border-radius:23px}
+.viewer img:first-child{object-position:center}
+.galleryCopy .tag{margin-bottom:20px}
+.galleryCopy>p{margin:22px 0 28px}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.thumbs button{display:flex;align-items:center;gap:12px;padding:8px;border:2px solid transparent;border-radius:18px;background:#fff;text-align:left;font-size:12px;color:var(--ink);font-weight:500}
+.thumbs button[aria-pressed=true]{border-color:var(--berry)}
+.thumbs img{width:46px;height:56px;object-fit:cover;border-radius:10px;flex:none}
+.teamTitle{text-align:center;max-width:750px;margin:0 auto 42px}
+.teamTitle p{margin-top:18px}
+.team{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.owners{grid-column:1/-1;display:grid;grid-template-columns:1.15fr 1fr;background:var(--mint);border-radius:30px;overflow:hidden}
+.owners>img{width:100%;height:100%;min-height:360px;object-fit:cover}
+.ownerCopy{padding:40px}
+.ownerCopy blockquote{font:400 27px/1.3 Unbounded,sans-serif;letter-spacing:-.04em;margin:0 0 24px}
+.person{border-bottom:1px solid #e8ddd9;padding:22px 0;display:grid;grid-template-columns:1fr;gap:6px}
+.person:nth-child(2),.person:nth-child(3){border-top:0}
+.person .role{font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:var(--berry);font-weight:600}
+.person p{font-size:14px}
+.bridal{padding:0 28px 90px;max-width:1240px;margin:auto}
+.bridalBox{background:var(--pink);border-radius:36px;padding:55px 50px;text-align:center;position:relative;overflow:hidden}
+.bridalBox h2{font-size:clamp(34px,5vw,66px);max-width:850px;margin:0 auto 20px;color:#702044}
+.bridalBox p{max-width:620px;margin:0 auto 28px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:900px;margin:34px auto 0;text-align:left}
+.steps div{background:rgba(255,255,255,.6);padding:23px;border-radius:20px}
+.steps b{display:block;font:500 17px/1.3 Unbounded,sans-serif;margin-bottom:9px;letter-spacing:-.03em}
+.steps p{font-size:13px;margin:0}
+.space{padding-bottom:90px}
+.spaceHead{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px}
+.spaceHead p{max-width:400px;font-size:14px}
+.spaceGrid{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:210px 210px;gap:14px}
+.spaceGrid img{width:100%;height:100%;object-fit:cover;border-radius:22px}
+.spaceGrid img:first-child{grid-column:span 2;grid-row:span 2}
+.visit{background:#f7f3ef;padding:80px 0}
+.visitTop{display:flex;justify-content:space-between;align-items:center;gap:30px;margin-bottom:38px}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.day{background:#fff;border-radius:18px;padding:20px 8px;text-align:center;font-size:13px}
+.day strong{display:block;font:500 17px/1.2 Unbounded,sans-serif;margin-bottom:12px;letter-spacing:-.03em}
+.day.closed{background:transparent;border:1px dashed #cdbfc4}
+.contactGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+.contactGrid h3{font-size:17px;margin-bottom:10px}
+address{font-style:normal}
+.policy{margin-top:30px;padding-top:24px;border-top:1px solid #dfd4d0;font-size:13px;display:flex;justify-content:space-between;gap:30px}
+footer{padding:30px 28px;max-width:1240px;margin:auto;display:flex;justify-content:space-between;gap:20px;font-size:12px;flex-wrap:wrap}
+footer nav{display:flex;gap:20px}
+dialog{width:min(600px,calc(100% - 28px));max-height:calc(100dvh - 28px);border:0;border-radius:28px;padding:32px;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(53,35,49,.6)}
+.dh{display:flex;justify-content:space-between;gap:15px;align-items:start;margin-bottom:16px}
+.close{border:0;background:var(--lav);width:40px;height:40px;border-radius:50%;font-size:25px;flex:none;line-height:1;color:var(--ink)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:22px}
+label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500}
+.full{grid-column:1/-1}
+input,select,textarea{width:100%;border:1px solid #d6c7cf;border-radius:12px;padding:11px;background:#fff;color:var(--ink);font-size:14px}
+.official{font-size:13px;margin-top:18px;text-align:center}
+#result{margin-top:20px;background:var(--mint);padding:18px;border-radius:16px;overflow-wrap:anywhere}
+#result pre{white-space:pre-wrap;font:inherit;font-size:13px;margin:10px 0 15px}
+@media(max-width:1000px){
+.links{gap:16px}.brand{font-size:17px}
+.heroGrid{grid-template-columns:1fr 1fr}
+.heroCenter{grid-column:1/-1;grid-row:1}
+.sidePhoto{height:340px;grid-row:2}
+.services{grid-template-columns:1fr;gap:28px}
+.tabs{flex-direction:row;flex-wrap:wrap}
+.tabs button{padding:10px 15px;border-radius:100px}.tabs button:after{display:none}
+.thumbs{grid-template-columns:1fr 1fr 1fr}.thumbs button{flex-direction:column;text-align:center}
+.galleryGrid{grid-template-columns:1fr}
+.viewer{max-width:100%}
+}
+@media(max-width:650px){
+body{font-size:15px}
+.shell{padding:0 16px}
+.nav{padding:14px 16px;flex-wrap:wrap;gap:12px}
+.brand{font-size:18px}.brand img{width:40px;height:40px}
+.nav>.btn{margin-left:auto;padding:10px 14px;font-size:12px}
+.menuBtn{display:block}
+.links{display:none;width:100%;flex-direction:column;align-items:stretch;gap:0;padding-top:5px}
+.links.open{display:flex}.links a{padding:10px 0;border-top:1px solid #b9dfcf}
+.hero{padding:22px 16px 28px}
+.heroCenter{padding:0}
+.hero h1{font-size:49px;margin:17px 0}
+.hero p{font-size:14px;margin-bottom:22px}
+.heroActions{gap:8px}.heroActions .btn{padding:12px 15px;font-size:12px}
+.heroGrid{gap:12px}
+.sidePhoto{height:250px;border-radius:140px 140px 16px 16px}
+.sidePhoto.first{border-radius:16px 16px 140px 140px}
+.sidePhoto span{bottom:12px;font-size:10px;padding:6px 10px}
+.sidePhoto.first span{bottom:auto;top:12px}
+.marquee{font-size:12px;gap:9px 16px;padding:14px 12px}
+section.pad{padding:56px 0}
+.panel{padding:22px 17px;border-radius:23px}
+.panelHead{gap:15px}.panelHead img{width:85px;height:110px}
+.panelHead h3{font-size:22px}
+.items{grid-template-columns:1fr}
+.item{padding:12px 0}
+.panelFoot{flex-direction:column;align-items:flex-start}
+.gallerySection{padding:56px 0}
+.galleryGrid{gap:25px}
+.viewer{padding:8px;gap:8px;border-radius:24px}
+.viewer img{height:260px;border-radius:16px}
+.thumbs button{padding:8px 5px;gap:6px;font-size:11px}
+.owners{grid-template-columns:1fr}.owners>img{min-height:0;height:240px;object-position:center 30%}
+.ownerCopy{padding:25px 22px}
+.ownerCopy blockquote{font-size:23px}
+.team{grid-template-columns:1fr;gap:0}
+.person{padding:19px 2px}
+.bridal{padding:0 16px 56px}.bridalBox{padding:34px 20px;border-radius:26px}
+.steps{grid-template-columns:1fr;gap:9px}.steps div{padding:17px}
+.space{padding-bottom:56px}.spaceHead{display:block}.spaceHead p{margin-top:14px}
+.spaceGrid{grid-template-columns:1fr 1fr;grid-template-rows:130px 130px 130px;gap:8px}
+.spaceGrid img:first-child{grid-column:span 2;grid-row:span 2}
+.spaceGrid img:last-child{display:none}
+.visit{padding:56px 0}.visitTop{display:block;margin-bottom:25px}.visitTop>.btn{margin-top:22px}
+.week{grid-template-columns:1fr;gap:0;background:white;border-radius:18px;padding:5px 16px}
+.day{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #eee5e0;border-radius:0;background:none}
+.day:last-child{border:0}.day.closed{border:0;border-bottom:1px solid #eee5e0}
+.day strong{font-size:14px;margin:0}
+.contactGrid{grid-template-columns:1fr;gap:22px}
+.policy{display:block}.policy p+p{margin-top:12px}
+footer{padding:25px 16px}
+dialog{padding:23px 18px;border-radius:22px}
+dialog h2{font-size:29px}
+form{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.ownerStatement{font:400 27px/1.3 Unbounded,sans-serif;letter-spacing:-.04em;margin:20px 0 24px}
+@media(max-width:650px){.ownerStatement{font-size:23px}.marquee i{display:none}}
+</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<div class="top">
+<header class="nav">
+<a class="brand" href="#main"><img src="../assets/salon-bella-beauty-studio/logo.webp" alt="">Salon Bella</a>
+<button class="menuBtn" aria-expanded="false" aria-controls="links">Menu</button>
+<nav class="links" id="links" aria-label="Main"><a href="#services">Services</a><a href="#work">Our work</a><a href="#team">Team</a><a href="#bridal">Bridal</a><a href="#visit">Visit</a></nav>
+<button class="btn" data-open>Book a visit</button>
+</header>
+<div class="hero" id="main">
+<div class="heroGrid">
+<figure class="sidePhoto first"><img src="../assets/salon-bella-beauty-studio/pink.webp" alt="Short pink bob hairstyle at Salon Bella"><span>Make it yours</span></figure>
+<div class="heroCenter"><span class="tag">Hair salon in Vineland, NJ</span><h1>A little bold.<br>A lot of you.</h1><p>Custom color, beautiful blondes, cuts and extensions, made around the way you want to feel.</p><div class="heroActions"><button class="btn" data-open>Request an appointment</button><a class="btn white" href="#services">See services</a></div></div>
+<figure class="sidePhoto"><img src="../assets/salon-bella-beauty-studio/blonde-curls.webp" alt="Blonde dimensional hair styled in soft waves"><span>Color &amp; blonding</span></figure>
+</div>
+</div>
+</div>
+<div class="marquee" aria-label="Salon specialties"><span>Color</span><i>&#10022;</i><span>Cuts</span><i>&#10022;</i><span>Extensions</span><i>&#10022;</i><span>Treatments</span><i>&#10022;</i><span>Bridal</span></div>
+<main>
+<section class="pad" id="services"><div class="shell services">
+<div class="serviceIntro"><span class="tag">The service menu</span><h2>Find your next hair day.</h2><p>Choose a category to see services and prices. Not sure what to choose? Start with a consultation.</p>
+<div class="tabs" role="tablist" aria-label="Salon services">
+<button role="tab" id="ts0" data-tab="s0" aria-controls="s0" aria-selected="true">Cuts &amp; styling</button>
+<button role="tab" id="ts1" data-tab="s1" aria-controls="s1" aria-selected="false" tabindex="-1">Color &amp; blonding</button>
+<button role="tab" id="ts2" data-tab="s2" aria-controls="s2" aria-selected="false" tabindex="-1">Treatments &amp; texture</button>
+<button role="tab" id="ts3" data-tab="s3" aria-controls="s3" aria-selected="false" tabindex="-1">Extensions &amp; waxing</button>
+</div></div>
+<div>
+<div class="panel" id="s0" role="tabpanel" aria-labelledby="ts0">
+<div class="panelHead"><img src="../assets/salon-bella-beauty-studio/bob.webp" alt="Wavy bob haircut"><div><h3>Cuts &amp; styling</h3><p>Everyday cuts, smooth finishes and styling for the moments you'll remember.</p></div></div>
+<div class="items">
+<h4 class="group">Women</h4>
+<div class="item"><span>Wash &amp; Cut</span><strong>$32+</strong></div>
+<div class="item"><span>Wash, Cut &amp; Style</span><strong>$52+</strong></div>
+<div class="item"><span>Dry Cut</span><strong>$32+</strong></div>
+<div class="item"><span>Wash &amp; Style</span><strong>$38+</strong></div>
+<div class="item"><span>Children's Haircut (under 10)</span><strong>$27+</strong></div>
+<div class="item"><span>Children's Wash, Cut &amp; Style</span><strong>$37+</strong></div>
+<div class="item"><span>Thermal Style</span><strong>$50+</strong></div>
+<div class="item"><span>Formal Styling</span><strong>$88+</strong></div>
+<div class="item"><span>Bridal</span><strong>$120+</strong></div>
+<h4 class="group">Men</h4>
+<div class="item"><span>Wash, Cut &amp; Style</span><strong>$30</strong></div>
+<div class="item"><span>Dry Cut</span><strong>$25</strong></div>
+<div class="item"><span>Beard Trim</span><strong>$10</strong></div>
+</div>
+<div class="panelFoot"><p>All prices shown are starting prices. Consultation may be required.</p><button class="btn" data-open data-choice="Cuts &amp; styling">Request styling</button></div>
+</div>
+<div class="panel" id="s1" role="tabpanel" aria-labelledby="ts1" hidden>
+<div class="panelHead"><img src="../assets/salon-bella-beauty-studio/honey.webp" alt="Honey blonde hair with soft dimension"><div><h3>Color &amp; blonding</h3><p>Customized blonding, balayage and color, guided by a team that continues to learn and train.</p></div></div>
+<div class="items">
+<h4 class="group">Color</h4>
+<div class="item"><span>Root Touch Up</span><strong>$58+</strong></div><div class="item"><span>All-Over Color</span><strong>$85+</strong></div>
+<div class="item"><span>Gloss / Toner</span><strong>$35+</strong></div><div class="item"><span>Root Smudge</span><strong>$45+</strong></div>
+<div class="item"><span>Express Touch Up</span><strong>$38+</strong></div>
+<h4 class="group">Blonding &amp; dimension</h4>
+<div class="item"><span>Full Highlight</span><strong>$125+</strong></div><div class="item"><span>Partial Highlight</span><strong>$90+</strong></div>
+<div class="item"><span>Balayage</span><strong>$130+</strong></div><div class="item"><span>Face Framing Highlight</span><strong>$75+</strong></div>
+<div class="item"><span>Toner / Glaze</span><strong>$35+</strong></div>
+</div>
+<div class="panelFoot"><p>All prices shown are starting prices. Consultation may be required.</p><button class="btn" data-open data-choice="Color &amp; blonding">Request color</button></div>
+</div>
+<div class="panel" id="s2" role="tabpanel" aria-labelledby="ts2" hidden>
+<div class="panelHead"><img src="../assets/salon-bella-beauty-studio/waves.webp" alt="Long brown hair with smooth waves"><div><h3>Treatments &amp; texture</h3><p>Keratin, Olaplex, Malibu, chlorine removal and other treatments for healthier-looking hair.</p></div></div>
+<div class="items">
+<h4 class="group">Texture</h4>
+<div class="item"><span>Lasio Keratin Treatment</span><strong>$300+</strong></div><div class="item"><span>Wella Smooth Filler</span><strong>$300+</strong></div>
+<div class="item"><span>Perm (Partial)</span><strong>$70+</strong></div><div class="item"><span>Perm (Full)</span><strong>$100+</strong></div>
+<div class="item"><span>Spiral</span><strong>$130+</strong></div>
+<h4 class="group">Treatments</h4>
+<div class="item"><span>Malibu Treatment</span><strong>$30</strong></div><div class="item"><span>Olaplex Treatment</span><strong>$40</strong></div>
+<div class="item"><span>Olaplex Add-on</span><strong>$20</strong></div><div class="item"><span>Mask Add-on</span><strong>$10</strong></div>
+</div>
+<div class="panelFoot"><p>All prices shown are starting prices. Consultation may be required.</p><button class="btn" data-open data-choice="Treatments &amp; texture">Request a treatment</button></div>
+</div>
+<div class="panel" id="s3" role="tabpanel" aria-labelledby="ts3" hidden>
+<div class="panelHead"><img src="../assets/salon-bella-beauty-studio/long-brunette.webp" alt="Long dark hair styled in loose curls"><div><h3>Extensions &amp; waxing</h3><p>Extensions begin with a consultation. We also offer eyebrow shaping and lip and chin waxing.</p></div></div>
+<div class="items">
+<h4 class="group">Extensions</h4>
+<div class="item"><span>Keratin Fusion</span><strong>Consultation</strong></div><div class="item"><span>Hand-tied</span><strong>Consultation</strong></div>
+<div class="item"><span>I-Tip</span><strong>Consultation</strong></div><div class="item"><span>Tape-Ins</span><strong>Consultation</strong></div>
+<h4 class="group">Facial waxing</h4>
+<div class="item"><span>Eyebrow Shaping</span><strong>$15</strong></div><div class="item"><span>Lip Wax</span><strong>$9</strong></div><div class="item"><span>Chin Wax</span><strong>$12</strong></div>
+</div>
+<div class="panelFoot"><p>All prices shown are starting prices. Consultation may be required.</p><button class="btn" data-open data-choice="Extensions &amp; waxing">Request a consultation</button></div>
+</div>
+</div>
+</div></section>
+
+<section class="gallerySection" id="work"><div class="shell galleryGrid">
+<div class="viewer" aria-live="polite"><img id="view1" src="../assets/salon-bella-beauty-studio/waves.webp" alt="Dimensional brown waves" loading="lazy"><img id="view2" src="../assets/salon-bella-beauty-studio/bob.webp" alt="Textured shorter haircut" loading="lazy"></div>
+<div class="galleryCopy"><span class="tag">From our chairs</span><h2>Good hair looks different on everyone.</h2><p>Explore a few looks from the salon, then bring your favorite ideas to your consultation.</p>
+<div class="thumbs" aria-label="Choose hair gallery">
+<button aria-pressed="true" data-a="waves" data-b="bob" data-aa="Dimensional brown waves" data-bb="Textured shorter haircut"><img src="../assets/salon-bella-beauty-studio/waves.webp" alt="" loading="lazy">Rich &amp; dimensional</button>
+<button aria-pressed="false" data-a="blonde-curls" data-b="honey" data-aa="Blonde curls" data-bb="Honey blonde hair"><img src="../assets/salon-bella-beauty-studio/blonde-curls.webp" alt="" loading="lazy">Bright blondes</button>
+<button aria-pressed="false" data-a="pink" data-b="long-brunette" data-aa="Pink bob" data-bb="Long brunette curls"><img src="../assets/salon-bella-beauty-studio/pink.webp" alt="" loading="lazy">A change of pace</button>
+</div>
+<p><a href="https://www.salonbellabeautystudio.com/portfolio" style="font-weight:600">View the full Salon Bella portfolio</a></p>
+</div></div></section>
+
+<section class="pad" id="team"><div class="shell">
+<div class="teamTitle"><h2>Meet the people behind the chair.</h2><p>An educated, experienced team that listens first and keeps learning.</p></div>
+<div class="team">
+<div class="owners"><img src="../assets/salon-bella-beauty-studio/team.webp" alt="The Salon Bella Beauty Studio team" loading="lazy"><div class="ownerCopy"><span class="tag">Your stylists</span><div class="ownerStatement">Color, cuts and care, chosen for you.</div><p style="font-size:14px">Co-owners Ashley Adams Dastolfo and Frankie Crisafulli work alongside a team specializing in color, cutting, styling and extensions.</p></div></div>
+<article class="person"><span class="role">Co-owner / Stylist / Wella Brand Educator</span><h3>Ashley Adams Dastolfo</h3><p>Styling hair in Vineland since 2005, Ashley specializes in color correction, gray blending, highlights, cuts and updos.</p><p><strong>Tuesdays, Wednesdays, Fridays &amp; Saturdays</strong></p></article>
+<article class="person"><span class="role">Co-owner / Stylist</span><h3>Frankie Crisafulli</h3><p>Frankie focuses on advanced color techniques, including balayage and baby lights, as well as extensions, formal styling and cuts.</p><p><strong>Wednesday through Saturday</strong></p></article>
+<article class="person"><span class="role">Stylist</span><h3>Bonnie Bernardi</h3><p>Bonnie offers color services, fashion colors, keratin and smoothing treatments, perms, extensions, facial waxing and haircuts.</p><p><strong>Tuesdays, Thursdays, Fridays &amp; Saturdays</strong></p></article>
+<article class="person"><span class="role">Stylist</span><h3>Diana Juarez</h3><p>Diana brings a personalized approach to both bold transformations and simple refreshes, helping each client relax in the chair.</p></article>
+<article class="person"><span class="role">Stylist</span><h3>Jenny Shanava</h3><p>Jenny specializes in women's haircuts and enjoys colors from subtle highlights to bold changes. She also speaks Romanian, Ukrainian and Russian.</p></article>
+<article class="person"><span class="role">Stylist</span><h3>Caitlyn Riddle</h3><p>Caitlyn specializes in precision cuts for men and women, customized color and hair extensions.</p></article>
+</div></div></section>
+
+<section class="bridal" id="bridal"><div class="bridalBox">
+<h2>Bring your whole wedding party.</h2>
+<p>Celebrate your wedding or special occasion at Salon Bella. Gather your bridal party for a relaxed, fun morning or afternoon together.</p>
+<button class="btn" data-open data-choice="Bridal or special occasion">Plan a bridal visit</button>
+<div class="steps"><div><b>Bring your people</b><p>Bridal and special occasion styling for you and your group.</p></div><div><b>Bring your own beverage</b><p>The salon welcomes bridal parties to make the occasion their own.</p></div><div><b>Give someone a salon day</b><p><a href="https://www.salonbellabeautystudio.com/" style="font-weight:600">Salon Bella gift cards</a> are another way to share the experience.</p></div></div>
+</div></section>
+
+<section class="shell space"><div class="spaceHead"><h2>Come in.<br>Make yourself at home.</h2><p>Take a look around Salon Bella on East Landis Avenue in Vineland.</p></div>
+<div class="spaceGrid"><img src="../assets/salon-bella-beauty-studio/styling-floor.webp" alt="Salon Bella styling stations" loading="lazy"><img src="../assets/salon-bella-beauty-studio/waiting.webp" alt="Waiting area with wicker chairs" loading="lazy"><img src="../assets/salon-bella-beauty-studio/flower-wall.webp" alt="Floral wall with Salon Bella sign" loading="lazy"><img src="../assets/salon-bella-beauty-studio/wash.webp" alt="Hair washing stations" loading="lazy"><img src="../assets/salon-bella-beauty-studio/product-bar.webp" alt="Hair product bar" loading="lazy"></div></section>
+
+<section class="visit" id="visit"><div class="shell">
+<div class="visitTop"><div><span class="tag" style="margin-bottom:16px">Visit Salon Bella</span><h2>See you in the salon.</h2></div><button class="btn" data-open>Request a consultation</button></div>
+<div class="week">
+<div class="day closed"><strong>Mon</strong>Closed</div>
+<div class="day"><strong>Tue</strong>10am to 8pm</div>
+<div class="day"><strong>Wed</strong>10am to 8pm</div>
+<div class="day"><strong>Thu</strong>10am to 7pm</div>
+<div class="day"><strong>Fri</strong>9am to 4pm</div>
+<div class="day"><strong>Sat</strong>8am to 3pm</div>
+<div class="day closed"><strong>Sun</strong>Closed</div>
+</div>
+<div class="contactGrid">
+<div><h3>Address</h3><address>3722 E. Landis Avenue, Suite C<br>Vineland, NJ 08361<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Salon+Bella+3722+E+Landis+Avenue+Vineland+NJ">Get directions</a></address></div>
+<div><h3>Call or text</h3><p><a href="tel:+18568390624">Call (856) 839-0624</a><br><a href="sms:+16098054858">Text (609) 805-4858</a></p></div>
+<div><h3>Email</h3><p><a href="mailto:salonbellabeauty27@gmail.com">salonbellabeauty27@gmail.com</a></p></div>
+</div>
+<div class="policy"><p>Please cancel at least 24 hours before your appointment.</p><p>If you arrive more than 10 minutes late, the salon may need to reschedule your appointment.</p></div>
+</div></section>
+</main>
+<footer><p>Salon Bella Beauty Studio &middot; Website concept designed by Jed Kudaisi.</p><nav aria-label="Social links"><a href="https://www.instagram.com/salonbellabeautystudio">Instagram</a><a href="https://www.facebook.com/salonbellabeautystudio">Facebook</a></nav></footer>
+<dialog id="booking" aria-labelledby="bh">
+<div class="dh"><h2 id="bh">Let's plan your visit.</h2><button class="close" aria-label="Close booking request">&#215;</button></div>
+<p>Share your preferences to prepare an appointment request. The salon will need to confirm your appointment.</p>
+<form id="form">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Phone<input name="phone" type="tel" required autocomplete="tel"></label>
+<label class="full">Service<select name="service"><option>Cuts &amp; styling</option><option>Color &amp; blonding</option><option>Treatments &amp; texture</option><option>Extensions &amp; waxing</option><option>Bridal or special occasion</option><option>Consultation</option></select></label>
+<label>Preferred stylist<select name="stylist"><option>No preference</option><option>Ashley</option><option>Frankie</option><option>Bonnie</option><option>Diana</option><option>Jenny</option><option>Caitlyn</option></select></label>
+<label>Preferred date<input name="date" type="date"></label>
+<label class="full">Notes (optional)<textarea name="notes" rows="3"></textarea></label>
+<button class="btn full" type="submit">Prepare request</button>
+</form>
+<div id="result" role="status" hidden></div>
+<p class="official"><a href="https://booking.mangomint.com/salonbellabeautystudio">Or open Salon Bella's online booking</a></p>
+</dialog>
+<script>
+(function(){
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function activate(t,focus){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',String(on));x.tabIndex=on?0:-1;document.getElementById(x.dataset.tab).hidden=!on;});if(focus)t.focus();}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>activate(t));t.addEventListener('keydown',e=>{let n=null;if(e.key==='ArrowRight'||e.key==='ArrowDown')n=(i+1)%tabs.length;if(e.key==='ArrowLeft'||e.key==='ArrowUp')n=(i+tabs.length-1)%tabs.length;if(n!==null){e.preventDefault();activate(tabs[n],true);}});});
+const menu=document.querySelector('.menuBtn'),links=document.getElementById('links');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+document.querySelectorAll('[data-a]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-a]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));const a=document.getElementById('view1'),c=document.getElementById('view2');a.src='../assets/salon-bella-beauty-studio/'+b.dataset.a+'.webp';c.src='../assets/salon-bella-beauty-studio/'+b.dataset.b+'.webp';a.alt=b.dataset.aa;c.alt=b.dataset.bb;}));
+const dlg=document.getElementById('booking'),form=document.getElementById('form'),result=document.getElementById('result');
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.choice)form.elements.service.value=b.dataset.choice;result.hidden=true;dlg.showModal();}));
+dlg.querySelector('.close').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+form.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(form);const date=f.get('date');if(date){const day=new Date(date+'T12:00:00').getDay();if(day===0||day===1){form.elements.date.setCustomValidity('Salon Bella is closed on Sundays and Mondays. Please choose Tuesday through Saturday.');form.elements.date.reportValidity();return;}}const body='Hello Salon Bella,\n\nName: '+f.get('name')+'\nPhone: '+f.get('phone')+'\nService: '+f.get('service')+'\nStylist: '+f.get('stylist')+(date?'\nPreferred date: '+date:'')+(f.get('notes')?'\nNotes: '+f.get('notes'):'');result.replaceChildren();const s=document.createElement('strong');s.textContent='Your request is ready. It has not been sent.';const p=document.createElement('pre');p.textContent=body;const a=document.createElement('a');a.className='btn';a.href='mailto:salonbellabeauty27@gmail.com?subject='+encodeURIComponent('Appointment request')+'&body='+encodeURIComponent(body);a.textContent='Open in your email app';result.append(s,p,a);result.hidden=false;result.scrollIntoView({block:'nearest'});});
+form.elements.date.addEventListener('input',()=>form.elements.date.setCustomValidity(''));
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-salon-bella-beauty-studio',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/salon-bella-beauty-studio',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>
