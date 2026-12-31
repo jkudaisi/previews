@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Richardson's Flowers | Flowers and words for life's occasions</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Local florist in Medford, New Jersey, delivering flowers and gifts throughout South Jersey.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Petrona:ital,wght@0,400;0,500;1,400&family=Schibsted+Grotesk:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../assets/richardsons-flowers/pink.webp">
+<style>
+:root{--blue:#243c91;--sky:#c7d4fa;--ivory:#fffdf5;--coral:#ef8068;--butter:#f6e6a8;--ink:#222642;--line:#dcdde6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:15px}
+body{font-family:"Schibsted Grotesk",sans-serif;background:var(--ivory);color:var(--ink);font-size:17px;line-height:1.6;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}button,input,select,textarea{font:inherit}button{cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid #d65338;outline-offset:3px}
+h1,h2,h3{font-family:Petrona,serif;font-weight:400;line-height:1.05;letter-spacing:-.035em}
+h1{font-size:clamp(62px,8.4vw,118px);letter-spacing:-.055em;line-height:.96}
+h2{font-size:clamp(42px,5.3vw,73px)}
+.wrap{width:min(1180px,calc(100% - 64px));margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 23px;border-radius:6px;border:1px solid var(--blue);background:var(--blue);color:#fff;text-decoration:none;font-size:15px;font-weight:600;line-height:1.2;transition:transform .25s,background .25s}
+.btn:hover{transform:translateY(-2px);background:#172c70}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}.btn.ghost:hover{background:#ffffff40}
+.btn.coral{background:var(--coral);border-color:var(--coral);color:#222642}.btn.coral:hover{background:#f49a85}
+.label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+header{background:var(--ivory);position:relative;z-index:20;padding-top:env(safe-area-inset-top)}
+.head{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px;min-height:100px}
+.head .left{font-size:13px;line-height:1.5}.head .right{text-align:right;font-size:14px}
+.logo img{width:205px;height:76px;object-fit:contain;mix-blend-mode:multiply}
+.phone{display:inline-flex;min-height:44px;align-items:center;text-decoration:none;font-weight:600}
+.dock{position:fixed;z-index:50;bottom:calc(16px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;gap:3px;padding:6px;background:var(--ink);border-radius:99px;box-shadow:0 10px 35px #22264235;max-width:calc(100% - 20px)}
+.dock a{color:white;text-decoration:none;min-height:44px;padding:0 20px;display:flex;align-items:center;justify-content:center;border-radius:99px;font-size:14px;font-weight:500;white-space:nowrap;transition:background .2s}
+.dock a:hover,.dock a.active{background:#46508a}
+.letter{height:310vh;position:relative;background:var(--sky)}
+.letterStage{position:sticky;top:0;height:100svh;min-height:620px;overflow:hidden;text-align:center;padding-top:40px}
+.letterTitle{position:relative;z-index:5;padding:0 16px}
+.letterTitle h1{margin:10px 0 12px;color:var(--blue)}
+.letterTitle h1 em{font-style:italic}
+.letterSub{max-width:560px;margin:auto;font-size:17px}
+.envelopeScene{position:absolute;left:50%;top:43%;width:560px;height:350px;transform:translateX(-50%);perspective:1200px}
+.back{position:absolute;inset:65px 0 0;background:#31489e;border-radius:8px 8px 12px 12px;box-shadow:0 30px 60px #243c9130}
+.flap{position:absolute;left:0;top:65px;width:100%;height:190px;background:#8fa3e9;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;z-index:5;transform:rotateX(0deg)}
+.bouquet{position:absolute;width:76%;height:225px;left:12%;top:115px;z-index:2;border-radius:48% 48% 8px 8px;overflow:hidden;border:9px solid var(--ivory);transform:translateY(0)}
+.bouquet img{width:100%;height:100%;object-fit:cover}
+.front{position:absolute;inset:65px 0 0;z-index:4;background:linear-gradient(35deg,#fff8e8 49.5%,#f5edda 50%);clip-path:polygon(0 0,50% 48%,100% 0,100% 100%,0 100%);border-radius:0 0 12px 12px}
+.front:after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,transparent 49%,#eee3ce 50% 51%,transparent 52%),linear-gradient(25deg,#fffaf0 0 49%,transparent 49%);pointer-events:none}
+.address{position:absolute;z-index:6;left:0;right:0;bottom:35px;font:500 34px/1 Caveat,cursive;color:var(--blue);pointer-events:none}
+.seal{position:absolute;left:50%;top:220px;width:66px;height:66px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f3a08a,#df7058 65%,#c95d47);z-index:7;transform:translateX(-50%);display:grid;place-items:center;color:#fff4e8;font:italic 30px Petrona,serif;border:4px solid #e77c64;box-shadow:0 3px 8px #243c9130}
+.caption{position:absolute;right:6%;top:58%;width:230px;text-align:left;z-index:8}
+.caption h2{font-size:34px;margin:8px 0 10px}
+.caption p{font-size:15px}
+.heroQuick{position:absolute;left:5%;top:55%;width:245px;text-align:left;z-index:8;background:#fffdf5;padding:22px;border-radius:12px;box-shadow:0 12px 30px #243c9115}
+.heroQuick h2{font:600 18px/1.3 "Schibsted Grotesk",sans-serif;letter-spacing:0;margin-bottom:12px}
+.heroQuick select{margin-bottom:10px}
+.heroQuick p{font-size:13px;line-height:1.45}
+.scrollHint{position:absolute;bottom:80px;left:50%;transform:translateX(-50%);font-size:12px;letter-spacing:.1em;text-transform:uppercase;z-index:8;white-space:nowrap}
+.petal{position:absolute;width:18px;height:30px;border-radius:90% 0 90% 0;background:#ef8068;opacity:.7;z-index:1;pointer-events:none}
+select,input,textarea{width:100%;min-height:46px;border:1px solid #c5c6d6;border-radius:6px;background:white;padding:10px 12px;color:var(--ink);font-size:16px}
+.section{padding:110px 0}
+.collectionHead{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:35px}
+.collectionHead p{max-width:440px;justify-self:end}
+.tabs{display:flex;gap:0;border-bottom:1px solid var(--line);margin-bottom:30px}
+.tab{background:none;border:0;border-bottom:3px solid transparent;padding:14px 28px;min-height:50px;font-size:16px;font-weight:500;margin-bottom:-1px}
+.tab[aria-selected=true]{border-color:var(--blue);color:var(--blue);font-weight:700}
+.panel{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.panel[hidden]{display:none}
+.product{min-width:0}
+.product .pic{position:relative;display:block;background:#f0f1f5;overflow:hidden;border-radius:150px 150px 8px 8px;aspect-ratio:.8}
+.product:nth-child(2) .pic{background:#f8e9df}.product:nth-child(3) .pic{background:#f5efd2}.product:nth-child(4) .pic{background:#e5eafb}
+.product img{width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;transition:transform .6s}
+.product .pic:hover img{transform:scale(1.07)}
+.product h3{font-size:22px;margin:16px 0 5px;line-height:1.2;min-height:53px}
+.productRow{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px}
+.linkBtn{background:none;border:0;padding:8px 0;min-height:44px;text-decoration:underline;text-underline-offset:4px;font-size:14px;font-weight:600;color:var(--blue)}
+.collectionFoot{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-top:35px;flex-wrap:wrap}
+.compose{background:var(--butter);padding:100px 0}
+.composeGrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:65px;align-items:center}
+.compose h2{margin:12px 0 18px}
+.compose>div>p{max-width:440px}
+.fields{display:grid;gap:14px;margin-top:28px}
+.fields label{display:grid;gap:5px;font-size:14px;font-weight:600}
+textarea{min-height:90px;resize:vertical}
+.swatches{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.swatch{width:44px;height:44px;border-radius:50%;border:4px solid var(--butter);outline:1px solid #8e835d;background:var(--c)}
+.swatch[aria-pressed=true]{outline:3px solid var(--blue);outline-offset:1px}
+.cardArea{min-height:540px;display:flex;align-items:center;justify-content:center;position:relative;perspective:1400px}
+.card{width:min(100%,430px);height:520px;position:relative;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.7,.2,1);transform:rotate(-3deg)}
+.card.flipped{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4px;box-shadow:0 25px 50px #5c4b2928;overflow:hidden;background:var(--card,#243c91)}
+.cardFront{padding:22px;display:flex;flex-direction:column;color:white}
+.cardFront img{width:100%;height:82%;object-fit:cover;border-radius:180px 180px 2px 2px;background:#fff;mix-blend-mode:normal}
+.cardFront .frontCaption{flex:1;display:flex;align-items:center;justify-content:center;font:500 30px Caveat,cursive;color:var(--cardInk,#fff)}
+.cardBack{transform:rotateY(180deg);background:#fffdf5;padding:48px 38px;display:flex;flex-direction:column}
+.cardBack:before{content:"";position:absolute;inset:14px;border:1px solid var(--card,#243c91);pointer-events:none}
+.cardBack .to{font:600 42px/1.1 Caveat,cursive;color:var(--blue);overflow-wrap:anywhere}
+.cardBack .message{font:500 34px/1.2 Caveat,cursive;margin:25px 0 auto;overflow-wrap:anywhere;white-space:pre-wrap}
+.cardBack .from{font:500 30px Caveat,cursive;text-align:right;overflow-wrap:anywhere}
+.cardBack .brandline{font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-top:28px;text-align:center}
+.cardTools{position:absolute;bottom:-15px;left:50%;transform:translateX(-50%);display:flex;gap:10px;z-index:5}
+.cardTools .btn{background:var(--ivory);color:var(--ink);border-color:var(--ivory);white-space:nowrap}
+.local{overflow:hidden}
+.localGrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;align-items:start}
+.localIntro{grid-column:1/-1;text-align:center;max-width:760px;margin:0 auto 35px}
+.localIntro p{margin-top:18px}
+.arch{overflow:hidden;border-radius:300px 300px 8px 8px;height:430px}
+.arch img{width:100%;height:118%;object-fit:cover}
+.arch:first-child{margin-top:60px;height:370px}.arch:last-child{margin-top:60px;height:370px}
+.delivery{background:var(--blue);color:#fff;padding:100px 0}
+.deliveryGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px}
+.delivery h2{margin:12px 0 25px}
+.delivery p{color:#eef0ff}
+.deliveryList{list-style:none;margin:30px 0 0;padding:0;counter-reset:d}
+.deliveryList li{display:grid;grid-template-columns:45px 1fr;gap:12px;padding:20px 0;border-top:1px solid #ffffff35;counter-increment:d}
+.deliveryList li:before{content:"0" counter(d);font-family:Petrona,serif;color:var(--butter)}
+.deliveryList strong{display:block;font-weight:600}
+.deliveryList span{font-size:15px;color:#e2e6fa}
+.deliveryPanel{background:var(--ivory);color:var(--ink);border-radius:16px;padding:35px;align-self:center}
+.deliveryPanel h3{font-size:35px;margin-bottom:22px}
+.deliveryPanel label{display:grid;gap:6px;font-size:14px;font-weight:600;margin-bottom:16px}
+.deliveryPanel .result{background:#edf0fc;border-radius:8px;padding:20px;margin:20px 0;color:var(--ink)}
+.deliveryPanel .result strong{display:block;font:400 28px/1.15 Petrona,serif;margin-bottom:8px}
+.occasions{padding:100px 0}
+.occHead{text-align:center;margin-bottom:38px}
+.occ{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #c9cad7;border-bottom:1px solid #c9cad7}
+.occ article{padding:35px 30px;border-right:1px solid #c9cad7}
+.occ article:last-child{border:0}
+.occ h3{font-size:32px;margin-bottom:12px}
+.occ p{font-size:15px;margin-bottom:18px}
+.faq{width:min(850px,calc(100% - 64px));margin:0 auto;padding:0 0 100px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:22px 0;font:400 25px/1.3 Petrona,serif;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-family:sans-serif;color:var(--blue)}
+details[open] summary:after{content:"−"}
+details p{padding:0 30px 22px 0}
+.visit{display:grid;grid-template-columns:1fr 1fr;background:var(--coral)}
+.visitPhoto{min-height:480px;position:relative}.visitPhoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.visitCopy{padding:75px 55px}
+.visitCopy h2{margin:12px 0 25px}
+.visitCopy address{font-style:normal;margin-bottom:20px}
+.hours{width:100%;border-collapse:collapse;margin:20px 0;font-size:15px}
+.hours td{padding:9px 0;border-bottom:1px solid #22264230}.hours td:last-child{text-align:right}
+.visitActions{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}
+footer{padding:35px 0 120px;font-size:13px;background:var(--ivory)}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px}
+dialog{border:0;margin:0 0 0 auto;padding:0;width:min(480px,100%);height:100dvh;max-height:100dvh;background:var(--ivory);color:var(--ink);box-shadow:-20px 0 60px #0003}
+dialog[open]{animation:slide .35s ease both}
+dialog::backdrop{background:#171a35a8}
+.drawer{padding:30px 28px calc(30px + env(safe-area-inset-bottom))}
+.drawerHead{display:flex;justify-content:space-between;align-items:start;gap:15px;margin-bottom:15px}
+.drawerHead h2{font-size:40px}
+.close{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;background:none;font-size:24px;flex:none}
+form.inquiry{display:grid;gap:14px;margin-top:22px}
+form.inquiry label{display:grid;gap:5px;font-size:14px;font-weight:600}
+.small{font-size:13px;color:#55566b}
+body.locked{overflow:hidden}
+.js .reveal.pending{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}
+.panel.enter{animation:fade .4s ease}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes slide{from{transform:translateX(100%)}to{transform:none}}
+@media(max-width:1000px){
+ .caption{right:3%;width:180px}.heroQuick{left:3%;width:190px;padding:15px}
+ .envelopeScene{width:440px;height:320px}
+ .panel{grid-template-columns:repeat(2,1fr)}
+ .composeGrid{gap:35px}
+ .letterStage{height:100svh}
+}
+@media(max-width:760px){
+ .wrap{width:calc(100% - 32px)}
+ .head{grid-template-columns:1fr auto;gap:0;min-height:76px}
+ .logo{grid-column:1}.logo img{width:165px;height:62px;object-position:left center}
+ .head .left{display:none}.head .right{grid-column:2;grid-row:1}
+ .dock{width:calc(100% - 20px);bottom:calc(10px + env(safe-area-inset-bottom))}
+ .dock a{flex:1;padding:0 5px;font-size:12px}
+ .letter{height:270vh}.letterStage{padding-top:35px;min-height:0;height:100svh}
+ h1{font-size:clamp(50px,14vw,70px)}.letterSub{font-size:15px}
+ .envelopeScene{width:calc(100% - 64px);max-width:340px;height:235px;top:43%}
+ .flap{height:130px;top:45px}.back,.front{top:45px}
+ .bouquet{height:220px;top:60px;border-width:6px}
+ .seal{top:140px;width:48px;height:48px;font-size:23px}
+ .address{bottom:23px;font-size:27px}
+ .caption{left:20px;right:20px;top:auto;bottom:78px;width:auto;text-align:center}
+ .caption .label{display:none}.caption h2{font-size:25px;margin:0 0 4px}.caption p{font-size:13px;line-height:1.4}
+ .heroQuick{position:absolute;top:auto;bottom:80px;display:none}
+ .scrollHint{display:none}
+ .mobileDelivery{display:block!important}
+ .section{padding:70px 0}.collectionHead{grid-template-columns:1fr;gap:16px}.collectionHead p{justify-self:start}
+ .tabs{justify-content:space-between}.tab{flex:1;padding:12px 5px;font-size:14px}
+ .panel{gap:25px 12px}.product h3{font-size:19px;margin-top:12px}.productRow{flex-direction:column;align-items:start;gap:0}.productRow .linkBtn{text-align:left}
+ .compose{padding:70px 0}.composeGrid,.deliveryGrid{grid-template-columns:1fr;gap:40px}
+ .cardArea{min-height:440px;padding-bottom:45px}.card{height:400px;width:min(90%,330px)}
+ .cardFront{padding:15px}.cardFront .frontCaption{font-size:24px}.cardBack{padding:32px}.cardBack .to{font-size:34px}.cardBack .message{font-size:27px;margin:15px 0 auto}
+ .localGrid{grid-template-columns:1fr 1fr}.localGrid .arch:nth-child(2){grid-column:1/-1;height:350px}.arch{height:250px}.arch:first-child,.arch:last-child{margin-top:0;height:250px}
+ .delivery{padding:70px 0}.deliveryPanel{padding:24px}
+ .occasions{padding:70px 0}.occ{grid-template-columns:1fr}.occ article{padding:27px 0;border-right:0;border-bottom:1px solid #c9cad7}.occ article:last-child{border:0}
+ .faq{width:calc(100% - 32px);padding-bottom:70px}summary{font-size:21px}
+ .visit{grid-template-columns:1fr}.visitPhoto{min-height:260px}.visitCopy{padding:55px 16px}
+}
+.mobileDelivery{display:none;margin:0;padding:22px 16px;background:var(--sky);border-top:1px solid #ffffff70}
+@media(max-height:700px) and (max-width:760px){.letterStage h1{font-size:45px}.letterSub{display:none}.envelopeScene{top:32%;transform:translateX(-50%) scale(.85);transform-origin:top center}.caption{bottom:72px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.js .reveal.pending{opacity:1;transform:none}.letter{height:auto}.letterStage{position:relative}}
+
+@media(min-width:761px){
+ .letterStage{padding-top:28px}
+ .letterTitle h1{font-size:clamp(60px,7vw,96px)}
+ .envelopeScene{top:46%;}
+ #bouquet{top:110px;height:232px}
+}
+@media(max-width:760px){
+ #bouquet{top:52px;height:175px}
+ .envelopeScene{top:45%}
+}
+.letterStage .caption{width:240px}
+@media(max-width:760px){.letterStage .caption{width:auto}}
+
+.bouquetClip{position:absolute;left:-60px;right:-60px;top:-400px;bottom:0;overflow:hidden;z-index:2;pointer-events:none}
+.bouquetClip #bouquet{left:calc(60px + (100% - 120px)*.12);width:calc((100% - 120px)*.76);z-index:2}
+.bouquetClip #bouquet{top:510px!important}
+.bouquetClip #bouquet{height:400px!important}
+@media(max-width:760px){.bouquetClip #bouquet{top:452px!important;height:300px!important}}
+@media(min-width:761px){.envelopeScene{top:43%;margin-top:0;transform:translateX(-50%) scale(.9);transform-origin:top center}.letterTitle{top:0}} .envelopeScene{will-change:transform}</style>
+</head>
+<body>
+<header><div class="wrap head">
+<div class="left">Your local florist in Medford, NJ<br>Monday to Saturday</div>
+<a class="logo" href="#top" aria-label="Richardson's Flowers home"><img src="../assets/richardsons-flowers/logo.webp" alt="Richardson's Flowers"></a>
+<div class="right"><a class="phone" href="tel:+16096544511">Call 609-654-4511</a></div>
+</div></header>
+<nav class="dock" aria-label="Main"><a href="#flowers">Flowers</a><a href="#card">Write a card</a><a href="#delivery">Delivery</a><a href="#visit">Visit</a></nav>
+<main id="top">
+<section class="letter" id="letter"><div class="letterStage" id="letterStage">
+<div class="letterTitle"><p class="label">Richardson's Flowers · Medford</p><h1>A little love,<br><em>delivered.</em></h1><p class="letterSub">Fresh flowers and gifts for all of life's occasions.</p></div>
+<div class="envelopeScene" aria-hidden="true"><div class="back"></div><div class="flap" id="flap"></div><div class="bouquetClip"><div class="bouquet" id="bouquet"><img src="../assets/richardsons-flowers/pink.webp" alt=""></div></div><div class="front"></div><div class="seal" id="seal">R</div><div class="address">For someone special</div></div>
+<div class="heroQuick"><h2>Sending flowers today?</h2><label for="quickTown" class="label">Choose a town</label><select id="quickTown" class="town"></select><p class="townResult" aria-live="polite"></p><a href="#delivery" style="display:inline-flex;align-items:center;min-height:36px;font-size:13px;font-weight:600">See delivery details →</a></div>
+<div class="caption" id="caption"><p class="label" id="capLabel">01 / Choose</p><h2 id="capTitle">Pick their flowers</h2><p id="capText">From everyday bouquets to roses and birthday arrangements.</p></div>
+<div class="scrollHint">Scroll to open ↓</div>
+</div></section>
+<div class="mobileDelivery"><label class="label" for="mobileTown">Delivering to your town?</label><select id="mobileTown" class="town" style="margin:8px 0"></select><p class="townResultMobile small" aria-live="polite"></p></div>
+
+<section class="section" id="flowers"><div class="wrap">
+<div class="collectionHead reveal"><div><p class="label">Flowers for any day</p><h2 style="margin-top:12px">Find the one<br><em>that feels like them.</em></h2></div><p>Our designers arrange fresh flowers with care. Choose an arrangement to shop in our store, or pair it with a card of your own.</p></div>
+<div class="tabs" role="tablist" aria-label="Flower collections"><button class="tab" role="tab" data-tab="f-everyday">Everyday</button><button class="tab" role="tab" data-tab="f-roses">Roses</button><button class="tab" role="tab" data-tab="f-birthday">Birthday</button></div>
+<div class="panel" role="tabpanel" id="f-everyday"><article class="product"><a class="pic" href="https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/FCB-11" target="_blank" rel="noopener"><img src="../assets/richardsons-flowers/bouquet-1.webp" alt="Designer&#x27;s Choice Arrangement" loading="lazy"></a><h3>Designer&#x27;s Choice Arrangement</h3><div class="productRow"><span>From $75.00</span><button class="linkBtn" data-pair="0">Write a card for this</button></div></article><article class="product"><a class="pic" href="https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/19-S8" target="_blank" rel="noopener"><img src="../assets/richardsons-flowers/bouquet-2.webp" alt="Simply Gorgeous Bouquet" loading="lazy"></a><h3>Simply Gorgeous Bouquet</h3><div class="productRow"><span>From $110.00</span><button class="linkBtn" data-pair="1">Write a card for this</button></div></article><article class="product"><a class="pic" href="https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/TFWEB580" target="_blank" rel="noopener"><img src="../assets/richardsons-flowers/bouquet-3.webp" alt="Beauty &#x27;n Bliss" loading="lazy"></a><h3>Beauty &#x27;n Bliss</h3><div class="productRow"><span>From $160.00</span><button class="linkBtn" data-pair="2">Write a card for this</button></div></article><article class="product"><a class="pic" href="https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/T37-1" target="_blank" rel="noopener"><img src="../assets/richardsons-flowers/bouquet-4.webp" alt="Cotton Candy" loading="lazy"></a><h3>Cotton Candy</h3><div class="productRow"><span>From $70.00</span><button class="linkBtn" data-pair="3">Write a card for this</button></div></article></div> <div class="panel" role="tabpanel" id="f-roses" hidden><article class="product"><a class="pic" href="https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/E8-4203" target="_blank" rel="noopener"><img src="../assets/richardsons-flowers/bouquet-5.webp" alt="Blazing Beauty Rose Bouquet" loading="lazy"></a><h3>Blazing Beauty Rose Bouquet</h3><div class="productRow"><span>From $140.00</span><button class="linkBtn" data-pair="4">Write a card for this</button></div></article><article class="product"><a class="pic" href="https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/12HPROSE" target="_blank" rel="noopener"><img src="../assets/richardsons-flowers/bouquet-6.webp" alt="12 Hot Pink Roses" loading="lazy"></a><h3>12 Hot Pink Roses</h3><div class="productRow"><span>From $125.00</span><button class="linkBtn" data-pair="5">Write a card for this</button></div></article><article class="product"><a class="pic" href="https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/E8-4304" target="_blank" rel="noopener"><img src="../assets/richardsons-flowers/bouquet-7.webp" alt="Pink Rose Bouquet" loading="lazy"></a><h3>Pink Rose Bouquet</h3><div class="productRow"><span>From $125.00</span><button class="linkBtn" data-pair="6">Write a card for this</button></div></article><article class="product"><a class="pic" href="https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/TF-WEB335" target="_blank" rel="noopener"><img src="../assets/richardsons-flowers/bouquet-8.webp" alt="A Dozen Lavender Roses" loading="lazy"></a><h3>A Dozen Lavender Roses</h3><div class="productRow"><span>From $125.00</span><button class="linkBtn" data-pair="7">Write a card for this</button></div></article></div> <div class="panel" role="tabpanel" id="f-birthday" hidden><article class="product"><a class="pic" href="https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/T601-7" target="_blank" rel="noopener"><img src="../assets/richardsons-flowers/bouquet-9.webp" alt="Celebrate You Bouquet" loading="lazy"></a><h3>Celebrate You Bouquet</h3><div class="productRow"><span>From $75.00</span><button class="linkBtn" data-pair="8">Write a card for this</button></div></article><article class="product"><a class="pic" href="https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/TBC06-1" target="_blank" rel="noopener"><img src="../assets/richardsons-flowers/bouquet-10.webp" alt="Your Wish Is Granted Birthday Cake Bouquet" loading="lazy"></a><h3>Your Wish Is Granted Birthday Cake Bouquet</h3><div class="productRow"><span>From $80.00</span><button class="linkBtn" data-pair="9">Write a card for this</button></div></article><article class="product"><a class="pic" href="https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/TEV11-2" target="_blank" rel="noopener"><img src="../assets/richardsons-flowers/bouquet-11.webp" alt="Brightly Blooming" loading="lazy"></a><h3>Brightly Blooming</h3><div class="productRow"><span>From $70.00</span><button class="linkBtn" data-pair="10">Write a card for this</button></div></article><article class="product"><a class="pic" href="https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/TBC07-1" target="_blank" rel="noopener"><img src="../assets/richardsons-flowers/bouquet-12.webp" alt="Best Wishes Bouquet" loading="lazy"></a><h3>Best Wishes Bouquet</h3><div class="productRow"><span>From $85.00</span><button class="linkBtn" data-pair="11">Write a card for this</button></div></article></div>
+<div class="collectionFoot"><p class="small">Seasonal substitutions may be made with flowers of equal value.</p><a class="btn ghost" href="https://www.richardsonsflowers.com/Bestsellers" target="_blank" rel="noopener">Shop all best sellers ↗</a></div>
+</div></section>
+
+<section class="compose" id="card"><div class="wrap composeGrid">
+<div class="reveal"><p class="label">The card table</p><h2>Some words<br><em>deserve flowers.</em></h2><p>Choose a bouquet, pick a card color and write your note. Turn the card over to see your message.</p>
+<div class="fields">
+<label>Bouquet<select id="cardFlower"></select></label>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px"><label>To<input id="cardTo" maxlength="30" value="Alex"></label><label>From<input id="cardFrom" maxlength="30" value="Sam"></label></div>
+<label>Your message<textarea id="cardMessage" maxlength="140">Just a little something to brighten your day.</textarea></label>
+<div class="swatches" role="group" aria-label="Card color"><button class="swatch" style="--c:#243c91" data-color="#243c91" data-ink="#ffffff" aria-label="Blue card" aria-pressed="true"></button><button class="swatch" style="--c:#ef8068" data-color="#ef8068" data-ink="#222642" aria-label="Coral card" aria-pressed="false"></button><button class="swatch" style="--c:#315e50" data-color="#315e50" data-ink="#ffffff" aria-label="Green card" aria-pressed="false"></button><span class="small" style="margin-left:auto"><span id="charCount">45</span>/140</span></div>
+<button class="btn" id="useCard" type="button">Ask about this gift</button>
+</div></div>
+<div class="cardArea"><div class="card" id="giftCard">
+<div class="face cardFront"><img id="cardImage" src="../assets/richardsons-flowers/pink.webp" alt="Pink and colorful flowers"><div class="frontCaption">With love, in flowers</div></div>
+<div class="face cardBack"><div class="to" id="viewTo"></div><div class="message" id="viewMessage"></div><div class="from" id="viewFrom"></div><div class="brandline">Richardson's Flowers</div></div>
+</div><div class="cardTools"><button class="btn" id="flipCard" aria-pressed="false">Turn card over ↻</button></div></div>
+</div></section>
+
+<section class="section local" id="about"><div class="wrap"><div class="localIntro reveal"><p class="label">Your neighbors on Stokes Road</p><h2 style="margin-top:12px">Designed here.<br><em>Delivered nearby.</em></h2><p>Richardson's Flowers is a local, full-service florist. Our floral designers create arrangements for celebrations, everyday surprises and moments when you want to offer comfort.</p></div>
+<div class="localGrid"><div class="arch"><img class="parallax" src="../assets/richardsons-flowers/roses.webp" alt="Colorful roses" loading="lazy"></div><div class="arch"><img class="parallax" src="../assets/richardsons-flowers/white.webp" alt="White flowers" loading="lazy"></div><div class="arch"><img class="parallax" src="../assets/richardsons-flowers/autumn.webp" alt="Warm colored flowers and sunflowers" loading="lazy"></div></div>
+</div></section>
+
+<section class="delivery" id="delivery"><div class="wrap deliveryGrid">
+<div class="reveal"><p class="label">Local delivery</p><h2>Let us bring<br>the flowers.</h2><p>We deliver to homes, businesses, hospitals and funeral homes throughout the Medford area and surrounding South Jersey communities.</p>
+<ol class="deliveryList"><li><div><strong>Same-day delivery</strong><span>Place your order before 1 PM. Call us about local availability after 1 PM.</span></div></li><li><div><strong>Local delivery charges</strong><span>Medford, Medford Lakes, Shamong and Tabernacle: $12.50. All other delivery areas: $13.50.</span></div></li><li><div><strong>Sunday deliveries</strong><span>Orders for Sunday are delivered on the preceding Saturday.</span></div></li></ol></div>
+<div class="deliveryPanel reveal"><h3>Plan your delivery</h3><label>Delivery town<select id="deliveryTown" class="town"></select></label><label>Occasion<select id="occasion"><option>Birthday</option><option>Anniversary</option><option>Get Well</option><option>Sympathy</option><option>Everyday</option><option>Congratulations</option></select></label>
+<div class="result" aria-live="polite"><strong id="deliveryTitle"></strong><span id="deliveryText"></span></div><a class="btn" id="deliveryShop" style="width:100%" href="https://www.richardsonsflowers.com/Birthday" target="_blank" rel="noopener">Shop these flowers ↗</a></div>
+</div></section>
+
+<section class="occasions"><div class="wrap"><div class="occHead reveal"><p class="label">Beyond the bouquet</p><h2 style="margin-top:12px">For every kind of moment.</h2></div><div class="occ">
+<article class="reveal"><h3>Weddings</h3><p>Flowers arranged for your wedding, from bouquets to the details that bring the day together.</p><a class="linkBtn" href="https://richardsonsflowers.flowerlookbook.com/" target="_blank" rel="noopener">Explore wedding flowers</a></article>
+<article class="reveal"><h3>Sympathy</h3><p>Thoughtful tributes delivered to homes and funeral homes, with care and empathy at every step.</p><a class="linkBtn" href="https://www.richardsonsflowers.com/Sympservice" target="_blank" rel="noopener">View sympathy flowers</a></article>
+<article class="reveal"><h3>Flowers, again and again</h3><p>Bring more flowers into everyday life with a flower subscription from our Medford shop.</p><a class="linkBtn" href="https://www.richardsonsflowers.com/FlowerSubscription" target="_blank" rel="noopener">Explore subscriptions</a></article>
+</div></div></section>
+<section class="faq" aria-label="Frequently asked questions">
+<details><summary>Will my flowers look exactly like the picture?</summary><p>Occasional substitutions may be necessary depending on flower availability. Richardson's maintains the style, theme and color scheme using flowers of equal value.</p></details>
+<details><summary>Can I choose a specific delivery time?</summary><p>The shop will do its best to accommodate specific time requests, but cannot guarantee a particular time.</p></details>
+<details><summary>Can someone help me choose?</summary><p>Yes. Call <a href="tel:+16096544511">609-654-4511</a> to speak with the in-house floral team, or <a href="#visit" data-open>prepare a question</a> for the shop.</p></details>
+</section>
+
+<section class="visit" id="visit"><div class="visitPhoto"><img src="../assets/richardsons-flowers/pink.webp" alt="Fresh pink flowers" loading="lazy"></div><div class="visitCopy"><p class="label">Stop by the shop</p><h2>Come say hello.</h2><address>560 Stokes Road<br>Medford, NJ 08055</address>
+<table class="hours"><tbody><tr><td>Monday to Friday</td><td>9 AM to 5 PM</td></tr><tr><td>Saturday</td><td>9 AM to 3 PM</td></tr><tr><td>Sunday</td><td>Closed</td></tr></tbody></table>
+<p style="font-size:13px">Closed on major holidays, including New Year's Day.</p>
+<div class="visitActions"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Richardson%27s+Flowers+560+Stokes+Road+Medford+NJ+08055" target="_blank" rel="noopener">Get directions</a><button class="btn ghost" data-open>Ask a florist</button></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><span>Richardson's Flowers · Medford, NJ</span><span><a href="https://www.instagram.com/richardsonsflorist/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/richardsonsflowers" target="_blank" rel="noopener">Facebook</a></span><span>Unofficial concept preview by Jedidiah Kudaisi.</span></div></footer>
+
+<dialog id="inquiry" aria-labelledby="dlgTitle"><div class="drawer"><div class="drawerHead"><h2 id="dlgTitle">Ask a florist</h2><button class="close" aria-label="Close inquiry">×</button></div><p class="small">This concept form does not send a message or place an order.</p>
+<form class="inquiry" id="form"><label>Your name<input name="name" required autocomplete="name"></label><label>Email<input type="email" name="email" required autocomplete="email"></label><label>What can we help with?<input name="topic" value="Choosing flowers" required></label><label>Delivery date<input type="date" name="date"></label><label>Message<textarea name="message"></textarea></label><button class="btn" type="submit">Preview my question</button></form>
+<div id="result" hidden><h3 style="font-size:32px;margin:25px 0 15px">Your question is ready.</h3><p id="summary" style="white-space:pre-line"></p><p class="small" style="margin-top:12px">Nothing has been sent. Call the shop to place an order.</p><a class="btn" style="margin-top:18px" href="tel:+16096544511">Call 609-654-4511</a></div>
+</div></dialog>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(()=>{
+const $=s=>document.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+document.documentElement.classList.add('js');
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,touch=matchMedia('(pointer:coarse)').matches;
+const products=[{"cat": "Everyday", "url": "https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/FCB-11", "code": "FCB-11#body", "img": "https://www.richardsonsflowers.com/images/flowerclique/FCB-11xg.jpg", "alt": "Designer's Choice Arrangement from Richardson's Flowers in Medford, NJ", "text": "Designer's Choice Arrangement | From  $75.00", "name": "Designer's Choice Arrangement", "price": "From $75.00", "file": "bouquet-1"}, {"cat": "Everyday", "url": "https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/19-S8", "code": "19-S8#body", "img": "https://www.richardsonsflowers.com/images/ftdsg2016/19-S8^1xg.jpg", "alt": "Simply Gorgeous Bouquet from Richardson's Flowers in Medford, NJ", "text": "Simply Gorgeous Bouquet | From  $110.00", "name": "Simply Gorgeous Bouquet", "price": "From $110.00", "file": "bouquet-2"}, {"cat": "Everyday", "url": "https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/TFWEB580", "code": "TFWEB580#body", "img": "https://www.richardsonsflowers.com/images/telwhite03/TFWEB580xg.jpg", "alt": "Beauty 'n Bliss from Richardson's Flowers in Medford, NJ", "text": "Beauty 'n Bliss | From  $160.00", "name": "Beauty 'n Bliss", "price": "From $160.00", "file": "bouquet-3"}, {"cat": "Everyday", "url": "https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/T37-1", "code": "T37-1#body", "img": "https://www.richardsonsflowers.com/images/telsg10/T37-1^1xg.jpg", "alt": "Cotton Candy from Richardson's Flowers in Medford, NJ", "text": "Cotton Candy | From  $70.00", "name": "Cotton Candy", "price": "From $70.00", "file": "bouquet-4"}, {"cat": "Roses", "url": "https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/E8-4203", "code": "E8-4203#body", "img": "https://www.richardsonsflowers.com/images/ftd09white/E8-4203^1xg.jpg", "alt": "Blazing Beauty Rose Bouquet from Richardson's Flowers in Medford, NJ", "text": "Blazing Beauty Rose Bouquet | From  $140.00", "name": "Blazing Beauty Rose Bouquet", "price": "From $140.00", "file": "bouquet-5"}, {"cat": "Roses", "url": "https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/12HPROSE", "code": "12HPROSE#body", "img": "https://www.richardsonsflowers.com/images/12HPROSE^1xg.jpg", "alt": "12 Hot Pink Roses from Richardson's Flowers in Medford, NJ", "text": "12 Hot Pink Roses | From  $125.00", "name": "12 Hot Pink Roses", "price": "From $125.00", "file": "bouquet-6"}, {"cat": "Roses", "url": "https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/E8-4304", "code": "E8-4304#body", "img": "https://www.richardsonsflowers.com/images/ftdsg2015/E8-4304^1xg.jpg", "alt": "Pink Rose Bouquet from Richardson's Flowers in Medford, NJ", "text": "Pink Rose Bouquet | From  $125.00", "name": "Pink Rose Bouquet", "price": "From $125.00", "file": "bouquet-7"}, {"cat": "Roses", "url": "https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/TF-WEB335", "code": "TF-WEB335#body", "img": "https://www.richardsonsflowers.com/images/telwhite03/TF-WEB335xg.jpg", "alt": "A Dozen Lavender Roses from Richardson's Flowers in Medford, NJ", "text": "A Dozen Lavender Roses | From  $125.00", "name": "A Dozen Lavender Roses", "price": "From $125.00", "file": "bouquet-8"}, {"cat": "Birthday", "url": "https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/T601-7", "code": "T601-7#body", "img": "https://www.richardsonsflowers.com/images/telsg10/T601-7^1xg.jpg", "alt": "Celebrate You Bouquet from Richardson's Flowers in Medford, NJ", "text": "Celebrate You Bouquet | From  $75.00", "name": "Celebrate You Bouquet", "price": "From $75.00", "file": "bouquet-9"}, {"cat": "Birthday", "url": "https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/TBC06-1", "code": "TBC06-1#body", "img": "https://www.richardsonsflowers.com/images/telsg10/TBC06-1^1xg.jpg", "alt": "Your Wish Is Granted Birthday Cake Bouquet from Richardson's Flowers in Medford, NJ", "text": "Your Wish Is Granted Birthday Cake Bouquet | From  $80.00", "name": "Your Wish Is Granted Birthday Cake Bouquet", "price": "From $80.00", "file": "bouquet-10"}, {"cat": "Birthday", "url": "https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/TEV11-2", "code": "TEV11-2#body", "img": "https://www.richardsonsflowers.com/images/telsg10/TEV11-2^1xg.jpg", "alt": "Brightly Blooming from Richardson's Flowers in Medford, NJ", "text": "Brightly Blooming | From  $70.00", "name": "Brightly Blooming", "price": "From $70.00", "file": "bouquet-11"}, {"cat": "Birthday", "url": "https://www.richardsonsflowers.com/cgi-bin/richardsonsitem-dba.cgi/TBC07-1", "code": "TBC07-1#body", "img": "https://www.richardsonsflowers.com/images/telsg10/TBC07-1^1xg.jpg", "alt": "Best Wishes Bouquet from Richardson's Flowers in Medford, NJ", "text": "Best Wishes Bouquet | From  $85.00", "name": "Best Wishes Bouquet", "price": "From $85.00", "file": "bouquet-12"}];
+const towns=["Audubon", "Barrington", "Bellmawr", "Berlin", "Brooklawn", "Camden", "Cherry Hill", "Cinnaminson", "Collingswood", "Eastampton", "Gibbsboro", "Gloucester", "Haddon Heights", "Haddon Township", "Haddonfield", "Hainesport", "Indian Mills", "Laurel Springs", "Lindenwold", "Lumberton", "Magnolia", "Marlton", "Medford", "Medford Lakes", "Moorestown", "Mount Ephraim", "Mount Holly", "Mount Laurel", "Oaklyn", "Palmyra", "Riverton", "Runnemede", "Shamong", "Somerdale", "Southampton", "Stratford", "Tabernacle", "Vincentown", "Voorhees", "Washington Township", "Westampton", "Westmont", "Westville", "Woodbury"];
+const localFee=['Medford','Medford Lakes','Shamong','Tabernacle'];
+$$('.town').forEach(s=>{towns.forEach(t=>s.add(new Option(t,t)));s.value='Medford'});
+function townInfo(t){return localFee.includes(t)?'Local delivery charge: $12.50.':'Local delivery charge: $13.50.'}
+function updateTown(t){
+ $$('.town').forEach(s=>s.value=t);
+ const txt=townInfo(t)+' Order before 1 PM for same-day delivery.';
+ $('.townResult').textContent=txt;$('.townResultMobile').textContent=txt;
+ $('#deliveryTitle').textContent='Delivering to '+t;
+ $('#deliveryText').textContent=txt;
+}
+$$('.town').forEach(s=>s.addEventListener('change',()=>updateTown(s.value)));
+$('#occasion').addEventListener('change',e=>{const map={Birthday:'Birthday',Anniversary:'Anniversary','Get Well':'Getwell',Sympathy:'Sympservice',Everyday:'Everyday',Congratulations:'Congratulations'};$('#deliveryShop').href='https://www.richardsonsflowers.com/'+map[e.target.value]});
+updateTown('Medford');
+
+const tabs=$$('[role=tab]');
+function activate(t){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',String(on));x.tabIndex=on?0:-1;const p=document.getElementById(x.dataset.tab);p.hidden=!on;if(on){p.classList.remove('enter');void p.offsetWidth;p.classList.add('enter')}})}
+tabs.forEach((t,i)=>{t.id='tab-'+t.dataset.tab;t.setAttribute('aria-controls',t.dataset.tab);document.getElementById(t.dataset.tab).setAttribute('aria-labelledby',t.id);t.onclick=()=>activate(t);t.onkeydown=e=>{let n;if(e.key==='ArrowRight')n=(i+1)%tabs.length;else if(e.key==='ArrowLeft')n=(i+tabs.length-1)%tabs.length;else return;e.preventDefault();activate(tabs[n]);tabs[n].focus()}});
+activate(tabs[0]);
+
+const paths={pink:'../assets/richardsons-flowers/pink.webp',white:'../assets/richardsons-flowers/white.webp',roses:'../assets/richardsons-flowers/roses.webp',autumn:'../assets/richardsons-flowers/autumn.webp'};
+products.forEach((p,i)=>$('#cardFlower').add(new Option(p.name+' ('+p.price+')',String(i))));
+let initialCard=true;
+function card(){
+ const p=products[+$('#cardFlower').value];
+ const img=$('#cardImage');img.src='../assets/richardsons-flowers/'+p.file+'.webp';img.alt=p.name;
+ $('#viewTo').textContent='Dear '+($('#cardTo').value||'friend')+',';
+ $('#viewMessage').textContent=$('#cardMessage').value;
+ $('#viewFrom').textContent=$('#cardFrom').value?'Love, '+$('#cardFrom').value:'';
+ $('#charCount').textContent=$('#cardMessage').value.length;
+}
+function flip(on){$('#giftCard').classList.toggle('flipped',on);$('#flipCard').setAttribute('aria-pressed',String(on));$('#flipCard').textContent=on?'Show flower side ↻':'Turn card over ↻'}
+['#cardTo','#cardFrom','#cardMessage'].forEach(s=>$(s).addEventListener('input',()=>{card();flip(true)}));
+$('#cardFlower').onchange=()=>{card();flip(false)};
+$('#flipCard').onclick=()=>flip(!$('#giftCard').classList.contains('flipped'));
+$$('.swatch').forEach(b=>b.onclick=()=>{$$('.swatch').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));$('#giftCard').style.setProperty('--card',b.dataset.color);$('#giftCard').style.setProperty('--cardInk',b.dataset.ink);flip(false)});
+$('#cardFlower').value='1';card();
+
+const dlg=$('#inquiry'),form=$('#form');let opener=null,lenis=null;
+function open(topic,msg){opener=document.activeElement;form.hidden=false;$('#result').hidden=true;if(topic)form.elements.topic.value=topic;if(msg!==undefined)form.elements.message.value=msg;dlg.showModal();document.body.classList.add('locked');lenis?.stop()}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-open]');if(b){e.preventDefault();open('Choosing flowers')}
+ const p=e.target.closest('[data-pair]');if(p){$('#cardFlower').value=p.dataset.pair;card();flip(false);const y=$('#card');if(lenis)lenis.scrollTo(y);else y.scrollIntoView({behavior:reduce?'auto':'smooth'})}
+});
+$('#useCard').onclick=()=>{const p=products[+$('#cardFlower').value];const parts=['To: '+$('#cardTo').value,$('#cardMessage').value,'From: '+$('#cardFrom').value];open(p.name,parts.join(' | '))};
+$('.close').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('close',()=>{document.body.classList.remove('locked');lenis?.start();opener?.focus({preventScroll:true})});
+form.onsubmit=e=>{e.preventDefault();const f=new FormData(form);$('#summary').textContent=[f.get('name'),f.get('topic'),f.get('date')?'Delivery date: '+f.get('date'):'',f.get('message')].filter(Boolean).join(String.fromCharCode(10));form.hidden=true;$('#result').hidden=false};
+
+if(!reduce&&!touch&&window.Lenis){lenis=new Lenis({duration:1.1,anchors:true});function lf(t){lenis.raf(t);requestAnimationFrame(lf)}requestAnimationFrame(lf)}
+const stage=$('#letterStage');
+const petalColors=['#ef8068','#fffdf5','#f6e6a8','#8fa3e9'];
+const petals=[];
+for(let i=0;i<(touch?7:16);i++){const p=document.createElement('i');p.className='petal';p.style.left=(i*37%100)+'%';p.style.top=(i*23%100)+'%';p.style.background=petalColors[i%4];p.style.transform='rotate('+(i*47)+'deg)';stage.append(p);petals.push(p)}
+const caps=[['01 / Choose','Pick their flowers','From everyday bouquets to roses and birthday arrangements.'],['02 / Write','Add a few words','Make it personal with a message for the person receiving them.'],['03 / Send','We will deliver','Local delivery to Medford and communities across South Jersey.']];
+let target=0,cur=0;
+function read(){const r=$('#letter').getBoundingClientRect();target=reduce?1:Math.max(0,Math.min(1,-r.top/($('#letter').offsetHeight-stage.offsetHeight)))}
+addEventListener('scroll',read,{passive:true});addEventListener('resize',read);read();cur=target;
+function frame(){
+cur=reduce?target:cur+(target-cur)*.12;
+const p=cur;
+const open=Math.min(1,p/.38);
+$('.letterTitle').style.transform=reduce?'none':'translateY('+(-Math.min(1,p/.6)*(innerWidth<=760?20:35))+'px)';
+$('.letterTitle').style.opacity=reduce?'1':String(1-Math.max(0,Math.min(1,(p-.35)/.4)));
+$('.scrollHint').style.opacity=String(Math.max(0,1-p*3));
+$('#flap').style.transform='rotateX('+(-180*open)+'deg)';
+$('#flap').style.zIndex=open>.5?'1':'5';
+$('#seal').style.opacity=String(Math.max(0,1-open*3));
+const rise=Math.max(0,Math.min(1,(p-.2)/.65));
+const mobile=innerWidth<=760;
+$('#bouquet').style.transform='translateY('+(-(mobile?115:235)*rise)+'px) scale('+(1+.04*rise)+')';
+const ci=p<.34?0:p<.68?1:2;
+$('#capLabel').textContent=caps[ci][0];$('#capTitle').textContent=caps[ci][1];$('#capText').textContent=caps[ci][2];
+if(!reduce){
+ petals.forEach((el,i)=>el.style.transform='translate3d('+(Math.sin(i+p*4)*25)+'px,'+(-p*(100+i*9))+'px,0) rotate('+(i*47+p*150)+'deg)');
+ $$('.parallax').forEach(el=>{const r=el.parentElement.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight)el.style.transform='translateY('+(-70*(1-(r.top+r.height/2)/innerHeight)*.5-20)+'px)'});
+}
+requestAnimationFrame(frame);
+}
+frame();
+const ioDock=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)$$('.dock a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-40% 0px -50% 0px'});
+$$('#flowers,#card,#delivery,#visit').forEach(s=>ioDock.observe(s));
+if(!reduce&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pending');io.unobserve(e.target)}}),{threshold:0});$$('.reveal').forEach(el=>{el.classList.add('pending');io.observe(el)})}
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-richardsons-flowers',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/richardsons-flowers',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>

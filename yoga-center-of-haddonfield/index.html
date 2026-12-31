@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Yoga Center of Haddonfield | A day of breath and movement</title>
+<link rel="icon" href="data:,">
+<meta name="description" content="Yoga, meditation and healing arts in person and live-streamed, under the direction of Darlene DePasquale.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../assets/yoga-center-of-haddonfield/meditate.webp">
+<style>
+:root{--ink:#3b2230;--rust:#943d2b;--paper:#fff7ed;--peach:#f6c9a8;--line:#e5cfbf}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-padding-top:82px;scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Outfit,sans-serif;font-size:17px;line-height:1.6;overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer;color:inherit}
+:focus-visible{outline:3px solid #7934a0;outline-offset:3px}
+h1,h2,h3{font-family:Newsreader,serif;font-weight:300;line-height:1.02;letter-spacing:-.025em}
+h2{font-size:clamp(42px,5.6vw,76px)}
+em{font-style:italic}
+.wrap{width:min(1160px,100% - 64px);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:999px;border:1px solid transparent;background:var(--ink);color:#fff7ed;text-decoration:none;font-weight:500;font-size:15px;line-height:1.2;transition:transform .25s,background .25s}
+.btn:hover{transform:translateY(-2px);background:#63374a}
+.btn.light{background:transparent;color:inherit;border-color:currentColor}
+.btn.light:hover{background:rgba(255,255,255,.35)}
+.eyebrow{font-size:12px;letter-spacing:.17em;text-transform:uppercase;font-weight:600}
+header{position:sticky;top:0;z-index:50;background:#fff7ed;border-bottom:1px solid #eddbc9;padding-top:env(safe-area-inset-top)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;text-decoration:none}
+.brand img{width:235px;height:62px;object-fit:contain;object-position:left center;mix-blend-mode:multiply}
+.nav nav{display:flex;align-items:center;gap:26px;font-size:15px}
+.nav nav a:not(.btn){text-decoration:none;padding:12px 0;position:relative}
+.nav nav a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .3s}
+.nav nav a:not(.btn):hover::after{transform:scaleX(1);transform-origin:left}
+.menuToggle{display:none}
+.notice{background:#3b2230;color:#fff7ed;text-align:center;padding:9px 18px;font-size:13px}
+.hero{position:relative;text-align:center;background:linear-gradient(#fbe0c8 0%,#f8d1b2 52%,#f2b995 100%);overflow:hidden;padding:58px 0 0}
+.hero .eyebrow{position:relative;z-index:3}
+.hero h1{font-size:clamp(64px,9.2vw,132px);margin:15px auto 12px;position:relative;z-index:3;letter-spacing:-.045em}
+.hero h1 span{display:block;animation:rise 1s both}
+.hero h1 span+span{animation-delay:.12s}
+.heroIntro{max-width:550px;margin:0 auto;position:relative;z-index:3;font-size:18px}
+.heroActions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px;position:relative;z-index:3}
+.sky{height:430px;position:relative;margin-top:8px;overflow:hidden}
+.sun{position:absolute;width:510px;height:510px;border-radius:50%;background:radial-gradient(circle,#fff4d6 0 55%,#ffe9c5 70%);left:50%;top:60px;transform:translateX(-50%);box-shadow:0 0 0 35px #ffffff20,0 0 0 75px #ffffff14}
+.heroPhoto{position:absolute;z-index:2;left:50%;bottom:-30px;transform:translateX(-50%);width:300px;height:365px;border-radius:160px 160px 0 0;overflow:hidden;border:8px solid #fff7ed;border-bottom:0}
+.heroPhoto img{width:100%;height:100%;object-fit:cover}
+.orbit{position:absolute;z-index:1;left:50%;top:25px;width:800px;height:800px;transform:translateX(-50%);border:1px solid #fff7edb0;border-radius:50%}
+.hill{position:absolute;left:-10%;width:120%;bottom:-100px;height:230px;border-radius:50%;z-index:3;background:#d99172}
+.hill.two{bottom:-145px;height:210px;background:#fff7ed;z-index:4;border-radius:45%}
+.sideNote{position:absolute;z-index:5;bottom:72px;width:220px;font-family:Newsreader,serif;font-size:25px;line-height:1.15;text-align:left}
+.sideNote.l{left:calc(50% - 570px);text-align:right}
+.sideNote.r{right:calc(50% - 570px)}
+.sideNote small{display:block;font:600 11px Outfit,sans-serif;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+.quick{background:#fff7ed;border-bottom:1px solid var(--line)}
+.quick .wrap{display:grid;grid-template-columns:1.1fr 1.1fr auto;align-items:center;gap:25px;padding:20px 0;font-size:14px}
+.quick strong{display:block;font-size:15px}
+.quick a{display:inline-flex;align-items:center;min-height:32px;text-underline-offset:3px}
+.day{height:360vh;position:relative}
+.stage{position:sticky;top:76px;height:calc(100vh - 76px);height:calc(100svh - 76px);overflow:hidden;background:#f8d8bc;transition:color .3s}
+.dayInner{position:absolute;inset:0}
+.celestialPath{position:absolute;width:min(92vw,1100px);height:min(92vw,1100px);border:1px dashed currentColor;opacity:.23;border-radius:50%;left:50%;top:22%;transform:translateX(-50%)}
+.orb{position:absolute;left:50%;top:50%;width:190px;height:190px;margin:-95px 0 0 -95px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff9e6,#ffe4ad 65%,#f6ce91);box-shadow:0 0 0 20px #ffffff22,0 0 0 45px #ffffff12,0 0 100px #fff3d080;will-change:transform}
+.dayTop{text-align:center;position:relative;z-index:3;padding-top:55px}
+.dayTop h2{max-width:800px;margin:10px auto 0}
+.phases{position:absolute;z-index:3;left:50%;bottom:62px;transform:translateX(-50%);width:min(620px,calc(100% - 36px));background:#fff8efed;color:var(--ink);border-radius:28px;padding:28px 32px;text-align:center;box-shadow:0 20px 60px #3b223018}
+.phase{display:none}
+.phase.active{display:block;animation:fade .45s ease}
+.phase h3{font-size:38px;margin:4px 0 10px}
+.phase p{font-size:16px}
+.dayDots{display:flex;justify-content:center;gap:8px;margin-top:16px}
+.dayDots button{min-width:44px;min-height:44px;border:0;background:transparent;border-radius:99px;padding:0 12px;font-size:13px}
+.dayDots button[aria-current=true]{background:var(--ink);color:white}
+.section{padding:110px 0}
+.center{text-align:center}
+.lead{max-width:620px;margin:18px auto 0;color:#614756}
+.breath{background:#eadde8;position:relative;overflow:hidden}
+.breathGrid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.lotusWrap{position:relative;aspect-ratio:1;max-width:470px;width:100%;justify-self:center}
+.lotus{width:100%;height:100%;touch-action:pan-y;cursor:grab;user-select:none}
+.lotus g.petals{transform-origin:200px 200px;transform:scale(var(--b,.65));transition:transform .15s linear}
+.breathLabel{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none;font-family:Newsreader,serif;font-size:32px}
+.breathLabel small{font:400 13px Outfit,sans-serif;margin-top:5px}
+.breathControls{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0 14px}
+.breathText{margin-top:22px;max-width:460px}
+.range{width:100%;max-width:420px;accent-color:#593650;height:44px}
+.breath .counter{font-size:14px;margin-top:8px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{border:1px solid #d9bfae;background:transparent;border-radius:999px;min-height:46px;padding:10px 18px;font-size:14px;transition:.2s}
+.tab[aria-selected=true]{background:var(--ink);color:#fff7ed;border-color:var(--ink)}
+.panel[hidden]{display:none}
+.panel.active{animation:fade .4s ease}
+.practiceLayout{display:grid;grid-template-columns:280px 1fr;gap:55px;margin-top:48px}
+.practiceTabs{display:flex;flex-direction:column;gap:0}
+.practiceTabs .tab{border:0;border-bottom:1px solid var(--line);border-radius:0;text-align:left;padding:17px 12px;font-family:Newsreader,serif;font-size:24px}
+.practiceTabs .tab::after{content:"↗";float:right;font-family:Outfit,sans-serif;font-size:16px;opacity:.6}
+.practicePanel{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.practicePanel.active{display:grid}
+.item{padding:27px;border-radius:22px;background:#f7e9dc}
+.item:nth-child(4n+2){background:#f0e3e6}
+.item:nth-child(4n+3){background:#eee4cf}
+.item h3{font-size:31px;margin-bottom:10px}
+.item p{font-size:15px}
+.price{font-weight:600;color:var(--rust);display:block;margin-top:12px;font-size:15px}
+.schedule{background:#3f2938;color:#fff7ed}
+.scheduleHead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}
+.scheduleHead p{max-width:400px;color:#f1dfd9}
+.schedule .tab{border-color:#76586b;color:#fff7ed}
+.schedule .tab[aria-selected=true]{background:#f8d4b6;color:#3f2938;border-color:#f8d4b6}
+.schedule .panel{margin-top:30px;min-height:250px}
+.classRow{display:grid;grid-template-columns:190px 1fr auto;gap:20px;align-items:center;padding:22px 0;border-bottom:1px solid #76586b}
+.classRow .time{font-family:Newsreader,serif;font-size:25px}
+.classRow strong{display:block;font-weight:400;font-size:19px}
+.classRow .meta{font-size:14px;color:#ecd9d4}
+.schedule .btn{background:#f8d4b6;color:#3f2938}
+.schedule .btn:hover{background:#fff}
+.scheduleFoot{margin-top:25px;font-size:14px;color:#ecd9d4;display:flex;gap:20px;justify-content:space-between;flex-wrap:wrap;align-items:center}
+.scheduleFoot a{color:inherit}
+.rates{display:grid;grid-template-columns:.8fr 1.2fr;gap:65px}
+.trial{margin-top:35px;padding:28px;background:#f4c6a7;border-radius:24px}
+.trial b{font:300 60px/1 Newsreader,serif;display:block;margin:8px 0}
+.tableScroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:25px}
+th,td{text-align:left;padding:17px 10px;border-bottom:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-weight:600}
+.small{font-size:14px;color:#6a505e;margin-top:15px}
+.about{background:#f6e5d5}
+.aboutGrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:28px;align-items:center}
+.aboutPhotos{display:grid;grid-template-columns:1fr 1fr;gap:14px;grid-column:span 1}
+.aboutPhotos img{width:100%;height:250px;object-fit:cover;border-radius:120px 120px 16px 16px}
+.aboutPhotos img:last-child{margin-top:55px;border-radius:16px 16px 120px 120px}
+.aboutGrid{grid-template-columns:1.1fr 1fr}
+.aboutPhotos{grid-template-columns:1fr 1fr}
+.aboutPhotos img{height:390px}
+.about p{margin:20px 0}
+.training{display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center;margin-top:65px;padding-top:40px;border-top:1px solid #dcc1ad}
+.training h3{font-size:40px}
+.locations{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:45px}
+.location{padding:38px;border-radius:28px;background:#f0dfe5}
+.location:nth-child(2){background:#f5d1b5}
+.location h3{font-size:40px;margin:10px 0 18px}
+.location address{font-style:normal;margin-bottom:18px}
+.location .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+footer{background:#3b2230;color:#f7e5d7;padding:45px 0 calc(30px + env(safe-area-inset-bottom));font-size:13px}
+.foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
+footer p{margin:5px 0}
+dialog{border:0;padding:0;width:min(540px,calc(100% - 28px));max-height:calc(100dvh - 28px);border-radius:28px;background:#fff7ed;color:var(--ink);box-shadow:0 30px 100px #0005}
+dialog::backdrop{background:#281724a8}
+.dialogIn{padding:32px}
+.dialogHead{display:flex;justify-content:space-between;align-items:start;gap:15px;margin-bottom:12px}
+.dialogHead h2{font-size:42px}
+.close{width:44px;height:44px;flex:none;border:1px solid var(--line);border-radius:50%;background:transparent;font-size:22px}
+form{display:grid;gap:14px;margin-top:20px}
+label{display:grid;gap:5px;font-size:14px;font-weight:500}
+input,select,textarea{width:100%;min-height:48px;border:1px solid #cdb5a7;border-radius:12px;background:#fffdf9;padding:11px 13px;color:var(--ink);font-size:16px}
+textarea{min-height:90px;resize:vertical}
+body.locked{overflow:hidden}
+.reveal{opacity:1;transform:none}
+.js .reveal.pending{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}
+@keyframes rise{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:1050px){.sideNote{display:none}.nav nav{gap:14px}}
+@media(max-width:800px){
+ .wrap{width:calc(100% - 32px)}
+ .nav{height:66px}.brand img{width:195px;height:52px}
+ .menuToggle{display:flex;align-items:center;justify-content:center;min-width:64px;min-height:44px;border:1px solid var(--line);border-radius:99px;background:transparent}
+ .nav nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff7ed;padding:12px 16px 20px;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid var(--line)}
+ .nav nav.open{display:flex}.nav nav a{min-height:46px;display:flex;align-items:center}
+ .nav nav a.btn{justify-content:center;margin-top:8px}
+ html{scroll-padding-top:70px}
+ .hero{padding-top:38px}.hero h1{font-size:clamp(55px,15.5vw,76px)}
+ .heroIntro{font-size:16px}.sky{height:315px}.sun{width:310px;height:310px;top:35px}.heroPhoto{width:225px;height:270px;border-radius:120px 120px 0 0}
+ .orbit{width:500px;height:500px;top:0}.hill{height:150px;bottom:-65px}.hill.two{height:130px;bottom:-85px}
+ .quick .wrap{grid-template-columns:1fr 1fr;gap:12px;font-size:13px}.quick .btn{grid-column:1/-1}
+ .section{padding:72px 0}
+ .day{height:300vh}.stage{top:66px;height:calc(100svh - 66px)}
+ .dayTop{padding-top:32px}.dayTop h2{font-size:43px}
+ .orb{width:130px;height:130px;margin:-65px 0 0 -65px}
+ .phases{bottom:25px;padding:22px 16px}.phase h3{font-size:31px}.phase p{font-size:15px}
+ .dayDots{gap:2px}.dayDots button{padding:0 7px;font-size:12px}
+ .breathGrid,.rates,.aboutGrid,.practiceLayout{grid-template-columns:1fr;gap:30px}
+ .lotusWrap{max-width:310px}
+ .practiceTabs{display:flex;flex-direction:row;flex-wrap:wrap;gap:8px}
+ .practiceTabs .tab{border:1px solid #d9bfae;border-radius:99px;font:400 14px Outfit,sans-serif;padding:10px 16px}
+ .practiceTabs .tab::after{display:none}
+ .practicePanel.active{grid-template-columns:1fr}
+ .item{padding:23px}
+ .scheduleHead{display:block}.scheduleHead p{margin-top:16px}
+ .schedule .tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+ .schedule .tab{padding:8px 3px;font-size:13px}
+ .classRow{grid-template-columns:1fr;gap:5px}.classRow .btn{justify-self:start;margin-top:8px}
+ .aboutPhotos img{height:280px}.aboutPhotos img:last-child{margin-top:30px}
+ .training{grid-template-columns:1fr}.training .btn{justify-self:start}
+ .locations{grid-template-columns:1fr}.location{padding:27px}
+ th,td{padding:13px 4px;font-size:13px}
+}
+@media(max-width:360px){.hero h1{font-size:49px}.phase h3{font-size:27px}.dayTop h2{font-size:36px}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}
+ .js .reveal.pending{opacity:1;transform:none}
+ .day{height:auto}.stage{position:relative;height:auto;top:0;padding-bottom:40px}
+ .dayInner{position:relative}.orb,.celestialPath{display:none}
+ .phases{position:relative;left:auto;bottom:auto;transform:none;margin:30px auto 0}
+ .dayDots{display:flex}
+}
+.brand{gap:11px;font:400 23px/1 Newsreader,serif}.brand img{width:48px;height:48px;object-fit:cover;mix-blend-mode:normal;border-radius:50%}.brand small{display:block;font:400 12px/1.3 Outfit,sans-serif;letter-spacing:.08em}.hero h1{font-size:clamp(60px,7.5vw,108px)}.hero{padding-top:42px}#rates h2{font-size:clamp(42px,4.2vw,58px)}@media(max-width:800px){.brand img{width:40px;height:40px}.brand{font-size:20px}.hero{padding-top:30px}#rates h2{font-size:43px}}</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#top" aria-label="Yoga Center of Haddonfield home"><img src="../assets/yoga-center-of-haddonfield/emblem.webp" alt=""><span>Yoga Center<small>of Haddonfield</small></span></a>
+<button class="menuToggle" aria-expanded="false" aria-controls="navigation">Menu</button>
+<nav id="navigation" aria-label="Main"><a href="#practice">Practice</a><a href="#schedule">Schedule</a><a href="#rates">Rates</a><a href="#visit">Visit</a><a class="btn" href="tel:+18564334317">Call Darlene</a></nav>
+</div></header>
+<main id="top">
+<div class="notice">Holiday notice: no classes on December 31 or January 1.</div>
+<section class="hero">
+<div class="wrap"><p class="eyebrow">Yoga Center of Haddonfield</p>
+<h1><span>Nourish yourself.</span><em><span style="display:block">At your own pace.</span></em></h1>
+<p class="heroIntro">Yoga and meditation for every level, age and body type. Join us in person or practice from home through live-streaming.</p>
+<div class="heroActions"><a class="btn" href="#schedule">Find your class</a><button class="btn light" data-open data-choice="Choosing my first class">Help me get started</button></div></div>
+<div class="sky" aria-hidden="true"><div class="orbit"></div><div class="sun" id="heroSun"></div><div class="heroPhoto" id="heroPhoto"><img src="../assets/yoga-center-of-haddonfield/meditate.webp" alt=""></div><div class="hill"></div><div class="hill two"></div>
+<div class="sideNote l"><small>In the studio</small>Monday evenings with Darlene</div><div class="sideNote r"><small>From wherever you are</small>Live classes seven days a week</div></div>
+</section>
+<div class="quick"><div class="wrap"><div><strong>New to the center?</strong>Three classes for $30, valid for one month.</div><div><strong>Need help choosing?</strong><a href="tel:+18564334317">Call Darlene at (856) 433-4317</a></div><a class="btn light" href="#practice">Explore practices</a></div></div>
+
+<section class="day" id="day" aria-label="A day of practice">
+<div class="stage" id="stage"><div class="dayInner">
+<div class="celestialPath"></div><div class="orb" id="orb" aria-hidden="true"></div>
+<div class="wrap dayTop"><p class="eyebrow">From first light to quiet evening</p><h2>A day that moves<br><em>with your breath.</em></h2></div>
+<div class="phases">
+<article class="phase active" aria-live="off"><p class="eyebrow">Morning</p><h3>Begin in stillness</h3><p>Start the morning with Self-Inquiry Meditation with Darlene. Discover who you are in silence through the question, Who am I?</p></article>
+<article class="phase"><p class="eyebrow">Late morning</p><h3>Move at your level</h3><p>All-Levels Yoga brings together postures, breath work, relaxation and meditation. Teachers adapt their classes for every ability.</p></article>
+<article class="phase"><p class="eyebrow">Evening</p><h3>Come together</h3><p>On Monday evenings, Darlene leads an in-person Yoga and Meditation class from 7:15 to 8:30 PM at Haddonfield Fitness in Cherry Hill.</p></article>
+<article class="phase"><p class="eyebrow">Rest</p><h3>Let the day soften</h3><p>In Restorative Yoga, blankets, bolsters and straps support you in gentle poses that allow the body to actively rest.</p></article>
+<div class="dayDots" aria-label="Choose a time of day"><button data-day="0" aria-current="true">Morning</button><button data-day="1">Midday</button><button data-day="2">Evening</button><button data-day="3">Rest</button></div>
+</div></div></div>
+</section>
+
+<section class="section breath" id="breathe"><div class="wrap breathGrid">
+<div class="reveal"><p class="eyebrow">Take a moment</p><h2 style="margin-top:12px">Before you step<br>on the mat,<br><em>just breathe.</em></h2>
+<p class="breathText">Breath connects movement and stillness throughout your practice here. Try a few quiet breaths with this guided lotus.</p>
+<div class="breathControls"><button class="btn" id="breathStart" aria-pressed="false">Start breathing</button><button class="btn light" id="breathReset">Reset</button></div>
+<label for="breathRange">Or move the slider to open the lotus<input class="range" type="range" id="breathRange" min="0" max="100" value="30"></label>
+<p class="counter" id="breathCount" aria-live="polite">You can also drag the lotus upward or downward.</p>
+<p class="small">Visit the <a href="#meditation">meditation classes</a> to learn more about Self-Inquiry Meditation.</p>
+</div>
+<div class="lotusWrap"><svg class="lotus" id="lotus" viewBox="0 0 400 400" role="img" aria-label="Interactive breathing lotus"><circle cx="200" cy="200" r="185" fill="none" stroke="#b997b0"/><circle cx="200" cy="200" r="155" fill="none" stroke="#cbb0c5" stroke-dasharray="3 8"/><g class="petals" id="petals"></g></svg><div class="breathLabel"><span id="breathWord">Breathe</span><small id="breathSub">in your own time</small></div></div>
+</div></section>
+
+<section class="section" id="practice"><div class="wrap">
+<div class="center reveal"><p class="eyebrow">Find your practice</p><h2 style="margin-top:12px">There is room for<br><em>every kind of student.</em></h2></div>
+<div class="practiceLayout">
+<div class="practiceTabs" role="tablist" aria-label="Practices and services">
+<button class="tab" role="tab" data-tab="p-yoga">Yoga</button><button class="tab" role="tab" data-tab="p-private">Private sessions</button><button class="tab" role="tab" data-tab="meditation">Meditation</button><button class="tab" role="tab" data-tab="p-healing">Healing arts</button>
+</div>
+<div>
+<div class="practicePanel panel" id="p-yoga" role="tabpanel">
+<article class="item"><h3>Beginner Basics</h3><p>A slower introduction to simple postures, breath and alignment, using props and modifications. For new students and those returning to practice.</p></article>
+<article class="item"><h3>All-Levels Yoga</h3><p>Postures, breath work, relaxation, meditation and yogic philosophy, adapted to each student's experience and ability.</p></article>
+<article class="item"><h3>Restorative Yoga</h3><p>Gentle, fully supported Hatha poses using blankets, bolsters and straps to help release tension.</p></article>
+<article class="item"><h3>Yin Yoga</h3><p>Slow, passive stretches for students of all levels, with time to explore the connection between body and mind.</p></article>
+<article class="item"><h3>Kripalu Yoga</h3><p>Compassionate self-observation and flowing breath. Choose the level of physical intensity that feels right for you.</p></article>
+<article class="item"><h3>Prenatal Yoga</h3><p>A series of postures and breath work to support each stage of pregnancy. No previous yoga experience is needed.</p></article>
+</div>
+<div class="practicePanel panel" id="p-private" role="tabpanel" hidden>
+<article class="item"><h3>Private yoga</h3><p>One teacher and one student, with guidance tailored to your needs and goals.</p><span class="price">1 hour, $100</span><button class="btn light" style="margin-top:18px" data-open data-choice="Private yoga">Ask about private yoga</button></article>
+<article class="item"><h3>Private group classes</h3><p>Custom classes arranged on request and designed around your group's needs.</p><button class="btn light" style="margin-top:18px" data-open data-choice="Private group class">Ask about a group class</button></article>
+</div>
+<div class="practicePanel panel" id="meditation" role="tabpanel" hidden>
+<article class="item"><h3>Self-Inquiry Meditation</h3><p>Inspired by Sri Ramana Maharshi. Sessions generally include 50 minutes of silent meditation followed by a recording from Dr. Bhagwan Awatramani.</p><span class="price">Morning meditation, $10</span></article>
+<article class="item"><h3>Private meditation</h3><p>Private meditation and consultations are available by appointment.</p><span class="price">30 minutes, $50<br>1 hour, $100</span></article>
+</div>
+<div class="practicePanel panel" id="p-healing" role="tabpanel" hidden>
+<article class="item"><h3>Swedish Massage</h3><p>A full body massage designed to ease tension and support well-being.</p><span class="price">30 minutes or 1 hour</span></article>
+<article class="item"><h3>Abhyanga Massage</h3><p>Traditional Ayurvedic full body massage with warm, soothing oils.</p><span class="price">1 hour 15 minutes, $120</span></article>
+<article class="item"><h3>Ayurvedic Head Massage</h3><p>Mukabyhanga treatment focusing on the head and marma points.</p><span class="price">1 hour, $100</span></article>
+<article class="item"><h3>Raindrop Technique</h3><p>A treatment using eight organic essential oils applied along the spine and back muscles.</p><span class="price">1.5 hours, $130</span></article>
+<article class="item"><h3>Yogassage</h3><p>Yoga and stretching combined with massage techniques.</p><span class="price">1 hour, $100</span></article>
+<article class="item"><h3>Book a treatment</h3><p>Appointments for healing arts are scheduled by phone.</p><a class="btn" style="margin-top:18px" href="tel:+18564289955">Call (856) 428-9955</a></article>
+</div>
+</div></div>
+</div></section>
+
+<section class="section schedule" id="schedule"><div class="wrap">
+<div class="scheduleHead reveal"><div><p class="eyebrow">Plan your week</p><h2 style="margin-top:12px">Choose your day.</h2></div><p>Join a live-streamed class from home, or meet Darlene in person on Monday evening.</p></div>
+<div class="tabs" id="weekTabs" role="tablist" aria-label="Weekly schedule"></div>
+<div id="weekPanels"></div>
+<div class="scheduleFoot"><p>Schedules can change. Please confirm details with the center before joining.</p><a class="btn" href="https://haddonfieldyogacenter.com/#content" target="_blank" rel="noopener">Class payment on the center's website</a></div>
+</div></section>
+
+<section class="section" id="rates"><div class="wrap rates">
+<div class="reveal"><p class="eyebrow">Class rates</p><h2 style="margin-top:12px">Come once.<br><em>Come back often.</em></h2><div class="trial"><p class="eyebrow">For new students</p><b>$30</b><strong>Three-class trial membership</strong><p>Valid for one month from purchase.</p></div></div>
+<div class="reveal"><div class="tabs" role="tablist" aria-label="Rate options"><button class="tab" role="tab" data-tab="r-basic">Basic rates</button><button class="tab" role="tab" data-tab="r-student">Students</button><button class="tab" role="tab" data-tab="r-unlimited">Unlimited</button></div>
+<div class="panel" id="r-basic" role="tabpanel"><div class="tableScroll"><table><thead><tr><th>Class</th><th>Drop-in</th><th>6 classes</th><th>12 classes</th></tr></thead><tbody><tr><td>1 hour</td><td>$15</td><td>$80</td><td>$155</td></tr><tr><td>1.5 hours</td><td>$18</td><td>$95</td><td>$175</td></tr><tr><td>1.75 hours</td><td>$21</td><td>$100</td><td>$190</td></tr></tbody></table></div></div>
+<div class="panel" id="r-student" role="tabpanel" hidden><div class="tableScroll"><table><thead><tr><th>Class</th><th>Drop-in</th><th>6 classes</th></tr></thead><tbody><tr><td>1 hour</td><td>$12</td><td>$60</td></tr><tr><td>1.5 hours</td><td>$14</td><td>$75</td></tr><tr><td>1.75 hours</td><td>$17</td><td>$90</td></tr></tbody></table></div></div>
+<div class="panel" id="r-unlimited" role="tabpanel" hidden><table><thead><tr><th>Unlimited membership</th><th>Price</th></tr></thead><tbody><tr><td>One month</td><td>$135</td></tr><tr><td>Three months</td><td>$375</td></tr><tr><td>Twelve months</td><td>$1,175</td></tr></tbody></table></div>
+<p class="small">Rates shown are from the center's <a href="https://haddonfieldyogacenter.com/pricing.html" target="_blank" rel="noopener">pricing page</a>. Live-stream and in-person payment options may differ; please call to confirm. Class cards are non-refundable and non-transferable.</p>
+</div></div></section>
+
+<section class="section about" id="about"><div class="wrap">
+<div class="aboutGrid"><div class="aboutPhotos reveal"><img src="../assets/yoga-center-of-haddonfield/leaves.webp" alt="Sunlight through a forest, illustrative photo" loading="lazy"><img src="../assets/yoga-center-of-haddonfield/stretch.webp" alt="Person practicing yoga, illustrative photo" loading="lazy"></div>
+<div class="reveal"><p class="eyebrow">Meet your guide</p><h2 style="margin-top:12px">A welcoming place<br><em>to keep learning.</em></h2><p>The Yoga Center of Haddonfield is guided by Darlene DePasquale, who brings over 30 years of meditation and yoga practice. The center welcomes students of all levels of experience, age and body type.</p><p>If you are unsure which class to take, call Darlene. She will help you find a place to begin.</p><a class="btn" href="tel:+18564334317">Talk to Darlene</a></div></div>
+<div class="training reveal"><div><p class="eyebrow">Go deeper</p><h3>200-hour yoga teacher training</h3><p style="margin:10px 0 0">After completing the program, graduates receive certification and are eligible for registration with Yoga Alliance.</p></div><a class="btn light" href="https://haddonfieldyogacenter.com/teachertraining.html" target="_blank" rel="noopener">Explore teacher training</a></div>
+</div></section>
+
+<section class="section" id="visit"><div class="wrap">
+<div class="center reveal"><p class="eyebrow">Know where to go</p><h2 style="margin-top:12px">Two places, <em>made clear.</em></h2></div>
+<div class="locations">
+<article class="location reveal"><p class="eyebrow">In-person class</p><h3>Haddonfield Fitness</h3><address>219 Haddonfield-Berlin Road<br>Suite G<br>Cherry Hill, NJ 08034</address><p>Monday, 7:15 to 8:30 PM<br>Yoga and Meditation with Darlene</p><div class="links"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=219+Haddonfield-Berlin+Road+Suite+G+Cherry+Hill+NJ+08034" target="_blank" rel="noopener">Directions to class</a><a class="btn light" href="tel:+18564334317">Call to sign up</a></div></article>
+<article class="location reveal"><p class="eyebrow">Mailing address and contact</p><h3>Yoga Center of Haddonfield</h3><address>230 Kings Highway East<br>Suite 131<br>Haddonfield, NJ 08033</address><p><a href="tel:+18564334317">(856) 433-4317</a><br><a href="mailto:info@haddonfieldyogacenter.com">info@haddonfieldyogacenter.com</a></p><div class="links"><button class="btn" data-open>Send a question</button><a class="btn light" href="https://www.facebook.com/pages/Yoga-Center-of-Haddonfield/259811569196?fref=ts" target="_blank" rel="noopener">Facebook</a></div></article>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><div><p><strong>Yoga Center of Haddonfield</strong></p><p>Nourish yourself.</p></div><div><p>Unofficial concept preview by Jedidiah Kudaisi.</p><p>Landscape and portrait yoga photos are illustrative stock images.</p></div></div></footer>
+
+<dialog id="inquiry" aria-labelledby="dialogTitle"><div class="dialogIn"><div class="dialogHead"><h2 id="dialogTitle">Let's find your<br><em>starting point.</em></h2><button class="close" aria-label="Close inquiry">×</button></div>
+<p class="small">This is a concept form. Nothing is sent to the center.</p>
+<form id="form"><label>Your name<input name="name" required autocomplete="name"></label><label>Email<input name="email" type="email" required autocomplete="email"></label><label>I'm interested in<select name="topic"></select></label><label>Message<textarea name="message" placeholder="Tell us how we can help"></textarea></label><button class="btn" type="submit">Preview my inquiry</button></form>
+<div id="result" hidden><h3 style="font-size:34px;margin:25px 0 12px">Your inquiry is ready.</h3><p id="summary"></p><p class="small">No message was sent. To contact the center, call Darlene.</p><a class="btn" style="margin-top:15px" href="tel:+18564334317">Call (856) 433-4317</a></div>
+</div></dialog>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(()=>{
+const $= (s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const touch=matchMedia('(pointer:coarse)').matches;
+document.documentElement.classList.add('js');
+
+const week={
+Monday:[['7:00 - 8:00 AM','Self-Inquiry Meditation','Darlene · Live-stream'],['10:00 - 11:30 AM','All Levels','Instructor to be confirmed · Live-stream'],['7:15 - 8:30 PM','Yoga and Meditation','Darlene · In person at Haddonfield Fitness, Cherry Hill']],
+Tuesday:[['6:00 - 7:00 PM','Yin Yoga','Sheila · Live-stream'],['7:15 - 8:30 PM','Restorative Yoga','Gwen · Live-stream']],
+Wednesday:[['7:00 - 8:00 AM','Self-Inquiry Meditation','Darlene · Live-stream'],['9:30 - 10:30 AM','Yoga Foundations','Nita · Live-stream'],['Please confirm','Vin/Yin','Lauren · Live-stream · Call for the current time']],
+Thursday:[['8:45 - 9:45 AM','All-Levels Yoga','Nita · Live-stream'],['10:00 - 11:00 AM','All-Level Hatha-style Yoga Series','Nicole · Live-stream'],['7:30 - 8:30 PM','Guided Meditation','Darlene · Live-stream']],
+Friday:[['10:00 - 11:45 AM','All-Levels Yoga','Darlene · Live-stream']],
+Saturday:[['7:00 - 8:00 AM','Root to Rise Flow Yoga','Jess · Live-stream'],['8:15 - 9:00 AM','Self-Inquiry Meditation','Darlene · Live-stream'],['10:00 - 11:30 AM','All-Levels Yoga','Darlene · Live-stream']],
+Sunday:[['9:30 - 11:00 AM','All Levels Yoga and Yoga Nidra','Katie · Live-stream']]
+};
+Object.entries(week).forEach(([day,rows])=>{
+ const id='d-'+day.toLowerCase();
+ const b=document.createElement('button');b.className='tab';b.role='tab';b.dataset.tab=id;b.textContent=day;b.dataset.dayname=day;
+ if(innerWidth<=800)b.textContent=day.slice(0,3);
+ b.setAttribute('aria-label',day);
+ $('#weekTabs').append(b);
+ const p=document.createElement('div');p.className='panel';p.id=id;p.role='tabpanel';p.hidden=true;
+ p.innerHTML=rows.map(r=>'<div class="classRow"><div class="time">'+r[0]+'</div><div><strong>'+r[1]+'</strong><span class="meta">'+r[2]+'</span></div><button class="btn" data-open data-choice="'+r[1]+' ('+day+')">Ask about class</button></div>').join('');
+ $('#weekPanels').append(p);
+});
+
+const topics=['Choosing my first class','Private yoga','Private group class','Meditation','Healing arts',...new Set(Object.values(week).flat().map(r=>r[1]))];
+const form=$('#form'),dlg=$('#inquiry'),result=$('#result');
+function setTopic(t){let o=[...form.elements.topic.options].find(x=>x.value===t);if(!o){o=new Option(t,t);form.elements.topic.add(o)}form.elements.topic.value=t}
+topics.forEach(t=>form.elements.topic.add(new Option(t,t)));
+
+function activate(t,focus=false){
+ const list=t.closest('[role=tablist]');
+ $$('[role=tab]',list).forEach(x=>{const on=x===t;x.setAttribute('aria-selected',String(on));x.tabIndex=on?0:-1;const p=document.getElementById(x.dataset.tab);p.hidden=!on;p.classList.toggle('active',on)});
+ if(focus)t.focus();
+}
+$$('[role=tablist]').forEach(list=>{
+ const ts=$$('[role=tab]',list);
+ ts.forEach((t,i)=>{t.id='tab-'+t.dataset.tab;t.setAttribute('aria-controls',t.dataset.tab);document.getElementById(t.dataset.tab).setAttribute('aria-labelledby',t.id);t.addEventListener('click',()=>activate(t));t.addEventListener('keydown',e=>{let n=null;if(e.key==='ArrowRight'||e.key==='ArrowDown')n=(i+1)%ts.length;if(e.key==='ArrowLeft'||e.key==='ArrowUp')n=(i-1+ts.length)%ts.length;if(e.key==='Home')n=0;if(e.key==='End')n=ts.length-1;if(n!==null){e.preventDefault();activate(ts[n],true)}})});
+ activate(ts[0]);
+});
+
+let lastFocus=null;
+function openDialog(choice){lastFocus=document.activeElement;if(choice)setTopic(choice);form.hidden=false;result.hidden=true;dlg.showModal();document.body.classList.add('locked');if(lenis)lenis.stop()}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openDialog(b.dataset.choice)});
+$('.close').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('close',()=>{document.body.classList.remove('locked');if(lenis)lenis.start();if(lastFocus)lastFocus.focus({preventScroll:true})});
+form.addEventListener('submit',e=>{e.preventDefault();const f=new FormData(form);$('#summary').textContent=f.get('name')+', your question about '+f.get('topic')+' is prepared.';form.hidden=true;result.hidden=false});
+
+const toggle=$('.menuToggle'),nav=$('#navigation');
+toggle.addEventListener('click',()=>{const on=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(on));toggle.textContent=on?'Close':'Menu'});
+$$('a',nav).forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='Menu'}));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');toggle.textContent='Menu';toggle.focus()}});
+
+let lenis=null;
+if(!reduce&&!touch&&window.Lenis){lenis=new Lenis({duration:1.1,smoothWheel:true,anchors:true});function lf(t){lenis.raf(t);requestAnimationFrame(lf)}requestAnimationFrame(lf)}
+
+const day=$('#day'),stage=$('#stage'),orb=$('#orb'),phases=$$('.phase'),dots=$$('[data-day]');
+const colors=[[248,216,188],[250,229,177],[225,174,174],[92,66,105]];
+let target=0,current=0;
+function progress(){const r=day.getBoundingClientRect();const off=innerWidth<=800?66:76;return Math.max(0,Math.min(1,(off-r.top)/(day.offsetHeight-stage.offsetHeight)))}
+function render(){
+ current=reduce?target:current+(target-current)*.12;
+ if(Math.abs(target-current)<.0005)current=target;
+ const p=current,idx=Math.min(3,Math.floor(p*4));
+ phases.forEach((x,i)=>x.classList.toggle('active',i===idx));
+ dots.forEach((x,i)=>x.setAttribute('aria-current',String(i===idx)));
+ const seg=Math.min(2,Math.floor(p*3)),f=Math.min(1,p*3-seg);
+ const c=colors[seg].map((v,i)=>Math.round(v+(colors[seg+1][i]-v)*f));
+ stage.style.background='rgb('+c.join(',')+')';
+ stage.style.color=p>.82?'#fff7ed':'#3b2230';
+ const mobile=innerWidth<=800;
+ const angle=Math.PI*(1-p);
+ const x=Math.cos(angle)*stage.clientWidth*(mobile?.23:.34);
+ const y=-Math.sin(angle)*stage.clientHeight*.10+stage.clientHeight*.04;
+ orb.style.transform='translate3d('+x+'px,'+y+'px,0)';
+ if(!reduce&&scrollY<1400){$('#heroSun').style.transform='translate3d(-50%,'+(-scrollY*.22)+'px,0)';$('#heroPhoto').style.transform='translate3d(-50%,'+(scrollY*.08)+'px,0)'}
+ requestAnimationFrame(render);
+}
+addEventListener('scroll',()=>{target=progress()},{passive:true});
+addEventListener('resize',()=>{target=progress()},{passive:true});
+dots.forEach(d=>d.addEventListener('click',()=>{
+ const i=+d.dataset.day;
+ if(reduce){target=current=(i+.5)/4;return}
+ const top=day.getBoundingClientRect().top+scrollY,off=innerWidth<=800?66:76;
+ const y=top-off+(day.offsetHeight-stage.offsetHeight)*(i+.5)/4;
+ if(lenis)lenis.scrollTo(y);else scrollTo({top:y,behavior:'smooth'});
+}));
+target=current=progress();requestAnimationFrame(render);
+
+const petals=$('#petals');
+let svg='';
+for(let i=0;i<12;i++)svg+='<path d="M200 200 C145 145 150 65 200 30 C250 65 255 145 200 200Z" fill="'+(i%2?'#c996ad':'#d8a6b6')+'" opacity=".86" transform="rotate('+i*30+' 200 200)"/>';
+for(let i=0;i<8;i++)svg+='<path d="M200 200 C165 160 165 105 200 80 C235 105 235 160 200 200Z" fill="'+(i%2?'#f4d9c8':'#fae9da')+'" transform="rotate('+i*45+' 200 200)"/>';
+petals.innerHTML=svg+'<circle cx="200" cy="200" r="76" fill="#fff7ed"/>';
+const lotus=$('#lotus'),range=$('#breathRange'),start=$('#breathStart');
+let running=false,began=0,raf=0;
+function breath(v){petals.style.setProperty('--b',(.55+v*.45).toFixed(3));range.value=Math.round(v*100)}
+function stop(){running=false;cancelAnimationFrame(raf);start.textContent='Start breathing';start.setAttribute('aria-pressed','false')}
+function tick(t){
+ if(!running)return;
+ if(!began)began=t;
+ const el=(t-began)/1000,cycle=el%10,count=Math.floor(el/10);
+ if(count>=3){stop();$('#breathWord').textContent='Well done';$('#breathSub').textContent='rest here a moment';$('#breathCount').textContent='Three breaths completed.';return}
+ let v,word,left;
+ if(cycle<4){v=cycle/4;word='Inhale';left=Math.ceil(4-cycle)}else{v=1-(cycle-4)/6;word='Exhale';left=Math.ceil(10-cycle)}
+ v=(1-Math.cos(Math.PI*v))/2;
+ breath(reduce?(cycle<4?.65:.35):v);
+ $('#breathWord').textContent=word;$('#breathSub').textContent=left+' seconds';
+ $('#breathCount').textContent='Breath '+(count+1)+' of 3';
+ raf=requestAnimationFrame(tick);
+}
+start.addEventListener('click',()=>{if(running){stop();$('#breathWord').textContent='Paused';$('#breathSub').textContent='resume whenever ready'}else{running=true;began=0;start.textContent='Pause';start.setAttribute('aria-pressed','true');raf=requestAnimationFrame(tick)}});
+$('#breathReset').addEventListener('click',()=>{stop();breath(.3);$('#breathWord').textContent='Breathe';$('#breathSub').textContent='in your own time';$('#breathCount').textContent='You can also drag the lotus upward or downward.'});
+function manual(v){stop();breath(v);$('#breathWord').textContent=v>.5?'Open':'Settle';$('#breathSub').textContent='at your own pace'}
+range.addEventListener('input',()=>manual(range.value/100));
+let drag=null;
+lotus.addEventListener('pointerdown',e=>{if(e.pointerType==='touch')return;drag=e.clientY;lotus.setPointerCapture(e.pointerId)});
+lotus.addEventListener('pointermove',e=>{if(drag===null)return;const r=lotus.getBoundingClientRect();manual(Math.max(0,Math.min(1,1-(e.clientY-r.top)/r.height)))});
+['pointerup','pointercancel'].forEach(ev=>lotus.addEventListener(ev,()=>drag=null));
+breath(.3);
+
+if(!reduce&&'IntersectionObserver'in window){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pending');io.unobserve(e.target)}}),{threshold:0,rootMargin:'0px 0px -30px 0px'});
+ $$('.reveal').forEach(el=>{el.classList.add('pending');io.observe(el)});
+}
+})();
+</script>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-yoga-center-of-haddonfield',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/yoga-center-of-haddonfield',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+</body>
+</html>
