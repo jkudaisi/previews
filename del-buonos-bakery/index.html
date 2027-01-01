@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<title>Del Buono's Bakery | Hot rolls off the belt since 1926</title>
+<meta name="description" content="Del Buono's Bakery, Del Buono's Pastries, DiBartolo Kakery and Carmen's Deli. South Jersey baking since 1926.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--flour:#fbf6ec;--paper:#f3e8d4;--crust:#c9822b;--deep:#6b3a17;--tomato:#c8412c;--basil:#3f6b45;--ink:#2a1c12;--line:rgba(42,28,18,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:Karla,system-ui,sans-serif;background:var(--flour);color:var(--ink);font-size:17px;line-height:1.55;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--tomato);outline-offset:3px}
+h1,h2,h3{font-family:"Alfa Slab One",serif;font-weight:400;line-height:1;letter-spacing:.005em}
+h2{font-size:clamp(38px,5.6vw,76px)}
+.wrap{width:min(1200px,calc(100% - 48px));margin:auto}
+.eyebrow{font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:13px;color:var(--tomato)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:999px;border:2px solid var(--ink);background:var(--ink);color:var(--flour);font-weight:800;text-decoration:none;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:var(--ink)}.btn.red{background:var(--tomato);border-color:var(--tomato)}
+.ticker{background:var(--tomato);color:#fff;font-weight:700;font-size:14px;overflow:hidden;white-space:nowrap}
+.ticker div{display:inline-block;padding:9px 0;animation:tick 38s linear infinite}
+.ticker span{margin:0 28px}
+@keyframes tick{to{transform:translateX(-50%)}}
+header.nav{position:sticky;top:0;z-index:40;background:rgba(251,246,236,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.brand{font-family:"Alfa Slab One";font-size:22px;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand i{font-style:normal;font-family:Karla;font-weight:800;font-size:11px;letter-spacing:.2em;border:2px solid var(--ink);border-radius:99px;padding:3px 8px}
+.nav ul{display:flex;gap:26px;list-style:none;font-weight:700;font-size:15px}.nav ul a{text-decoration:none}
+.nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+@media(max-width:860px){.nav ul{display:none}.brand i{display:none}}
+/* HERO */
+.hero{position:relative;min-height:calc(100svh - 100px);display:flex;flex-direction:column;overflow:hidden;background:radial-gradient(120% 80% at 50% 0%,#fffaf1 0%,var(--flour) 55%,var(--paper) 100%)}
+.hero-top{text-align:center;padding:clamp(30px,6vh,70px) 20px 0;position:relative;z-index:3}
+.stamp{display:inline-flex;gap:10px;align-items:center;border:2px dashed var(--deep);color:var(--deep);border-radius:99px;padding:6px 16px;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(54px,11vw,170px);color:var(--ink);margin:18px 0 6px;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--crust);-webkit-text-stroke:0}
+.hero p.lead{font-size:clamp(17px,1.6vw,21px);max-width:620px;margin:0 auto;color:#4a3626}
+.hero .ctas{display:flex;gap:12px;justify-content:center;margin-top:22px;flex-wrap:wrap}
+.belt-wrap{position:relative;flex:1;min-height:300px;margin-top:6px}
+#belt{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.belt-wrap.no3d{background:url(../assets/del-buonos-bakery/conveyor.webp) center 60%/cover}
+.belt-hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:3;background:rgba(42,28,18,.86);color:#fff;border-radius:99px;padding:9px 16px;font-weight:700;font-size:14px;white-space:nowrap;pointer-events:none}
+.bag{position:absolute;right:clamp(14px,3vw,40px);top:14px;z-index:4;display:flex;align-items:center;gap:10px;background:#fff;border:2px solid var(--ink);border-radius:16px;padding:8px 14px 8px 10px;font-weight:800;box-shadow:4px 4px 0 var(--ink);transition:transform .25s}
+.bag svg{width:34px;height:34px}.bag.pop{transform:scale(1.12) rotate(-3deg)}
+.bag small{display:block;font-weight:600;font-size:12px;color:#6b5645}
+.dozen{position:absolute;left:50%;top:18px;transform:translate(-50%,-20px);opacity:0;z-index:4;background:var(--basil);color:#fff;border-radius:14px;padding:10px 16px;font-weight:700;transition:.4s;max-width:min(92vw,460px);text-align:center;pointer-events:none}
+.dozen.show{opacity:1;transform:translate(-50%,0)}
+/* STATUS STRIP */
+.status{background:var(--ink);color:var(--flour)}
+.status .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.status div{padding:22px 18px;border-left:1px solid rgba(255,255,255,.12)}.status div:first-child{border-left:0}
+.status b{font-family:"Alfa Slab One";font-size:30px;font-weight:400;display:block;color:#ffcf8a}
+@media(max-width:700px){.status .wrap{grid-template-columns:1fr}.status div{border-left:0;border-top:1px solid rgba(255,255,255,.12);padding:16px 4px}.status div:first-child{border-top:0}}
+section{position:relative}
+/* TIMELINE (sticky horizontal) */
+.years{height:360vh;background:var(--paper)}
+.years .pin{position:sticky;top:66px;height:calc(100svh - 66px);overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.years .head{width:min(1200px,calc(100% - 48px));margin:0 auto 24px;display:flex;justify-content:space-between;align-items:end;gap:20px}
+.years .bar{height:6px;background:rgba(42,28,18,.12);border-radius:9px;width:220px;overflow:hidden}.years .bar i{display:block;height:100%;width:0;background:var(--tomato)}
+.track{display:flex;gap:28px;padding-left:max(24px,calc((100vw - 1200px)/2));will-change:transform}
+.card{flex:0 0 min(78vw,520px);background:var(--flour);border-radius:26px;overflow:hidden;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink)}
+.card img{width:100%;height:min(34vh,300px);object-fit:cover}
+.card .tx{padding:22px 24px 26px}
+.card .yr{font-family:"Alfa Slab One";font-size:46px;color:var(--crust);line-height:1}
+.card h3{font-size:24px;margin:8px 0}
+.card p{color:#4a3626;font-size:16px}
+/* MENU */
+.menu{padding:110px 0}
+.menu .top{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{border:2px solid var(--ink);background:transparent;border-radius:99px;padding:10px 18px;font-weight:800;font-size:15px}
+.tab[aria-selected=true]{background:var(--ink);color:var(--flour)}
+.panel{display:none;grid-template-columns:1.05fr 1fr;gap:34px;align-items:stretch}
+.panel.on{display:grid;animation:rise .45s ease}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+.panel figure{position:relative;border-radius:28px;overflow:hidden;min-height:420px}
+.panel figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.panel figure:hover img{transform:scale(1.04)}
+.panel figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92);border-radius:99px;padding:6px 14px;font-size:13px;font-weight:700}
+.items h3{font-size:34px;margin-bottom:10px}
+.items p{color:#4a3626;margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 13px;font-weight:600;font-size:15px}
+.chip small{display:block;font-weight:500;color:#7a6350;font-size:13px}
+.note{margin-top:18px;font-size:14px;color:#7a6350}
+@media(max-width:860px){.panel{grid-template-columns:1fr}.panel figure{min-height:300px}}
+/* OVENS */
+.ovens{padding:100px 0;background:var(--ink);color:var(--flour)}
+.ovens .eyebrow{color:#ffb36b}
+.ovens h2{color:var(--flour)}
+.ovens .sub{max-width:640px;color:#d9c8b3;margin:14px 0 26px}
+.holiday{display:flex;gap:12px;align-items:flex-start;background:#3a281b;border:1px dashed #ffb36b;border-radius:16px;padding:14px 16px;margin-bottom:24px;color:#f3e3cd;font-size:15px}
+.holiday b{color:#ffcf8a}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.filters button{border:2px solid #f3e3cd;background:transparent;color:#f3e3cd;border-radius:99px;padding:9px 16px;font-weight:800;font-size:14px}
+.filters button[aria-pressed=true]{background:#ffcf8a;border-color:#ffcf8a;color:var(--ink)}
+.grid6{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.shop{background:#342419;border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:22px;display:flex;flex-direction:column;gap:10px;transition:opacity .3s,transform .3s}
+.shop.hide{display:none}
+.shop h3{font-size:24px;color:#fff}
+.shop .kind{font-size:14px;color:#d9c8b3}
+.pill{align-self:flex-start;border-radius:99px;padding:5px 12px;font-weight:800;font-size:13px}
+.pill.open{background:#2f6b3d;color:#e9ffe9}.pill.closed{background:#5a2a20;color:#ffd9cf}
+.shop address{font-style:normal;color:#f3e3cd;font-size:15px}
+.shop .hrs{font-size:14px;color:#d9c8b3}
+.shop .acts{display:flex;gap:8px;margin-top:auto;flex-wrap:wrap}
+.shop .acts a,.shop .acts span{flex:1;min-width:120px;text-align:center;text-decoration:none;border-radius:12px;padding:11px 10px;font-weight:800;font-size:14px;background:#ffcf8a;color:var(--ink)}
+.shop .acts a.alt{background:transparent;border:2px solid #ffcf8a;color:#ffcf8a}
+.shop .acts span{background:#4a3626;color:#d9c8b3;font-weight:700}
+@media(max-width:960px){.grid6{grid-template-columns:1fr 1fr}}@media(max-width:620px){.grid6{grid-template-columns:1fr}}
+/* CARMENS */
+.deli{padding:110px 0;background:linear-gradient(180deg,var(--flour),var(--paper))}
+.deli .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.deli .photos{position:relative;height:520px}
+.deli .photos img{position:absolute;border-radius:24px;object-fit:cover;border:6px solid #fff;box-shadow:0 20px 50px rgba(42,28,18,.18)}
+.deli .photos img:nth-child(1){width:64%;height:78%;left:0;top:0;transform:rotate(-3deg)}
+.deli .photos img:nth-child(2){width:54%;height:60%;right:0;bottom:0;transform:rotate(4deg)}
+.press{display:grid;gap:12px;margin:24px 0}
+.press a{display:flex;justify-content:space-between;align-items:center;gap:12px;border:2px solid var(--ink);border-radius:16px;padding:16px 18px;text-decoration:none;font-weight:800;background:#fff;transition:transform .2s}
+.press a:hover{transform:translateX(6px)}
+.press a small{display:block;font-weight:600;color:#7a6350}
+@media(max-width:860px){.deli .wrap{grid-template-columns:1fr}.deli .photos{height:380px}}
+/* KAKERY */
+.kakery{padding:110px 0;background:#f7efe6}
+.kak{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.kak .cake{position:relative;border-radius:50% 50% 28px 28px;overflow:hidden;aspect-ratio:1/1.05;background:#eee;max-width:480px;justify-self:center;width:100%}
+.kak .cake img{width:100%;height:100%;object-fit:cover}
+.occ{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.occ button{border:2px solid var(--deep);background:#fff;color:var(--deep);border-radius:99px;padding:8px 15px;font-weight:800;font-size:14px}
+.occ button[aria-pressed=true]{background:var(--deep);color:#fff}
+.kak .row{display:flex;gap:10px;flex-wrap:wrap}
+.classes{margin-top:26px;border-top:1px solid var(--line);padding-top:20px;font-size:16px;color:#4a3626}
+@media(max-width:860px){.kak{grid-template-columns:1fr}}
+/* GALLERY */
+.gal{padding:90px 0 110px}
+.gal .strip{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:26px}
+.gal .strip img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;transition:transform .4s}
+.gal .strip img:hover{transform:translateY(-6px) rotate(-1deg)}
+@media(max-width:760px){.gal .strip{grid-template-columns:repeat(3,1fr)}}
+footer{background:var(--deep);color:#f3e3cd;padding:60px 0 90px}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer h3{font-size:28px;color:#fff;margin-bottom:10px}
+footer a{color:#ffcf8a}
+.credit{margin-top:30px;font-size:13px;opacity:.75}
+@media(max-width:760px){footer .wrap{grid-template-columns:1fr}}
+/* DRAWER */
+.scrim{position:fixed;inset:0;background:rgba(20,12,6,.55);opacity:0;pointer-events:none;transition:.3s;z-index:80}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(460px,100%);background:var(--flour);z-index:90;transform:translateX(105%);transition:transform .38s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.drawer .dh{display:flex;justify-content:space-between;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line)}
+.drawer .dh h3{font-size:26px}
+.drawer .x{width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);background:#fff;font-size:22px;line-height:1}
+.drawer .db{padding:20px 22px 40px;overflow-y:auto;flex:1;overscroll-behavior:contain}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:10px;border:2px solid var(--ink);border-radius:16px;padding:14px 16px;margin-bottom:10px;text-decoration:none;font-weight:800;background:#fff}
+.opt small{display:block;font-weight:600;color:#7a6350}
+.opt.soft{border-style:dashed;background:transparent}
+label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}
+input,select,textarea{width:100%;border:2px solid var(--line);border-radius:12px;padding:12px;background:#fff;font-size:16px}
+.ok{display:none;background:var(--basil);color:#fff;border-radius:14px;padding:14px;margin-top:14px;font-weight:600}
+.mobilebar{position:fixed;left:10px;right:10px;bottom:10px;z-index:50;display:none;gap:8px}
+.mobilebar a,.mobilebar button{flex:1;min-height:52px;border-radius:16px;font-weight:800;border:2px solid var(--ink);display:flex;align-items:center;justify-content:center;text-decoration:none;background:#fff;font-size:15px}
+.mobilebar button{background:var(--tomato);color:#fff;border-color:var(--tomato)}
+@media(max-width:760px){.mobilebar{display:flex}}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="ticker" aria-hidden="true"><div><span>Hot rolls fresh off the conveyor belt</span><span>Del Buono's Bakery since 1926</span><span>Del Buono's Pastries</span><span>DiBartolo Kakery</span><span>Carmen's Deli</span><span>Hot rolls fresh off the conveyor belt</span><span>Del Buono's Bakery since 1926</span><span>Del Buono's Pastries</span><span>DiBartolo Kakery</span><span>Carmen's Deli</span></div></div>
+<header class="nav"><div class="wrap">
+<a class="brand" href="#top">Del Buono's <i>1926 to 2026</i></a>
+<ul><li><a href="#case">The case</a></li><li><a href="#ovens">Shops &amp; hours</a></li><li><a href="#deli">Carmen's Deli</a></li><li><a href="#kakery">Kakery</a></li></ul>
+<button class="btn red" data-open="order">Order online</button>
+</div></header>
+<main id="top">
+<section class="hero" aria-label="Del Buono's Bakery">
+ <div class="hero-top">
+  <span class="stamp">100 years of South Jersey bread</span>
+  <h1>Off the belt<em>.</em></h1>
+  <p class="lead">Del Buono's has baked rolls, bread and pastries for South Jersey since 1926, using the original family recipes. Six shops, one oven tradition.</p>
+  <div class="ctas"><a class="btn" href="#ovens">Find an open shop</a><button class="btn ghost" data-open="order">Order online</button></div>
+ </div>
+ <div class="belt-wrap" id="beltWrap">
+  <canvas id="belt" aria-label="3D conveyor belt of fresh rolls. Tap a roll to bag it."></canvas>
+  <div class="bag" id="bag" aria-live="polite"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 13h24l-2 23H10z" fill="#e9d3ad" stroke="#2a1c12" stroke-width="2"/><path d="M14 13v-3a6 6 0 0 1 12 0v3" fill="none" stroke="#2a1c12" stroke-width="2"/><text x="20" y="29" font-size="8" text-anchor="middle" font-family="Arial" font-weight="700" fill="#c8412c">DB</text></svg><div><span id="bagN">0</span> in the bag<small>tap a roll</small></div></div>
+  <div class="dozen" id="dozen">That's a dozen. Haddon Heights opens at 6AM every day.</div>
+  <div class="belt-hint" id="hint">Tap a roll to bag it</div>
+ </div>
+</section>
+<div class="status"><div class="wrap">
+ <div><b id="openCount">6</b>shops, <span id="openWord">checking hours</span></div>
+ <div><b>1926</b>original Del Buono family recipes</div>
+ <div><b>6AM</b>earliest rolls, Haddon Heights, every day</div>
+</div></div>
+
+<section class="years" id="years" aria-label="A century of baking">
+ <div class="pin">
+  <div class="head"><div><span class="eyebrow">A century, four chapters</span><h2>Still the same rolls.</h2></div><div class="bar" aria-hidden="true"><i id="yearsBar"></i></div></div>
+  <div class="track" id="track">
+   <article class="card"><img src="../assets/del-buonos-bakery/rack.webp" alt="Fresh rolls cooling on bakery racks" loading="lazy"><div class="tx"><div class="yr">1926</div><h3>The Del Buono family starts baking</h3><p>Authentic Italian breads and rolls for Camden County families, made from family recipes.</p></div></article>
+   <article class="card"><img src="../assets/del-buonos-bakery/conveyor.webp" alt="Rolls traveling down the conveyor belt" loading="lazy"><div class="tx"><div class="yr">2013</div><h3>Tom Whitman takes the ovens</h3><p>Tom Whitman bought the Haddon Heights bakery he visited as a kid with his mom. The rolls still follow the original Del Buono family recipes.</p></div></article>
+   <article class="card"><img src="../assets/del-buonos-bakery/roll-up.webp" alt="Baked roll-up with pepperoni" loading="lazy"><div class="tx"><div class="yr">Deli</div><h3>Carmen's Deli joins the family</h3><p>Carmen's Deli becomes part of the Del Buono's family, today in Bellmawr and Stratford.</p></div></article>
+   <article class="card"><img src="../assets/del-buonos-bakery/storefront.webp" alt="Del Buono's Pastries storefront on Haddon Avenue" loading="lazy"><div class="tx"><div class="yr">2026</div><h3>Pastries and the Kakery open</h3><p>Del Buono's Pastries and DiBartolo Kakery open at 15 Haddon Ave, with cake artist Al DiBartolo.</p></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="menu wrap" id="case" aria-label="What's in the case">
+ <div class="top"><div><span class="eyebrow">What's in the case</span><h2>Pick a shelf.</h2></div>
+ <div class="tabs" role="tablist" aria-label="Menu categories">
+  <button class="tab" role="tab" data-tab="bread" aria-selected="true">Bread &amp; rolls</button>
+  <button class="tab" role="tab" data-tab="donuts" aria-selected="false">Donuts</button>
+  <button class="tab" role="tab" data-tab="danish" aria-selected="false">Danish &amp; buns</button>
+  <button class="tab" role="tab" data-tab="cookies" aria-selected="false">Cookies &amp; cakes</button>
+ </div></div>
+ <div class="panel on" id="p-bread" role="tabpanel"><figure><img src="../assets/del-buonos-bakery/rolls.webp" alt="Crusty Del Buono's rolls" loading="lazy"><figcaption>Del Buono's rolls</figcaption></figure>
+  <div class="items"><h3>Bread &amp; rolls</h3><p>Fresh-baked rolls, artisan breads and dough products, made from scratch in-house every day with the original Del Buono family recipes.</p>
+  <div class="chips"><span class="chip">Hot rolls<small>off the conveyor, Haddon Heights</small></span><span class="chip">Italian bread</span><span class="chip">Artisan breads</span><span class="chip">Dough products</span><span class="chip">Bagels<small>Haddon Twp pastry shop</small></span></div>
+  <p class="note">Prices are set in each shop. Ask the counter or order online.</p></div></div>
+ <div class="panel" id="p-donuts" role="tabpanel"><figure><img src="../assets/del-buonos-bakery/cream.webp" alt="Cream filled donuts" loading="lazy"><figcaption>From the pastry case</figcaption></figure>
+  <div class="items"><h3>Donuts &amp; crullers</h3><p>The pastry case at Del Buono's Pastries on Haddon Ave fills up every morning.</p>
+  <div class="chips"><span class="chip">Powdered cream donuts</span><span class="chip">Granulated cream donuts</span><span class="chip">Powdered jelly donuts</span><span class="chip">Cinnamon sugar jelly donuts</span><span class="chip">Bismarks</span><span class="chip">Boston cream donuts</span><span class="chip">Apple cider cruller</span><span class="chip">Sour cream cruller</span><span class="chip">Powder twist</span><span class="chip">Sugared twist</span></div></div></div>
+ <div class="panel" id="p-danish" role="tabpanel"><figure><img src="../assets/del-buonos-bakery/cinnamon.webp" alt="Cinnamon buns" loading="lazy"><figcaption>Cinnamon buns</figcaption></figure>
+  <div class="items"><h3>Danish &amp; buns</h3><p>Flaky, buttery and made for the morning coffee stop.</p>
+  <div class="chips"><span class="chip">Danish<small>cherry, lemon, cheese, blueberry, pineapple</small></span><span class="chip">Coconut rings</span><span class="chip">Fruit pinwheels</span><span class="chip">Mini Danish</span><span class="chip">Cinnamon buns<small>raisin, almond, walnut, pecan</small></span><span class="chip">Honey buns<small>plain, nut crusted pecan</small></span><span class="chip">Mini honey buns</span><span class="chip">Tea biscuits</span><span class="chip">Cranberry scones</span><span class="chip">Muffins<small>blueberry, corn, pumpkin, chocolate chip, chocolate, banana</small></span></div></div></div>
+ <div class="panel" id="p-cookies" role="tabpanel"><figure><img src="../assets/del-buonos-bakery/honeybun.webp" alt="Nut crusted honey buns" loading="lazy"><figcaption>Nut crusted honey buns</figcaption></figure>
+  <div class="items"><h3>Cookies &amp; cakes</h3><p>Bag them by the dozen or pick up a cake for the table.</p>
+  <div class="chips"><span class="chip">Large butter cutout</span><span class="chip">Large chocolate chip</span><span class="chip">Butter bag</span><span class="chip">Chocolate chip bag</span><span class="chip">Vanilla wafer</span><span class="chip">Scotch wafer</span><span class="chip">Lemon snaps</span><span class="chip">Hollywood hills</span><span class="chip">Coconut raspberry</span><span class="chip">Macaroons<small>almond, coconut</small></span><span class="chip">Cheese pies</span><span class="chip">Snowflake rolls</span><span class="chip">Pound cake<small>7 inch, 10 inch round, loaves</small></span><span class="chip">Carrot cake</span><span class="chip">Red velvet cake</span><span class="chip">Brownies</span></div></div></div>
+</section>
+
+<section class="ovens" id="ovens" aria-label="Shops and hours">
+ <div class="wrap">
+  <span class="eyebrow">Which oven is open?</span><h2>Six shops. Live hours.</h2>
+  <p class="sub">Every phone number taps to call and every address opens directions. Open or closed is worked out from each shop's regular hours, right now.</p>
+  <div class="holiday"><span aria-hidden="true">&#9733;</span><div><b>Holiday hours:</b> one dated notice lives here when a holiday changes the schedule, and it comes down the day after. Regular hours are shown below.</div></div>
+  <div class="filters" role="group" aria-label="Filter shops">
+   <button data-f="all" aria-pressed="true">All shops</button><button data-f="bread" aria-pressed="false">Bread &amp; rolls</button><button data-f="deli" aria-pressed="false">Carmen's Deli</button><button data-f="pastry" aria-pressed="false">Pastries &amp; cakes</button><button data-f="open" aria-pressed="false">Open now</button>
+  </div>
+  <div class="grid6" id="shops"></div>
+ </div>
+</section>
+
+<section class="deli" id="deli" aria-label="Carmen's Deli">
+ <div class="wrap">
+  <div class="photos reveal"><img src="../assets/del-buonos-bakery/pretzelpizza.webp" alt="Baked specialty from the Del Buono's ovens" loading="lazy"><img src="../assets/del-buonos-bakery/italian.webp" alt="Italian rolls" loading="lazy"></div>
+  <div class="reveal"><span class="eyebrow">Carmen's Deli</span><h2>More than a deli.</h2>
+  <p style="margin-top:14px;color:#4a3626">Carmen's Deli is part of the Del Buono's family, in Bellmawr and Stratford. Party trays cover everything from office lunches to family celebrations.</p>
+  <div class="press">
+   <a href="https://www.foodnetwork.com/restaurants/nj/bellmawr/carmens-deli-restaurant" target="_blank" rel="noopener">The Food Network<small>The Best Thing I Ever Ate</small><span aria-hidden="true">&#8599;</span></a>
+   <a href="https://carmensdeli.com/" target="_blank" rel="noopener">South Jersey Magazine<small>Sandwich Supremacy</small><span aria-hidden="true">&#8599;</span></a>
+  </div>
+  <div class="row" style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn" href="tel:+18569317203">Call Bellmawr</a><a class="btn ghost" href="tel:+18566272778">Call Stratford</a><button class="btn ghost" data-open="trays">Ask about party trays</button></div>
+  </div>
+ </div>
+</section>
+
+<section class="kakery" id="kakery" aria-label="DiBartolo Kakery">
+ <div class="wrap kak">
+  <div class="reveal"><span class="eyebrow">DiBartolo Kakery at Del Buono's Pastries</span><h2>Cakes worth the moment.</h2>
+   <p style="margin-top:14px;color:#4a3626">Led by nationally recognized cake artist Al DiBartolo, the Kakery designs custom cakes for weddings, milestone birthdays, baby showers, anniversaries, graduations and corporate celebrations. Pick what you're celebrating and start a consultation.</p>
+   <div class="occ" role="group" aria-label="Occasion"><button aria-pressed="true">Wedding</button><button aria-pressed="false">Birthday</button><button aria-pressed="false">Baby shower</button><button aria-pressed="false">Anniversary</button><button aria-pressed="false">Graduation</button><button aria-pressed="false">Corporate</button></div>
+   <div class="row"><button class="btn red" data-open="cake" id="cakeBtn">Start a wedding cake consult</button><a class="btn ghost" href="tel:+16097069070">Call for a consultation</a></div>
+   <div class="classes"><b>Kakery classes.</b> Hands-on decorating classes with Al, a new theme each time, and you take your cake home. Space is limited; register at (856) 854-3094 or at 15 Haddon Ave.</div>
+  </div>
+  <div class="cake reveal"><img src="../assets/del-buonos-bakery/cake.webp" alt="White tiered cake with sugar flowers by DiBartolo Kakery" loading="lazy"></div>
+ </div>
+</section>
+
+<section class="gal wrap" aria-label="From the ovens">
+ <span class="eyebrow">From the ovens this week</span><h2>Fresh out.</h2>
+ <div class="strip">
+  <img src="../assets/del-buonos-bakery/glazed.webp" alt="Glazed donuts" loading="lazy"><img src="../assets/del-buonos-bakery/kaiser.webp" alt="Kaiser rolls" loading="lazy"><img src="../assets/del-buonos-bakery/jelly.webp" alt="Iced jelly donuts" loading="lazy"><img src="../assets/del-buonos-bakery/seeded.webp" alt="Seeded Italian loaves" loading="lazy"><img src="../assets/del-buonos-bakery/bagels.webp" alt="Bagels" loading="lazy"><img src="../assets/del-buonos-bakery/crullers.webp" alt="Donuts fresh from the fryer" loading="lazy">
+ </div>
+</section>
+</main>
+<footer><div class="wrap">
+ <div><h3>Del Buono's Bakery</h3><p>319 South Black Horse Pike, Haddon Heights, NJ 08035<br><a href="tel:+18565469585">856.546.9585</a>, open every day 6AM to 6PM</p>
+ <p style="margin-top:12px"><a href="https://www.instagram.com/del_buonos_pastries/" target="_blank" rel="noopener">Instagram</a> &middot; <a href="https://www.facebook.com/DelBuonosBakery" target="_blank" rel="noopener">Facebook</a> &middot; <a href="https://www.toasttab.com/del-buonos-bakery-hh/rewardsSignup" target="_blank" rel="noopener">Rewards</a></p></div>
+ <div><h3>Shops</h3><p>Haddon Heights<br>Haddon Twp / Westmont<br>Stratford<br>Marlton<br>Swedesboro / Logan<br>Bellmawr</p></div>
+ <div><h3>Order</h3><p><button class="btn red" data-open="order" style="min-height:44px">Order online</button></p><p style="margin-top:10px"><a href="https://order.toasttab.com/egiftcards/del-buonos-bakery-hh" target="_blank" rel="noopener">Gift cards</a></p></div>
+</div><div class="wrap credit">Unofficial concept preview by Jedidiah Kudaisi for Del Buono's Bakery. Photos from Del Buono's. Not affiliated; forms on this page do not send.</div></footer>
+
+<nav class="mobilebar" aria-label="Quick actions"><a href="#ovens">Shops &amp; hours</a><button data-open="order">Order online</button></nav>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle" aria-hidden="true">
+ <div class="dh"><h3 id="dTitle">Order online</h3><button class="x" id="dClose" aria-label="Close">&times;</button></div>
+ <div class="db" id="dBody"></div>
+</aside>
+<script>(function(){try{if(navigator.webdriver||/bot|crawl|spider|headless|preview|scan/i.test(navigator.userAgent)||/[?&]nc=1/.test(location.search))return;var k='v-del-buonos-bakery',t=Date.now(),s=parseInt(localStorage.getItem(k)||'0',10);if(s&&t-s<216e5)return;localStorage.setItem(k,String(t));fetch('https://abacus.jasoncameron.dev/hit/jedprev-e1d799bff9/del-buonos-bakery',{keepalive:true}).catch(function(){})}catch(e){}})();</script>
+<script src="../assets/del-buonos-bakery/three.min.js"></script>
+<script>
+(function(){
+"use strict";
+var SHOPS=[
+ {id:"hh",name:"Haddon Heights",kind:"Del Buono's Bakery. Hot rolls fresh off the conveyor belt.",tags:["bread"],addr:"319 South Black Horse Pike, Haddon Heights, NJ 08035",tel:"+18565469585",telTxt:"856.546.9585",h:[[6,18],[6,18],[6,18],[6,18],[6,18],[6,18],[6,18]],txt:"Every day 6AM to 6PM",order:"https://order.toasttab.com/online/del-buonos-bakery-hh"},
+ {id:"ht",name:"Haddon Twp / Westmont",kind:"Del Buono's Pastries and DiBartolo Kakery. Donuts, pastries, cakes, bagels.",tags:["pastry"],addr:"15 Haddon Ave, Haddon Twp, NJ",tel:"+18568543094",telTxt:"(856) 854-3094",h:[[7,16],[7,16],[7,19],[7,19],[7,19],[7,19],[7,19]],txt:"Sun and Mon 7AM to 4PM, Tue to Sat 7AM to 7PM",order:"https://order.toasttab.com/online/del-buonos-bakery-haddon-twnp-15-haddon-avenue"},
+ {id:"st",name:"Stratford",kind:"Fresh bread delivered daily. Carmen's Deli.",tags:["bread","deli"],addr:"303 South White Horse Pike, Stratford, NJ 08084",tel:"+18566272778",telTxt:"856.627.2778",h:[[8,18],[8,18],[8,18],[8,18],[8,18],[8,18],[8,18]],txt:"Every day 8AM to 6PM",order:"https://www.toasttab.com/del-buonos-bakery-stratford"},
+ {id:"ml",name:"Marlton",kind:"Fresh bread delivered daily.",tags:["bread"],addr:"34 West Route 70, Marlton, NJ 08053",tel:"",telTxt:"",h:[[8,15],[8,18],[8,18],[8,18],[8,18],[8,18],[8,16]],txt:"Mon to Fri 8AM to 6PM, Sat 8AM to 4PM, Sun 8AM to 3PM",order:""},
+ {id:"sw",name:"Swedesboro / Logan",kind:"Fresh bread delivered daily. Cakes, pastries.",tags:["bread","pastry"],addr:"8 Village Center Dr, Swedesboro, NJ 08085",tel:"+18564907050",telTxt:"856.490.7050",h:[[9,15],[10,18],[10,18],[10,18],[10,18],[10,18],[9,16]],txt:"Mon to Fri 10AM to 6PM, Sat 9AM to 4PM, Sun 9AM to 3PM",order:""},
+ {id:"bm",name:"Bellmawr",kind:"Carmen's Deli.",tags:["deli"],addr:"42 East Browning Road, Bellmawr, NJ 08031",tel:"+18569317203",telTxt:"856.931.7203",h:[[8,18],[8,18],[8,18],[8,18],[8,18],[8,18],[8,18]],txt:"Every day 8AM to 6PM",order:"https://www.toasttab.com/del-buonos-bakery-bellmawr"}
+];
+function nyNow(){var p=new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());var o={};p.forEach(function(x){o[x.type]=x.value});var d=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(o.weekday);var hr=parseInt(o.hour,10)%24;return{d:d,t:hr+parseInt(o.minute,10)/60}}
+function fmt(h){var ap=h>=12?"PM":"AM";var x=h%12||12;return x+ap}
+function status(s){var n=nyNow(),r=s.h[n.d];if(n.t>=r[0]&&n.t<r[1])return{open:true,label:"Open now, until "+fmt(r[1])};for(var i=0;i<8;i++){var dd=(n.d+i)%7,rr=s.h[dd];if(i===0&&n.t<rr[0])return{open:false,label:"Closed, opens "+fmt(rr[0])+" today"};if(i>0)return{open:false,label:"Closed, opens "+fmt(rr[0])+(i===1?" tomorrow":" "+["Sun","Mon","Tue","Wed","Thu","Fri","Sat"][dd])}}return{open:false,label:"Closed"}}
+var grid=document.getElementById("shops");
+function maps(a){return "https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent("Del Buono's "+a)}
+function render(){var c=0;grid.innerHTML=SHOPS.map(function(s){var st=status(s);if(st.open)c++;return '<article class="shop" data-tags="'+s.tags.join(" ")+'" data-open="'+st.open+'"><span class="pill '+(st.open?"open":"closed")+'">'+st.label+'</span><h3>'+s.name+'</h3><div class="kind">'+s.kind+'</div><address>'+s.addr+'</address><div class="hrs">'+s.txt+'</div><div class="acts">'+(s.tel?'<a href="tel:'+s.tel+'">Call '+s.telTxt+'</a>':'<span>Phone: confirm with shop</span>')+'<a class="alt" href="'+maps(s.addr)+'" target="_blank" rel="noopener">Directions</a></div></article>'}).join("");document.getElementById("openCount").textContent=c;document.getElementById("openWord").textContent=c===1?"open right now":"open right now";applyF()}
+var curF="all";function applyF(){grid.querySelectorAll(".shop").forEach(function(el){var ok=curF==="all"||(curF==="open"?el.dataset.open==="true":el.dataset.tags.indexOf(curF)>-1);el.classList.toggle("hide",!ok)})}
+document.querySelectorAll(".filters button").forEach(function(b){b.addEventListener("click",function(){curF=b.dataset.f;document.querySelectorAll(".filters button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});applyF()})});
+render();setInterval(render,60000);
+/* tabs */
+document.querySelectorAll(".tab").forEach(function(t){t.addEventListener("click",function(){document.querySelectorAll(".tab").forEach(function(x){x.setAttribute("aria-selected",x===t)});document.querySelectorAll(".panel").forEach(function(p){p.classList.toggle("on",p.id==="p-"+t.dataset.tab)})})});
+/* occasions */
+var occ="Wedding";document.querySelectorAll(".occ button").forEach(function(b){b.addEventListener("click",function(){occ=b.textContent;document.querySelectorAll(".occ button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});document.getElementById("cakeBtn").textContent="Start a "+occ.toLowerCase()+" cake consult"})});
+/* drawer */
+var drawer=document.getElementById("drawer"),scrim=document.getElementById("scrim"),body=document.getElementById("dBody"),title=document.getElementById("dTitle");
+function orderHTML(){return '<p style="margin-bottom:14px;color:#4a3626">Pick a shop. Each button opens that shop\'s real ordering page.</p>'+SHOPS.map(function(s){if(s.order)return '<a class="opt" href="'+s.order+'" target="_blank" rel="noopener"><span>'+s.name+'<small>'+status(s).label+'</small></span><span aria-hidden="true">&#8599;</span></a>';return s.tel?'<a class="opt soft" href="tel:'+s.tel+'"><span>'+s.name+'<small>Order by phone, '+s.telTxt+'</small></span><span aria-hidden="true">&#9742;</span></a>':'<div class="opt soft"><span>'+s.name+'<small>Walk in, '+s.txt+'</small></span></div>'}).join("")+'<p style="margin:16px 0 8px;font-weight:800">Delivery from the pastry shop</p><a class="opt" href="https://www.grubhub.com/restaurant/del-buonos-pastries-15-haddon-ave-collingswood/15552128" target="_blank" rel="noopener"><span>GrubHub</span><span aria-hidden="true">&#8599;</span></a><a class="opt" href="https://www.ubereats.com/store/del-buonos-bakery/_E9SJl2gWFCMDvP6Ukt1DQ" target="_blank" rel="noopener"><span>Uber Eats</span><span aria-hidden="true">&#8599;</span></a>'}
+function formHTML(kind){var cake=kind==="cake";return '<p style="color:#4a3626">'+(cake?'Tell the Kakery about your '+occ.toLowerCase()+'. Concept form: on the live site this would go straight to the Kakery.':'Tell Carmen\'s what you are planning. Concept form: on the live site this would go to the deli.')+'</p><form id="inq"><label for="f1">Your name</label><input id="f1" required autocomplete="name"><label for="f2">Phone</label><input id="f2" type="tel" required autocomplete="tel"><label for="f3">Date</label><input id="f3" type="date" required><label for="f4">'+(cake?'Guests':'Headcount')+'</label><select id="f4"><option>Under 25</option><option>25 to 75</option><option>75 to 150</option><option>150 plus</option></select><label for="f5">'+(cake?'Your vision':'What you need')+'</label><textarea id="f5" rows="3" placeholder="'+(cake?'Flavors, colors, tiers':'Trays, sandwiches, bread')+'"></textarea><button class="btn red" style="width:100%;margin-top:16px" type="submit">Send request</button></form><div class="ok" id="ok">Got it. This is a concept, so nothing was sent. On the real site, the '+(cake?'Kakery':'deli')+' would call you back to confirm.</div>'+(cake?'<a class="opt soft" style="margin-top:14px" href="tel:+16097069070"><span>Prefer to talk?<small>Schedule a consultation by phone</small></span><span aria-hidden="true">&#9742;</span></a>':'<a class="opt soft" style="margin-top:14px" href="tel:+18569317203"><span>Call Carmen\'s Bellmawr<small>856.931.7203</small></span><span aria-hidden="true">&#9742;</span></a>')}
+var lastF=null;
+function openD(kind,src){lastF=src||null;title.textContent=kind==="order"?"Order online":kind==="cake"?"Cake consultation":"Party trays";body.innerHTML=kind==="order"?orderHTML():formHTML(kind);drawer.classList.add("on");scrim.classList.add("on");drawer.setAttribute("aria-hidden","false");var f=body.querySelector("#inq");if(f)f.addEventListener("submit",function(e){e.preventDefault();f.style.display="none";body.querySelector("#ok").style.display="block"});setTimeout(function(){document.getElementById("dClose").focus()},50)}
+function closeD(){drawer.classList.remove("on");scrim.classList.remove("on");drawer.setAttribute("aria-hidden","true");if(lastF)lastF.focus()}
+document.querySelectorAll("[data-open]").forEach(function(b){b.addEventListener("click",function(){openD(b.dataset.open,b)})});
+document.getElementById("dClose").addEventListener("click",closeD);scrim.addEventListener("click",closeD);document.addEventListener("keydown",function(e){if(e.key==="Escape")closeD()});
+/* reveal */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.15});document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
+/* timeline */
+var years=document.getElementById("years"),track=document.getElementById("track"),bar=document.getElementById("yearsBar");
+function tl(){var r=years.getBoundingClientRect(),tot=years.offsetHeight-innerHeight+66,p=Math.min(1,Math.max(0,-r.top/tot));var max=track.scrollWidth-innerWidth+Math.max(24,(innerWidth-1200)/2);track.style.transform="translate3d("+(-p*Math.max(0,max))+"px,0,0)";bar.style.width=(p*100)+"%"}
+var tk=false;addEventListener("scroll",function(){if(!tk){tk=true;requestAnimationFrame(function(){tl();tk=false})}},{passive:true});addEventListener("resize",tl);tl();
+/* 3D belt */
+var wrap=document.getElementById("beltWrap"),cv=document.getElementById("belt");
+var ok3d=false;try{ok3d=!!window.THREE&&!!(cv.getContext("webgl2")||cv.getContext("webgl"))}catch(e){}
+if(!ok3d){wrap.classList.add("no3d");document.getElementById("hint").textContent="Hot rolls fresh off the conveyor belt";return}
+var T=THREE,mobile=matchMedia("(max-width:760px)").matches;
+var R=new T.WebGLRenderer({canvas:cv,antialias:!mobile,alpha:true,powerPreference:"high-performance"});
+R.setPixelRatio(Math.min(devicePixelRatio,mobile?1.5:1.75));if(R.outputColorSpace!==undefined)R.outputColorSpace=T.SRGBColorSpace;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.05;
+var S=new T.Scene(),C=new T.PerspectiveCamera(32,1,.1,100);
+S.add(new T.HemisphereLight(0xfff4e0,0x6b4a2a,1.1));var key=new T.DirectionalLight(0xffe2b8,2.2);key.position.set(3,7,5);S.add(key);var rim=new T.DirectionalLight(0xffffff,.7);rim.position.set(-6,3,-4);S.add(rim);
+function canvasTex(w,h,fn){var c=document.createElement("canvas");c.width=w;c.height=h;fn(c.getContext("2d"),w,h);var t=new T.CanvasTexture(c);if(t.colorSpace!==undefined)t.colorSpace=T.SRGBColorSpace;return t}
+/* belt */
+var beltTex=canvasTex(256,64,function(g,w,h){g.fillStyle="#3a3530";g.fillRect(0,0,w,h);for(var i=0;i<w;i+=16){g.fillStyle=i%32?"#332e2a":"#413b35";g.fillRect(i,0,8,h)}for(var k=0;k<600;k++){g.fillStyle="rgba(255,255,255,"+Math.random()*.05+")";g.fillRect(Math.random()*w,Math.random()*h,1,1)}});
+beltTex.wrapS=beltTex.wrapT=T.RepeatWrapping;beltTex.repeat.set(10,1);
+var belt=new T.Mesh(new T.BoxGeometry(30,.18,2.6),new T.MeshStandardMaterial({map:beltTex,roughness:.92}));belt.position.y=-.1;S.add(belt);
+var steel=new T.MeshStandardMaterial({color:0xc9ccd1,metalness:.85,roughness:.32});
+[-1.42,1.42].forEach(function(z){var rail=new T.Mesh(new T.BoxGeometry(30,.34,.14),steel);rail.position.set(0,.02,z);S.add(rail)});
+for(var i=-14;i<=14;i+=2.2){var leg=new T.Mesh(new T.CylinderGeometry(.06,.06,3,10),steel);leg.position.set(i,-1.7,1.3);S.add(leg)}
+/* flour dust on belt */
+var dustG=new T.BufferGeometry(),dn=mobile?300:700,dp=new Float32Array(dn*3);for(i=0;i<dn;i++){dp[i*3]=(Math.random()-.5)*30;dp[i*3+1]=.0;dp[i*3+2]=(Math.random()-.5)*2.4}dustG.setAttribute("position",new T.BufferAttribute(dp,3));
+var dust=new T.Points(dustG,new T.PointsMaterial({color:0xf7efe0,size:.03,transparent:true,opacity:.8}));dust.position.y=.0;S.add(dust);
+/* crust texture */
+var crust=canvasTex(512,256,function(g,w,h){var gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,"#7a3f12");gr.addColorStop(.35,"#b9691f");gr.addColorStop(.62,"#d8953f");gr.addColorStop(1,"#f0cf96");g.fillStyle=gr;g.fillRect(0,0,w,h);for(var k=0;k<2600;k++){var x=Math.random()*w,y=Math.random()*h;g.fillStyle="rgba("+(Math.random()<.5?"60,25,5":"255,225,170")+","+(Math.random()*.16)+")";g.beginPath();g.arc(x,y,Math.random()*2.2,0,7);g.fill()}});
+var flourTex=canvasTex(256,128,function(g,w,h){g.fillStyle="#c98a45";g.fillRect(0,0,w,h);for(var k=0;k<3000;k++){g.fillStyle="rgba(255,250,240,"+Math.random()*.55+")";g.fillRect(Math.random()*w,Math.random()*h*.6,1.5,1.5)}});
+function noisy(geo,amt){var p=geo.attributes.position,v=new T.Vector3();for(var k=0;k<p.count;k++){v.fromBufferAttribute(p,k);var n=Math.sin(v.x*7.1+v.z*3.3)*Math.cos(v.z*6.7-v.y*2.1)*amt+Math.sin(v.x*17.3+v.y*11.7)*amt*.35;v.multiplyScalar(1+n);p.setXYZ(k,v.x,v.y,v.z)}geo.computeVertexNormals();return geo}
+function italianRoll(){var g=new T.SphereGeometry(1,48,32);var p=g.attributes.position,v=new T.Vector3();for(var k=0;k<p.count;k++){v.fromBufferAttribute(p,k);var y=v.y;if(y<0)y*=.35;var groove=Math.exp(-Math.pow(v.z*5.2,2))*(y>0?.16:0);y-=groove;p.setXYZ(k,v.x*1.55,y*.62,v.z*.82)}noisy(g,.025);return g}
+function kaiser(){var g=new T.SphereGeometry(1,56,32);var p=g.attributes.position,v=new T.Vector3();for(var k=0;k<p.count;k++){v.fromBufferAttribute(p,k);var y=v.y;if(y<0)y*=.3;var a=Math.atan2(v.z,v.x),rr=Math.hypot(v.x,v.z);var sw=Math.pow(Math.max(0,Math.cos((a+rr*2.2)*2.5)),18)*(y>0?.12:0)*rr;y-=sw;p.setXYZ(k,v.x*1.05,y*.6,v.z*1.05)}noisy(g,.02);return g}
+function knot(){var g=new T.TorusKnotGeometry(.55,.26,90,14,2,3);g.scale(1,.55,1);return noisy(g,.015)}
+var matA=new T.MeshStandardMaterial({map:crust,roughness:.78,metalness:0}),matB=new T.MeshStandardMaterial({map:flourTex,roughness:.9}),matC=new T.MeshStandardMaterial({color:0xb86a25,roughness:.55});
+var geos=[italianRoll(),kaiser(),italianRoll(),knot()],mats=[matA,matA,matB,matC];
+var seedG=new T.SphereGeometry(.035,6,4);seedG.scale(1.6,.6,1);var seedM=new T.MeshStandardMaterial({color:0xf2e6c8,roughness:.8});
+var rolls=[],N=mobile?9:14,span=mobile?15:24;
+for(i=0;i<N;i++){var t=i%4,m=new T.Mesh(geos[t],mats[t]);var s=mobile?.62:.7;m.scale.setScalar(s*(.92+Math.random()*.16));m.position.set(-span/2+i*(span/N),t===3?.2:.28,(Math.random()-.5)*.9);m.rotation.y=(Math.random()-.5)*.7;
+ if(t===2){for(var q=0;q<40;q++){var sd=new T.Mesh(seedG,seedM);var th=Math.random()*Math.PI*2,ph=Math.random()*1.2;sd.position.set(Math.cos(th)*Math.sin(ph)*1.5,Math.cos(ph)*.6+.02,Math.sin(th)*Math.sin(ph)*.8);sd.lookAt(sd.position.clone().multiplyScalar(2));m.add(sd)}}
+ m.userData={base:m.position.y,fly:0,rx:Math.random()*6};S.add(m);rolls.push(m)}
+function size(){var w=wrap.clientWidth,h=wrap.clientHeight;R.setSize(w,h,false);C.aspect=w/h;C.position.set(0,mobile?3.6:3.1,mobile?9.5:8.4);C.lookAt(0,-.2,0);C.fov=mobile?44:32;C.updateProjectionMatrix()}
+size();addEventListener("resize",size);
+var speed=1.4,boost=0,lastY=scrollY,bagN=0,visible=true,ray=new T.Raycaster(),ptr=new T.Vector2();
+addEventListener("scroll",function(){boost=Math.min(6,boost+Math.abs(scrollY-lastY)*.02);lastY=scrollY},{passive:true});
+new IntersectionObserver(function(e){visible=e[0].isIntersecting}).observe(wrap);
+var bag=document.getElementById("bag"),bagNEl=document.getElementById("bagN"),doz=document.getElementById("dozen"),hint=document.getElementById("hint");
+cv.addEventListener("pointerdown",function(e){var r=cv.getBoundingClientRect();ptr.x=((e.clientX-r.left)/r.width)*2-1;ptr.y=-((e.clientY-r.top)/r.height)*2+1;ray.setFromCamera(ptr,C);var hit=ray.intersectObjects(rolls,true)[0];if(!hit)return;var o=hit.object;while(o.parent&&rolls.indexOf(o)<0)o=o.parent;if(o.userData.fly)return;o.userData.fly=.001;hint.style.opacity=0});
+var clock=new T.Clock();
+function loop(){requestAnimationFrame(loop);if(!visible)return;var dt=Math.min(clock.getDelta(),.05);boost*=.94;var v=(speed+boost)*dt;beltTex.offset.x-=v/3;dust.position.x+=v;if(dust.position.x>2)dust.position.x-=4;
+ rolls.forEach(function(m){if(m.userData.fly){m.userData.fly+=dt*1.6;var f=m.userData.fly;m.position.y=m.userData.base+f*f*7;m.position.z-=dt*2.2;m.rotation.x+=dt*5;m.scale.multiplyScalar(.985);if(f>1){m.userData.fly=0;m.position.set(-span/2-1,m.userData.base,(Math.random()-.5)*.9);m.scale.setScalar((mobile?.62:.7)*(.92+Math.random()*.16));m.rotation.x=0;bagN++;bagNEl.textContent=bagN;bag.classList.add("pop");setTimeout(function(){bag.classList.remove("pop")},250);if(bagN%12===0){doz.classList.add("show");setTimeout(function(){doz.classList.remove("show")},3200)}}return}
+  m.position.x+=v;m.rotation.y+=Math.sin(clock.elapsedTime+m.userData.rx)*.0015;m.position.y=m.userData.base+Math.sin(clock.elapsedTime*8+m.userData.rx)*.004;if(m.position.x>span/2+1)m.position.x-=span+2});
+ R.render(S,C)}
+loop();
+})();
+</script>
+</body>
+</html>
